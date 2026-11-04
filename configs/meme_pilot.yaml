@@ -1,0 +1,25 @@
+# Phase 2 (NOT YET RUN) — MEME clean pilot using the official MEME runner + judge.
+# Values mirror the MEME paper's main config; change deliberately and record why.
+meme_repo:
+  path: external/meme
+  pinned_commit: a4f10db14ca14edd698374fa79ad6e1cfd1caf28
+dataset:
+  hf_repo: meme-benchmark/MEME
+  revision: e14c4e685772014deb96f91dc7eddfbeb21d90d8
+  file: meme_nofiller.json            # nofiller first; NO filler32k/128k until pilot works
+  sha256: 1687d028cc1638986df9f58f0c3f072f614cf13d72a791541b4439fddf701636
+subset:
+  # Deterministic: first N episode ids per domain, sorted (pl_001.., sw_001..).
+  personal_life: 10
+  software_project: 10
+  debug_episodes: 5                   # used when --debug is passed
+agent:
+  type: bm25                          # dependency-light, no internal LLM
+  top_k: 5                            # MEME default
+  answer_model: gpt-4.1-mini          # MEME paper main answering LLM
+  temperature: 0                      # hard-coded by MEME base.py
+  seed: 0                             # passed via MEME's --seed (OpenAI seed param; best-effort determinism)
+judge:
+  model: gpt-4o                       # MEME default judge (temperature 0, hard-coded)
+task_types_of_interest: [Del, Cas]    # all tasks are still answered/judged; we report Del/Cas
+output_dir: results/meme_clean

@@ -1,0 +1,21 @@
+# Secrets
+.env
+code/.env
+
+# Environments
+.venv/
+.venvs/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Vendor repos are cloned at pinned commits by scripts/setup.sh (see external/PINNED_COMMITS.json)
+external/lineage_aware_memory/
+external/meme/
+
+# Downloaded datasets (re-downloaded with sha256 check by scripts/setup.sh)
+data/
+
+# Scratch
+results/**/_work/
+.DS_Store

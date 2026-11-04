@@ -1,0 +1,19 @@
+{
+  "lineage_aware_memory": {
+    "url": "https://github.com/sangaraju1988/Lineage-Aware-Memory.git",
+    "commit": "8c03e1648c4373850062460adce5148ec4ea2e4b",
+    "role": "ORIGINAL PAPER CODE (AMU, IEEE Access 2026)"
+  },
+  "meme": {
+    "url": "https://github.com/SeokwonJung-Jay/MEME-public.git",
+    "commit": "a4f10db14ca14edd698374fa79ad6e1cfd1caf28",
+    "role": "Official MEME benchmark code"
+  },
+  "meme_dataset": {
+    "hf_repo": "meme-benchmark/MEME",
+    "revision": "e14c4e685772014deb96f91dc7eddfbeb21d90d8",
+    "files": {
+      "meme_nofiller.json": "1687d028cc1638986df9f58f0c3f072f614cf13d72a791541b4439fddf701636"
+    }
+  }
+}

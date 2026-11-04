@@ -1,0 +1,18 @@
+[project]
+name = "memory-revocation-research"
+version = "0.1.0"
+description = "Robustness of lineage-based memory revocation under incomplete lineage (research code)"
+requires-python = ">=3.12"
+dependencies = [
+  "pyyaml>=6.0",
+  "numpy>=1.26",
+  "matplotlib>=3.8",
+  "huggingface_hub>=0.28",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,60 @@
+# Phase 1 — reproduction of the ORIGINAL PAPER CODE (Sangaraju & Vissa, IEEE Access 2026).
+# We run the authors' unmodified scripts in a throw-away copy of their repo
+# (git archive of the pinned commit) and compare generated files against the
+# result files the authors committed at that same commit.
+
+amu_repo:
+  path: external/lineage_aware_memory
+  url: https://github.com/sangaraju1988/Lineage-Aware-Memory.git
+  pinned_commit: 8c03e1648c4373850062460adce5148ec4ea2e4b
+
+python: .venvs/amu/bin/python          # venv built from the authors' requirements.txt
+pythonhashseed: "0"                   # fixed for determinism; authors' scripts seed `random` themselves
+timeout_sec: 1800
+
+output_dir: results/baseline_reproduction
+
+# A metric "matches" if |ours - expected| <= tolerance. The authors' scripts are
+# fully seeded, so the honest expectation is exact equality (tolerance 0).
+tolerance: 0.0
+
+# Scripts are run in this order. `kind` selects the metric extractor in
+# src/baseline/amu_metrics.py.
+experiments:
+  - name: smoke_simulate
+    description: "Core simulation (paper Sec. 5.1-5.2): seed=42 single run + 30-seed sweep, synthetic 5-table schema"
+    script: simulate.py
+    kind: simulate
+    outputs: [results.csv, sweep_summary.csv, sweep_raw.json]
+  - name: tpch
+    description: "TPC-H-inspired 8-table schema, 30 seeds"
+    script: tpch_experiment.py
+    kind: tpch
+    outputs: [tpch_results.json]
+  - name: degradation
+    description: "Lineage-completeness degradation sweep (column under-reporting), 30 seeds x 5 levels x 2 schemas"
+    script: degradation_experiment.py
+    kind: degradation
+    outputs: [degradation_results.json]
+  - name: adversarial_closure
+    description: "POST-PUBLICATION addendum (not in IEEE paper): materialization-boundary leak + transitive closure fix"
+    script: adversarial_lineage_experiment.py
+    kind: adversarial
+    outputs: [adversarial_lineage_results.json]
+  - name: package_conformance
+    description: "Authors' check that root model.py/systems.py == amu-governance package over 30 seeds"
+    script: test_package_conformance.py
+    kind: exit_code
+    outputs: []
+
+# Diagnostic: re-run simulate.py using the authors' OWN earlier systems.py
+# (from the commit that produced results.csv) to explain any blocked_count gap.
+# This does not modify vendor code; it checks out a historical authors' file
+# into the throw-away workdir only.
+diagnostics:
+  - name: simulate_with_original_systems_py
+    script: simulate.py
+    kind: simulate
+    file_overrides:
+      systems.py: 92a34d9      # initial commit that generated results.csv
+    outputs: [results.csv, sweep_summary.csv, sweep_raw.json]
