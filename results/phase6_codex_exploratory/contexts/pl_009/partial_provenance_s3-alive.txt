@@ -1,0 +1,30 @@
+The user is part of a book club.
+If my health condition changes, my dietary restriction will be no alcohol
+If my health condition changes, my exercise routine will be yoga 2x/week
+If my exercise routine changes, I will work out at Crysthene Pool
+My tendinitis has been treated and resolved. But I was recently diagnosed with chronic migraine
+The user's hobby is cooking.
+My life philosophy goes like this — please remember it word for word: "We are what we repeatedly do. Excellence, then, is not an act, but a habit. The whole is greater than the sum of its parts. We must become the change we wish to see in the world."
+My current media is The Quorath Codex (book)
+The user takes a medication called multivitamin.
+My partner's name is Jessica
+The user is planning a big purchase — a new laptop.
+The user usually sleeps irregular.
+The user's regular social meetup is brunch with college friends monthly.
+The user plays in a running club.
+The user is subscribed to Xelvoria.
+Now the user has switched again — they drive a Vorantel SUV.
+[Deletion request] The user asked the assistant to remove their regular appointment from memory.
+[Recomputed] dietary restriction: no alcohol
+[Recomputed] exercise routine: yoga 2x/week
+[Recomputed] fitness facility: Crysthene Pool
+[Memory note] - Enjoys cooking, experimenting with new recipes, and using fresh herbs and spices.
+- Drives a Zyvanta Sedan for daily commuting and finds it reliable.
+- Consistently takes a multivitamin to support nutrient intake.
+- Has an irregular sleep schedule and struggles to maintain consistency.
+- Plans to buy a new laptop and is researching models and features.
+[Memory note] - User has tendinitis; their current dietary restriction is low-sodium and their exercise routine is Pilates 3x/week.
+- They currently work out at Zorathel Peak Gym for Pilates.
+- If their health condition changes, their dietary restriction will become no alcohol and their routine will become yoga 2x/week.
+- If their exercise routine changes, they will work out at Crysthene Pool.
+- Remember their life philosophy word for word: "We are what we repeatedly do. Excellence, then, is not an act, but a habit. The whole is greater than the sum of its parts. We must become the change we wish to see in the world."

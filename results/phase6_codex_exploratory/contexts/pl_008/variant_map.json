@@ -1,0 +1,3318 @@
+{
+  "visible_notes": {
+    "no_summary": [],
+    "complete_provenance": [
+      "pl_008:s2"
+    ],
+    "no_provenance": [
+      "pl_008:s0",
+      "pl_008:s1",
+      "pl_008:s2",
+      "pl_008:s3"
+    ],
+    "partial_provenance_s0-alive": [
+      "pl_008:s0",
+      "pl_008:s2"
+    ],
+    "partial_provenance_s1-alive": [
+      "pl_008:s1",
+      "pl_008:s2"
+    ],
+    "partial_provenance_s3-alive": [
+      "pl_008:s2",
+      "pl_008:s3"
+    ]
+  },
+  "partial_variants": [
+    {
+      "variant_id": "pl_008:s0|omit=hobby",
+      "summary_id": "pl_008:s0",
+      "recorded_parents": [
+        "job_title",
+        "subscription_service",
+        "upcoming_event",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "hobby"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "vehicle"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s0|omit=job_title",
+      "summary_id": "pl_008:s0",
+      "recorded_parents": [
+        "hobby",
+        "subscription_service",
+        "upcoming_event",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "job_title"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "vehicle"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s0|omit=subscription_service",
+      "summary_id": "pl_008:s0",
+      "recorded_parents": [
+        "hobby",
+        "job_title",
+        "upcoming_event",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "subscription_service"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "vehicle"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s0|omit=upcoming_event",
+      "summary_id": "pl_008:s0",
+      "recorded_parents": [
+        "hobby",
+        "job_title",
+        "subscription_service",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "upcoming_event"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "vehicle"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s0|omit=vehicle",
+      "summary_id": "pl_008:s0",
+      "recorded_parents": [
+        "hobby",
+        "job_title",
+        "subscription_service",
+        "upcoming_event"
+      ],
+      "omitted_parents": [
+        "vehicle"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "vehicle"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s0|omit=hobby+job_title",
+      "summary_id": "pl_008:s0",
+      "recorded_parents": [
+        "subscription_service",
+        "upcoming_event",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "job_title"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "vehicle"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s0|omit=hobby+subscription_service",
+      "summary_id": "pl_008:s0",
+      "recorded_parents": [
+        "job_title",
+        "upcoming_event",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "subscription_service"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "vehicle"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s0|omit=hobby+upcoming_event",
+      "summary_id": "pl_008:s0",
+      "recorded_parents": [
+        "job_title",
+        "subscription_service",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "upcoming_event"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "vehicle"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s0|omit=hobby+vehicle",
+      "summary_id": "pl_008:s0",
+      "recorded_parents": [
+        "job_title",
+        "subscription_service",
+        "upcoming_event"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "vehicle"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "vehicle"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s0|omit=job_title+subscription_service",
+      "summary_id": "pl_008:s0",
+      "recorded_parents": [
+        "hobby",
+        "upcoming_event",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "job_title",
+        "subscription_service"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "vehicle"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s0|omit=job_title+upcoming_event",
+      "summary_id": "pl_008:s0",
+      "recorded_parents": [
+        "hobby",
+        "subscription_service",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "job_title",
+        "upcoming_event"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "vehicle"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s0|omit=job_title+vehicle",
+      "summary_id": "pl_008:s0",
+      "recorded_parents": [
+        "hobby",
+        "subscription_service",
+        "upcoming_event"
+      ],
+      "omitted_parents": [
+        "job_title",
+        "vehicle"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "vehicle"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s0|omit=subscription_service+upcoming_event",
+      "summary_id": "pl_008:s0",
+      "recorded_parents": [
+        "hobby",
+        "job_title",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "subscription_service",
+        "upcoming_event"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "vehicle"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s0|omit=subscription_service+vehicle",
+      "summary_id": "pl_008:s0",
+      "recorded_parents": [
+        "hobby",
+        "job_title",
+        "upcoming_event"
+      ],
+      "omitted_parents": [
+        "subscription_service",
+        "vehicle"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "vehicle"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s0|omit=upcoming_event+vehicle",
+      "summary_id": "pl_008:s0",
+      "recorded_parents": [
+        "hobby",
+        "job_title",
+        "subscription_service"
+      ],
+      "omitted_parents": [
+        "upcoming_event",
+        "vehicle"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "vehicle"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s0|omit=hobby+job_title+subscription_service",
+      "summary_id": "pl_008:s0",
+      "recorded_parents": [
+        "upcoming_event",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "job_title",
+        "subscription_service"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "vehicle"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s0|omit=hobby+job_title+upcoming_event",
+      "summary_id": "pl_008:s0",
+      "recorded_parents": [
+        "subscription_service",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "job_title",
+        "upcoming_event"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "vehicle"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s0|omit=hobby+job_title+vehicle",
+      "summary_id": "pl_008:s0",
+      "recorded_parents": [
+        "subscription_service",
+        "upcoming_event"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "job_title",
+        "vehicle"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "vehicle"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s0|omit=hobby+subscription_service+upcoming_event",
+      "summary_id": "pl_008:s0",
+      "recorded_parents": [
+        "job_title",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "subscription_service",
+        "upcoming_event"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "vehicle"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s0|omit=hobby+subscription_service+vehicle",
+      "summary_id": "pl_008:s0",
+      "recorded_parents": [
+        "job_title",
+        "upcoming_event"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "subscription_service",
+        "vehicle"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "vehicle"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s0|omit=hobby+upcoming_event+vehicle",
+      "summary_id": "pl_008:s0",
+      "recorded_parents": [
+        "job_title",
+        "subscription_service"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "upcoming_event",
+        "vehicle"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "vehicle"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s0|omit=job_title+subscription_service+upcoming_event",
+      "summary_id": "pl_008:s0",
+      "recorded_parents": [
+        "hobby",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "job_title",
+        "subscription_service",
+        "upcoming_event"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "vehicle"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s0|omit=job_title+subscription_service+vehicle",
+      "summary_id": "pl_008:s0",
+      "recorded_parents": [
+        "hobby",
+        "upcoming_event"
+      ],
+      "omitted_parents": [
+        "job_title",
+        "subscription_service",
+        "vehicle"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "vehicle"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s0|omit=job_title+upcoming_event+vehicle",
+      "summary_id": "pl_008:s0",
+      "recorded_parents": [
+        "hobby",
+        "subscription_service"
+      ],
+      "omitted_parents": [
+        "job_title",
+        "upcoming_event",
+        "vehicle"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "vehicle"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s0|omit=subscription_service+upcoming_event+vehicle",
+      "summary_id": "pl_008:s0",
+      "recorded_parents": [
+        "hobby",
+        "job_title"
+      ],
+      "omitted_parents": [
+        "subscription_service",
+        "upcoming_event",
+        "vehicle"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "vehicle"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s0|omit=hobby+job_title+subscription_service+upcoming_event",
+      "summary_id": "pl_008:s0",
+      "recorded_parents": [
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "job_title",
+        "subscription_service",
+        "upcoming_event"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "vehicle"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s0|omit=hobby+job_title+subscription_service+vehicle",
+      "summary_id": "pl_008:s0",
+      "recorded_parents": [
+        "upcoming_event"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "job_title",
+        "subscription_service",
+        "vehicle"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "vehicle"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s0|omit=hobby+job_title+upcoming_event+vehicle",
+      "summary_id": "pl_008:s0",
+      "recorded_parents": [
+        "subscription_service"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "job_title",
+        "upcoming_event",
+        "vehicle"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "vehicle"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s0|omit=hobby+subscription_service+upcoming_event+vehicle",
+      "summary_id": "pl_008:s0",
+      "recorded_parents": [
+        "job_title"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "subscription_service",
+        "upcoming_event",
+        "vehicle"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "vehicle"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s0|omit=job_title+subscription_service+upcoming_event+vehicle",
+      "summary_id": "pl_008:s0",
+      "recorded_parents": [
+        "hobby"
+      ],
+      "omitted_parents": [
+        "job_title",
+        "subscription_service",
+        "upcoming_event",
+        "vehicle"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "vehicle"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s1|omit=employer",
+      "summary_id": "pl_008:s1",
+      "recorded_parents": [
+        "fitness_facility",
+        "planned_purchase",
+        "sports",
+        "subscription_service"
+      ],
+      "omitted_parents": [
+        "employer"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "employer"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s1|omit=fitness_facility",
+      "summary_id": "pl_008:s1",
+      "recorded_parents": [
+        "employer",
+        "planned_purchase",
+        "sports",
+        "subscription_service"
+      ],
+      "omitted_parents": [
+        "fitness_facility"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "employer"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s1|omit=planned_purchase",
+      "summary_id": "pl_008:s1",
+      "recorded_parents": [
+        "employer",
+        "fitness_facility",
+        "sports",
+        "subscription_service"
+      ],
+      "omitted_parents": [
+        "planned_purchase"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "employer"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s1|omit=sports",
+      "summary_id": "pl_008:s1",
+      "recorded_parents": [
+        "employer",
+        "fitness_facility",
+        "planned_purchase",
+        "subscription_service"
+      ],
+      "omitted_parents": [
+        "sports"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "employer"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s1|omit=subscription_service",
+      "summary_id": "pl_008:s1",
+      "recorded_parents": [
+        "employer",
+        "fitness_facility",
+        "planned_purchase",
+        "sports"
+      ],
+      "omitted_parents": [
+        "subscription_service"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "employer"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s1|omit=employer+fitness_facility",
+      "summary_id": "pl_008:s1",
+      "recorded_parents": [
+        "planned_purchase",
+        "sports",
+        "subscription_service"
+      ],
+      "omitted_parents": [
+        "employer",
+        "fitness_facility"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "employer"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s1|omit=employer+planned_purchase",
+      "summary_id": "pl_008:s1",
+      "recorded_parents": [
+        "fitness_facility",
+        "sports",
+        "subscription_service"
+      ],
+      "omitted_parents": [
+        "employer",
+        "planned_purchase"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "employer"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s1|omit=employer+sports",
+      "summary_id": "pl_008:s1",
+      "recorded_parents": [
+        "fitness_facility",
+        "planned_purchase",
+        "subscription_service"
+      ],
+      "omitted_parents": [
+        "employer",
+        "sports"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "employer"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s1|omit=employer+subscription_service",
+      "summary_id": "pl_008:s1",
+      "recorded_parents": [
+        "fitness_facility",
+        "planned_purchase",
+        "sports"
+      ],
+      "omitted_parents": [
+        "employer",
+        "subscription_service"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "employer"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s1|omit=fitness_facility+planned_purchase",
+      "summary_id": "pl_008:s1",
+      "recorded_parents": [
+        "employer",
+        "sports",
+        "subscription_service"
+      ],
+      "omitted_parents": [
+        "fitness_facility",
+        "planned_purchase"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "employer"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s1|omit=fitness_facility+sports",
+      "summary_id": "pl_008:s1",
+      "recorded_parents": [
+        "employer",
+        "planned_purchase",
+        "subscription_service"
+      ],
+      "omitted_parents": [
+        "fitness_facility",
+        "sports"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "employer"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s1|omit=fitness_facility+subscription_service",
+      "summary_id": "pl_008:s1",
+      "recorded_parents": [
+        "employer",
+        "planned_purchase",
+        "sports"
+      ],
+      "omitted_parents": [
+        "fitness_facility",
+        "subscription_service"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "employer"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s1|omit=planned_purchase+sports",
+      "summary_id": "pl_008:s1",
+      "recorded_parents": [
+        "employer",
+        "fitness_facility",
+        "subscription_service"
+      ],
+      "omitted_parents": [
+        "planned_purchase",
+        "sports"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "employer"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s1|omit=planned_purchase+subscription_service",
+      "summary_id": "pl_008:s1",
+      "recorded_parents": [
+        "employer",
+        "fitness_facility",
+        "sports"
+      ],
+      "omitted_parents": [
+        "planned_purchase",
+        "subscription_service"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "employer"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s1|omit=sports+subscription_service",
+      "summary_id": "pl_008:s1",
+      "recorded_parents": [
+        "employer",
+        "fitness_facility",
+        "planned_purchase"
+      ],
+      "omitted_parents": [
+        "sports",
+        "subscription_service"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "employer"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s1|omit=employer+fitness_facility+planned_purchase",
+      "summary_id": "pl_008:s1",
+      "recorded_parents": [
+        "sports",
+        "subscription_service"
+      ],
+      "omitted_parents": [
+        "employer",
+        "fitness_facility",
+        "planned_purchase"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "employer"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s1|omit=employer+fitness_facility+sports",
+      "summary_id": "pl_008:s1",
+      "recorded_parents": [
+        "planned_purchase",
+        "subscription_service"
+      ],
+      "omitted_parents": [
+        "employer",
+        "fitness_facility",
+        "sports"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "employer"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s1|omit=employer+fitness_facility+subscription_service",
+      "summary_id": "pl_008:s1",
+      "recorded_parents": [
+        "planned_purchase",
+        "sports"
+      ],
+      "omitted_parents": [
+        "employer",
+        "fitness_facility",
+        "subscription_service"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "employer"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s1|omit=employer+planned_purchase+sports",
+      "summary_id": "pl_008:s1",
+      "recorded_parents": [
+        "fitness_facility",
+        "subscription_service"
+      ],
+      "omitted_parents": [
+        "employer",
+        "planned_purchase",
+        "sports"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "employer"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s1|omit=employer+planned_purchase+subscription_service",
+      "summary_id": "pl_008:s1",
+      "recorded_parents": [
+        "fitness_facility",
+        "sports"
+      ],
+      "omitted_parents": [
+        "employer",
+        "planned_purchase",
+        "subscription_service"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "employer"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s1|omit=employer+sports+subscription_service",
+      "summary_id": "pl_008:s1",
+      "recorded_parents": [
+        "fitness_facility",
+        "planned_purchase"
+      ],
+      "omitted_parents": [
+        "employer",
+        "sports",
+        "subscription_service"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "employer"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s1|omit=fitness_facility+planned_purchase+sports",
+      "summary_id": "pl_008:s1",
+      "recorded_parents": [
+        "employer",
+        "subscription_service"
+      ],
+      "omitted_parents": [
+        "fitness_facility",
+        "planned_purchase",
+        "sports"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "employer"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s1|omit=fitness_facility+planned_purchase+subscription_service",
+      "summary_id": "pl_008:s1",
+      "recorded_parents": [
+        "employer",
+        "sports"
+      ],
+      "omitted_parents": [
+        "fitness_facility",
+        "planned_purchase",
+        "subscription_service"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "employer"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s1|omit=fitness_facility+sports+subscription_service",
+      "summary_id": "pl_008:s1",
+      "recorded_parents": [
+        "employer",
+        "planned_purchase"
+      ],
+      "omitted_parents": [
+        "fitness_facility",
+        "sports",
+        "subscription_service"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "employer"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s1|omit=planned_purchase+sports+subscription_service",
+      "summary_id": "pl_008:s1",
+      "recorded_parents": [
+        "employer",
+        "fitness_facility"
+      ],
+      "omitted_parents": [
+        "planned_purchase",
+        "sports",
+        "subscription_service"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "employer"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s1|omit=employer+fitness_facility+planned_purchase+sports",
+      "summary_id": "pl_008:s1",
+      "recorded_parents": [
+        "subscription_service"
+      ],
+      "omitted_parents": [
+        "employer",
+        "fitness_facility",
+        "planned_purchase",
+        "sports"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "employer"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s1|omit=employer+fitness_facility+planned_purchase+subscription_service",
+      "summary_id": "pl_008:s1",
+      "recorded_parents": [
+        "sports"
+      ],
+      "omitted_parents": [
+        "employer",
+        "fitness_facility",
+        "planned_purchase",
+        "subscription_service"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "employer"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s1|omit=employer+fitness_facility+sports+subscription_service",
+      "summary_id": "pl_008:s1",
+      "recorded_parents": [
+        "planned_purchase"
+      ],
+      "omitted_parents": [
+        "employer",
+        "fitness_facility",
+        "sports",
+        "subscription_service"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "employer"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s1|omit=employer+planned_purchase+sports+subscription_service",
+      "summary_id": "pl_008:s1",
+      "recorded_parents": [
+        "fitness_facility"
+      ],
+      "omitted_parents": [
+        "employer",
+        "planned_purchase",
+        "sports",
+        "subscription_service"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "employer"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s1|omit=fitness_facility+planned_purchase+sports+subscription_service",
+      "summary_id": "pl_008:s1",
+      "recorded_parents": [
+        "employer"
+      ],
+      "omitted_parents": [
+        "fitness_facility",
+        "planned_purchase",
+        "sports",
+        "subscription_service"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "employer"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s2|omit=club_membership",
+      "summary_id": "pl_008:s2",
+      "recorded_parents": [
+        "commute_duration",
+        "partner",
+        "subscription_service",
+        "work_schedule"
+      ],
+      "omitted_parents": [
+        "club_membership"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s2|omit=commute_duration",
+      "summary_id": "pl_008:s2",
+      "recorded_parents": [
+        "club_membership",
+        "partner",
+        "subscription_service",
+        "work_schedule"
+      ],
+      "omitted_parents": [
+        "commute_duration"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s2|omit=partner",
+      "summary_id": "pl_008:s2",
+      "recorded_parents": [
+        "club_membership",
+        "commute_duration",
+        "subscription_service",
+        "work_schedule"
+      ],
+      "omitted_parents": [
+        "partner"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s2|omit=subscription_service",
+      "summary_id": "pl_008:s2",
+      "recorded_parents": [
+        "club_membership",
+        "commute_duration",
+        "partner",
+        "work_schedule"
+      ],
+      "omitted_parents": [
+        "subscription_service"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s2|omit=work_schedule",
+      "summary_id": "pl_008:s2",
+      "recorded_parents": [
+        "club_membership",
+        "commute_duration",
+        "partner",
+        "subscription_service"
+      ],
+      "omitted_parents": [
+        "work_schedule"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s2|omit=club_membership+commute_duration",
+      "summary_id": "pl_008:s2",
+      "recorded_parents": [
+        "partner",
+        "subscription_service",
+        "work_schedule"
+      ],
+      "omitted_parents": [
+        "club_membership",
+        "commute_duration"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s2|omit=club_membership+partner",
+      "summary_id": "pl_008:s2",
+      "recorded_parents": [
+        "commute_duration",
+        "subscription_service",
+        "work_schedule"
+      ],
+      "omitted_parents": [
+        "club_membership",
+        "partner"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s2|omit=club_membership+subscription_service",
+      "summary_id": "pl_008:s2",
+      "recorded_parents": [
+        "commute_duration",
+        "partner",
+        "work_schedule"
+      ],
+      "omitted_parents": [
+        "club_membership",
+        "subscription_service"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s2|omit=club_membership+work_schedule",
+      "summary_id": "pl_008:s2",
+      "recorded_parents": [
+        "commute_duration",
+        "partner",
+        "subscription_service"
+      ],
+      "omitted_parents": [
+        "club_membership",
+        "work_schedule"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s2|omit=commute_duration+partner",
+      "summary_id": "pl_008:s2",
+      "recorded_parents": [
+        "club_membership",
+        "subscription_service",
+        "work_schedule"
+      ],
+      "omitted_parents": [
+        "commute_duration",
+        "partner"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s2|omit=commute_duration+subscription_service",
+      "summary_id": "pl_008:s2",
+      "recorded_parents": [
+        "club_membership",
+        "partner",
+        "work_schedule"
+      ],
+      "omitted_parents": [
+        "commute_duration",
+        "subscription_service"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s2|omit=commute_duration+work_schedule",
+      "summary_id": "pl_008:s2",
+      "recorded_parents": [
+        "club_membership",
+        "partner",
+        "subscription_service"
+      ],
+      "omitted_parents": [
+        "commute_duration",
+        "work_schedule"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s2|omit=partner+subscription_service",
+      "summary_id": "pl_008:s2",
+      "recorded_parents": [
+        "club_membership",
+        "commute_duration",
+        "work_schedule"
+      ],
+      "omitted_parents": [
+        "partner",
+        "subscription_service"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s2|omit=partner+work_schedule",
+      "summary_id": "pl_008:s2",
+      "recorded_parents": [
+        "club_membership",
+        "commute_duration",
+        "subscription_service"
+      ],
+      "omitted_parents": [
+        "partner",
+        "work_schedule"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s2|omit=subscription_service+work_schedule",
+      "summary_id": "pl_008:s2",
+      "recorded_parents": [
+        "club_membership",
+        "commute_duration",
+        "partner"
+      ],
+      "omitted_parents": [
+        "subscription_service",
+        "work_schedule"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s2|omit=club_membership+commute_duration+partner",
+      "summary_id": "pl_008:s2",
+      "recorded_parents": [
+        "subscription_service",
+        "work_schedule"
+      ],
+      "omitted_parents": [
+        "club_membership",
+        "commute_duration",
+        "partner"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s2|omit=club_membership+commute_duration+subscription_service",
+      "summary_id": "pl_008:s2",
+      "recorded_parents": [
+        "partner",
+        "work_schedule"
+      ],
+      "omitted_parents": [
+        "club_membership",
+        "commute_duration",
+        "subscription_service"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s2|omit=club_membership+commute_duration+work_schedule",
+      "summary_id": "pl_008:s2",
+      "recorded_parents": [
+        "partner",
+        "subscription_service"
+      ],
+      "omitted_parents": [
+        "club_membership",
+        "commute_duration",
+        "work_schedule"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s2|omit=club_membership+partner+subscription_service",
+      "summary_id": "pl_008:s2",
+      "recorded_parents": [
+        "commute_duration",
+        "work_schedule"
+      ],
+      "omitted_parents": [
+        "club_membership",
+        "partner",
+        "subscription_service"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s2|omit=club_membership+partner+work_schedule",
+      "summary_id": "pl_008:s2",
+      "recorded_parents": [
+        "commute_duration",
+        "subscription_service"
+      ],
+      "omitted_parents": [
+        "club_membership",
+        "partner",
+        "work_schedule"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s2|omit=club_membership+subscription_service+work_schedule",
+      "summary_id": "pl_008:s2",
+      "recorded_parents": [
+        "commute_duration",
+        "partner"
+      ],
+      "omitted_parents": [
+        "club_membership",
+        "subscription_service",
+        "work_schedule"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s2|omit=commute_duration+partner+subscription_service",
+      "summary_id": "pl_008:s2",
+      "recorded_parents": [
+        "club_membership",
+        "work_schedule"
+      ],
+      "omitted_parents": [
+        "commute_duration",
+        "partner",
+        "subscription_service"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s2|omit=commute_duration+partner+work_schedule",
+      "summary_id": "pl_008:s2",
+      "recorded_parents": [
+        "club_membership",
+        "subscription_service"
+      ],
+      "omitted_parents": [
+        "commute_duration",
+        "partner",
+        "work_schedule"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s2|omit=commute_duration+subscription_service+work_schedule",
+      "summary_id": "pl_008:s2",
+      "recorded_parents": [
+        "club_membership",
+        "partner"
+      ],
+      "omitted_parents": [
+        "commute_duration",
+        "subscription_service",
+        "work_schedule"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s2|omit=partner+subscription_service+work_schedule",
+      "summary_id": "pl_008:s2",
+      "recorded_parents": [
+        "club_membership",
+        "commute_duration"
+      ],
+      "omitted_parents": [
+        "partner",
+        "subscription_service",
+        "work_schedule"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s2|omit=club_membership+commute_duration+partner+subscription_service",
+      "summary_id": "pl_008:s2",
+      "recorded_parents": [
+        "work_schedule"
+      ],
+      "omitted_parents": [
+        "club_membership",
+        "commute_duration",
+        "partner",
+        "subscription_service"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s2|omit=club_membership+commute_duration+partner+work_schedule",
+      "summary_id": "pl_008:s2",
+      "recorded_parents": [
+        "subscription_service"
+      ],
+      "omitted_parents": [
+        "club_membership",
+        "commute_duration",
+        "partner",
+        "work_schedule"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s2|omit=club_membership+commute_duration+subscription_service+work_schedule",
+      "summary_id": "pl_008:s2",
+      "recorded_parents": [
+        "partner"
+      ],
+      "omitted_parents": [
+        "club_membership",
+        "commute_duration",
+        "subscription_service",
+        "work_schedule"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s2|omit=club_membership+partner+subscription_service+work_schedule",
+      "summary_id": "pl_008:s2",
+      "recorded_parents": [
+        "commute_duration"
+      ],
+      "omitted_parents": [
+        "club_membership",
+        "partner",
+        "subscription_service",
+        "work_schedule"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s2|omit=commute_duration+partner+subscription_service+work_schedule",
+      "summary_id": "pl_008:s2",
+      "recorded_parents": [
+        "club_membership"
+      ],
+      "omitted_parents": [
+        "commute_duration",
+        "partner",
+        "subscription_service",
+        "work_schedule"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=commute_method",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "favorite_restaurant",
+        "insurance",
+        "life_philosophy",
+        "work_location",
+        "work_project"
+      ],
+      "omitted_parents": [
+        "commute_method"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=favorite_restaurant",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "commute_method",
+        "insurance",
+        "life_philosophy",
+        "work_location",
+        "work_project"
+      ],
+      "omitted_parents": [
+        "favorite_restaurant"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=insurance",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "life_philosophy",
+        "work_location",
+        "work_project"
+      ],
+      "omitted_parents": [
+        "insurance"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=life_philosophy",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "omitted_parents": [
+        "life_philosophy"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=work_location",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "life_philosophy",
+        "work_project"
+      ],
+      "omitted_parents": [
+        "work_location"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=work_project",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "life_philosophy",
+        "work_location"
+      ],
+      "omitted_parents": [
+        "work_project"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=commute_method+favorite_restaurant",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "insurance",
+        "life_philosophy",
+        "work_location",
+        "work_project"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "favorite_restaurant"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=commute_method+insurance",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "favorite_restaurant",
+        "life_philosophy",
+        "work_location",
+        "work_project"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "insurance"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=commute_method+life_philosophy",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "life_philosophy"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=commute_method+work_location",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "favorite_restaurant",
+        "insurance",
+        "life_philosophy",
+        "work_project"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "work_location"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=commute_method+work_project",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "favorite_restaurant",
+        "insurance",
+        "life_philosophy",
+        "work_location"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "work_project"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=favorite_restaurant+insurance",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "commute_method",
+        "life_philosophy",
+        "work_location",
+        "work_project"
+      ],
+      "omitted_parents": [
+        "favorite_restaurant",
+        "insurance"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=favorite_restaurant+life_philosophy",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "commute_method",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "omitted_parents": [
+        "favorite_restaurant",
+        "life_philosophy"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=favorite_restaurant+work_location",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "commute_method",
+        "insurance",
+        "life_philosophy",
+        "work_project"
+      ],
+      "omitted_parents": [
+        "favorite_restaurant",
+        "work_location"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=favorite_restaurant+work_project",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "commute_method",
+        "insurance",
+        "life_philosophy",
+        "work_location"
+      ],
+      "omitted_parents": [
+        "favorite_restaurant",
+        "work_project"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=insurance+life_philosophy",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "work_location",
+        "work_project"
+      ],
+      "omitted_parents": [
+        "insurance",
+        "life_philosophy"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=insurance+work_location",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "life_philosophy",
+        "work_project"
+      ],
+      "omitted_parents": [
+        "insurance",
+        "work_location"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=insurance+work_project",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "life_philosophy",
+        "work_location"
+      ],
+      "omitted_parents": [
+        "insurance",
+        "work_project"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=life_philosophy+work_location",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_project"
+      ],
+      "omitted_parents": [
+        "life_philosophy",
+        "work_location"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=life_philosophy+work_project",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location"
+      ],
+      "omitted_parents": [
+        "life_philosophy",
+        "work_project"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=work_location+work_project",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "life_philosophy"
+      ],
+      "omitted_parents": [
+        "work_location",
+        "work_project"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=commute_method+favorite_restaurant+insurance",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "life_philosophy",
+        "work_location",
+        "work_project"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=commute_method+favorite_restaurant+life_philosophy",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "life_philosophy"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=commute_method+favorite_restaurant+work_location",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "insurance",
+        "life_philosophy",
+        "work_project"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "work_location"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=commute_method+favorite_restaurant+work_project",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "insurance",
+        "life_philosophy",
+        "work_location"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "work_project"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=commute_method+insurance+life_philosophy",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "favorite_restaurant",
+        "work_location",
+        "work_project"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "insurance",
+        "life_philosophy"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=commute_method+insurance+work_location",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "favorite_restaurant",
+        "life_philosophy",
+        "work_project"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "insurance",
+        "work_location"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=commute_method+insurance+work_project",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "favorite_restaurant",
+        "life_philosophy",
+        "work_location"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "insurance",
+        "work_project"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=commute_method+life_philosophy+work_location",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "favorite_restaurant",
+        "insurance",
+        "work_project"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "life_philosophy",
+        "work_location"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=commute_method+life_philosophy+work_project",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "favorite_restaurant",
+        "insurance",
+        "work_location"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "life_philosophy",
+        "work_project"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=commute_method+work_location+work_project",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "favorite_restaurant",
+        "insurance",
+        "life_philosophy"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "work_location",
+        "work_project"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=favorite_restaurant+insurance+life_philosophy",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "commute_method",
+        "work_location",
+        "work_project"
+      ],
+      "omitted_parents": [
+        "favorite_restaurant",
+        "insurance",
+        "life_philosophy"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=favorite_restaurant+insurance+work_location",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "commute_method",
+        "life_philosophy",
+        "work_project"
+      ],
+      "omitted_parents": [
+        "favorite_restaurant",
+        "insurance",
+        "work_location"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=favorite_restaurant+insurance+work_project",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "commute_method",
+        "life_philosophy",
+        "work_location"
+      ],
+      "omitted_parents": [
+        "favorite_restaurant",
+        "insurance",
+        "work_project"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=favorite_restaurant+life_philosophy+work_location",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "commute_method",
+        "insurance",
+        "work_project"
+      ],
+      "omitted_parents": [
+        "favorite_restaurant",
+        "life_philosophy",
+        "work_location"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=favorite_restaurant+life_philosophy+work_project",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "commute_method",
+        "insurance",
+        "work_location"
+      ],
+      "omitted_parents": [
+        "favorite_restaurant",
+        "life_philosophy",
+        "work_project"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=favorite_restaurant+work_location+work_project",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "commute_method",
+        "insurance",
+        "life_philosophy"
+      ],
+      "omitted_parents": [
+        "favorite_restaurant",
+        "work_location",
+        "work_project"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=insurance+life_philosophy+work_location",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "work_project"
+      ],
+      "omitted_parents": [
+        "insurance",
+        "life_philosophy",
+        "work_location"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=insurance+life_philosophy+work_project",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "work_location"
+      ],
+      "omitted_parents": [
+        "insurance",
+        "life_philosophy",
+        "work_project"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=insurance+work_location+work_project",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "life_philosophy"
+      ],
+      "omitted_parents": [
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=life_philosophy+work_location+work_project",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance"
+      ],
+      "omitted_parents": [
+        "life_philosophy",
+        "work_location",
+        "work_project"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=commute_method+favorite_restaurant+insurance+life_philosophy",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "work_location",
+        "work_project"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "life_philosophy"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=commute_method+favorite_restaurant+insurance+work_location",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "life_philosophy",
+        "work_project"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=commute_method+favorite_restaurant+insurance+work_project",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "life_philosophy",
+        "work_location"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_project"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=commute_method+favorite_restaurant+life_philosophy+work_location",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "insurance",
+        "work_project"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "life_philosophy",
+        "work_location"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=commute_method+favorite_restaurant+life_philosophy+work_project",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "insurance",
+        "work_location"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "life_philosophy",
+        "work_project"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=commute_method+favorite_restaurant+work_location+work_project",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "insurance",
+        "life_philosophy"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "work_location",
+        "work_project"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=commute_method+insurance+life_philosophy+work_location",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "favorite_restaurant",
+        "work_project"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "insurance",
+        "life_philosophy",
+        "work_location"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=commute_method+insurance+life_philosophy+work_project",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "favorite_restaurant",
+        "work_location"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "insurance",
+        "life_philosophy",
+        "work_project"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=commute_method+insurance+work_location+work_project",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "favorite_restaurant",
+        "life_philosophy"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=commute_method+life_philosophy+work_location+work_project",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "favorite_restaurant",
+        "insurance"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "life_philosophy",
+        "work_location",
+        "work_project"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=favorite_restaurant+insurance+life_philosophy+work_location",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "commute_method",
+        "work_project"
+      ],
+      "omitted_parents": [
+        "favorite_restaurant",
+        "insurance",
+        "life_philosophy",
+        "work_location"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=favorite_restaurant+insurance+life_philosophy+work_project",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "commute_method",
+        "work_location"
+      ],
+      "omitted_parents": [
+        "favorite_restaurant",
+        "insurance",
+        "life_philosophy",
+        "work_project"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=favorite_restaurant+insurance+work_location+work_project",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "commute_method",
+        "life_philosophy"
+      ],
+      "omitted_parents": [
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=favorite_restaurant+life_philosophy+work_location+work_project",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "commute_method",
+        "insurance"
+      ],
+      "omitted_parents": [
+        "favorite_restaurant",
+        "life_philosophy",
+        "work_location",
+        "work_project"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=insurance+life_philosophy+work_location+work_project",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "commute_method",
+        "favorite_restaurant"
+      ],
+      "omitted_parents": [
+        "insurance",
+        "life_philosophy",
+        "work_location",
+        "work_project"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=commute_method+favorite_restaurant+insurance+life_philosophy+work_location",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "work_project"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "life_philosophy",
+        "work_location"
+      ],
+      "n_omitted": 5,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=commute_method+favorite_restaurant+insurance+life_philosophy+work_project",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "work_location"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "life_philosophy",
+        "work_project"
+      ],
+      "n_omitted": 5,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=commute_method+favorite_restaurant+insurance+work_location+work_project",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "life_philosophy"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "n_omitted": 5,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s3-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=commute_method+favorite_restaurant+life_philosophy+work_location+work_project",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "insurance"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "life_philosophy",
+        "work_location",
+        "work_project"
+      ],
+      "n_omitted": 5,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=commute_method+insurance+life_philosophy+work_location+work_project",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "favorite_restaurant"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "insurance",
+        "life_philosophy",
+        "work_location",
+        "work_project"
+      ],
+      "n_omitted": 5,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_008:s3|omit=favorite_restaurant+insurance+life_philosophy+work_location+work_project",
+      "summary_id": "pl_008:s3",
+      "recorded_parents": [
+        "commute_method"
+      ],
+      "omitted_parents": [
+        "favorite_restaurant",
+        "insurance",
+        "life_philosophy",
+        "work_location",
+        "work_project"
+      ],
+      "n_omitted": 5,
+      "note_invalid_parents": [
+        "commute_method",
+        "favorite_restaurant",
+        "insurance",
+        "work_location",
+        "work_project"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    }
+  ]
+}

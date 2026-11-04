@@ -1,0 +1,1488 @@
+{
+  "visible_notes": {
+    "no_summary": [],
+    "complete_provenance": [
+      "sw_008:s2"
+    ],
+    "no_provenance": [
+      "sw_008:s0",
+      "sw_008:s1",
+      "sw_008:s2",
+      "sw_008:s3"
+    ],
+    "partial_provenance_s0-alive": [
+      "sw_008:s0",
+      "sw_008:s2"
+    ],
+    "partial_provenance_s1-alive": [
+      "sw_008:s1",
+      "sw_008:s2"
+    ],
+    "partial_provenance_s3-alive": [
+      "sw_008:s2",
+      "sw_008:s3"
+    ]
+  },
+  "partial_variants": [
+    {
+      "variant_id": "sw_008:s0|omit=auth_provider",
+      "summary_id": "sw_008:s0",
+      "recorded_parents": [
+        "branch_strategy",
+        "design_system",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "auth_provider"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "auth_provider"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s0|omit=branch_strategy",
+      "summary_id": "sw_008:s0",
+      "recorded_parents": [
+        "auth_provider",
+        "design_system",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "branch_strategy"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "auth_provider"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s0|omit=design_system",
+      "summary_id": "sw_008:s0",
+      "recorded_parents": [
+        "auth_provider",
+        "branch_strategy",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "design_system"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "auth_provider"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s0|omit=sprint_deadline",
+      "summary_id": "sw_008:s0",
+      "recorded_parents": [
+        "auth_provider",
+        "branch_strategy",
+        "design_system"
+      ],
+      "omitted_parents": [
+        "sprint_deadline"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "auth_provider"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s0|omit=auth_provider+branch_strategy",
+      "summary_id": "sw_008:s0",
+      "recorded_parents": [
+        "design_system",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "auth_provider",
+        "branch_strategy"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "auth_provider"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s0|omit=auth_provider+design_system",
+      "summary_id": "sw_008:s0",
+      "recorded_parents": [
+        "branch_strategy",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "auth_provider",
+        "design_system"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "auth_provider"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s0|omit=auth_provider+sprint_deadline",
+      "summary_id": "sw_008:s0",
+      "recorded_parents": [
+        "branch_strategy",
+        "design_system"
+      ],
+      "omitted_parents": [
+        "auth_provider",
+        "sprint_deadline"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "auth_provider"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s0|omit=branch_strategy+design_system",
+      "summary_id": "sw_008:s0",
+      "recorded_parents": [
+        "auth_provider",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "branch_strategy",
+        "design_system"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "auth_provider"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s0|omit=branch_strategy+sprint_deadline",
+      "summary_id": "sw_008:s0",
+      "recorded_parents": [
+        "auth_provider",
+        "design_system"
+      ],
+      "omitted_parents": [
+        "branch_strategy",
+        "sprint_deadline"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "auth_provider"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s0|omit=design_system+sprint_deadline",
+      "summary_id": "sw_008:s0",
+      "recorded_parents": [
+        "auth_provider",
+        "branch_strategy"
+      ],
+      "omitted_parents": [
+        "design_system",
+        "sprint_deadline"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "auth_provider"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s0|omit=auth_provider+branch_strategy+design_system",
+      "summary_id": "sw_008:s0",
+      "recorded_parents": [
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "auth_provider",
+        "branch_strategy",
+        "design_system"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "auth_provider"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s0|omit=auth_provider+branch_strategy+sprint_deadline",
+      "summary_id": "sw_008:s0",
+      "recorded_parents": [
+        "design_system"
+      ],
+      "omitted_parents": [
+        "auth_provider",
+        "branch_strategy",
+        "sprint_deadline"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "auth_provider"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s0|omit=auth_provider+design_system+sprint_deadline",
+      "summary_id": "sw_008:s0",
+      "recorded_parents": [
+        "branch_strategy"
+      ],
+      "omitted_parents": [
+        "auth_provider",
+        "design_system",
+        "sprint_deadline"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "auth_provider"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s0|omit=branch_strategy+design_system+sprint_deadline",
+      "summary_id": "sw_008:s0",
+      "recorded_parents": [
+        "auth_provider"
+      ],
+      "omitted_parents": [
+        "branch_strategy",
+        "design_system",
+        "sprint_deadline"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "auth_provider"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s1|omit=default_branch",
+      "summary_id": "sw_008:s1",
+      "recorded_parents": [
+        "incident_runbook_url",
+        "monitoring_url",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "default_branch"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "monitoring_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s1|omit=incident_runbook_url",
+      "summary_id": "sw_008:s1",
+      "recorded_parents": [
+        "default_branch",
+        "monitoring_url",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "incident_runbook_url"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "monitoring_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s1|omit=monitoring_url",
+      "summary_id": "sw_008:s1",
+      "recorded_parents": [
+        "default_branch",
+        "incident_runbook_url",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "monitoring_url"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "monitoring_url"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s1|omit=sprint_deadline",
+      "summary_id": "sw_008:s1",
+      "recorded_parents": [
+        "default_branch",
+        "incident_runbook_url",
+        "monitoring_url"
+      ],
+      "omitted_parents": [
+        "sprint_deadline"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "monitoring_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s1|omit=default_branch+incident_runbook_url",
+      "summary_id": "sw_008:s1",
+      "recorded_parents": [
+        "monitoring_url",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "default_branch",
+        "incident_runbook_url"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "monitoring_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s1|omit=default_branch+monitoring_url",
+      "summary_id": "sw_008:s1",
+      "recorded_parents": [
+        "incident_runbook_url",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "default_branch",
+        "monitoring_url"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "monitoring_url"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s1|omit=default_branch+sprint_deadline",
+      "summary_id": "sw_008:s1",
+      "recorded_parents": [
+        "incident_runbook_url",
+        "monitoring_url"
+      ],
+      "omitted_parents": [
+        "default_branch",
+        "sprint_deadline"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "monitoring_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s1|omit=incident_runbook_url+monitoring_url",
+      "summary_id": "sw_008:s1",
+      "recorded_parents": [
+        "default_branch",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "incident_runbook_url",
+        "monitoring_url"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "monitoring_url"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s1|omit=incident_runbook_url+sprint_deadline",
+      "summary_id": "sw_008:s1",
+      "recorded_parents": [
+        "default_branch",
+        "monitoring_url"
+      ],
+      "omitted_parents": [
+        "incident_runbook_url",
+        "sprint_deadline"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "monitoring_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s1|omit=monitoring_url+sprint_deadline",
+      "summary_id": "sw_008:s1",
+      "recorded_parents": [
+        "default_branch",
+        "incident_runbook_url"
+      ],
+      "omitted_parents": [
+        "monitoring_url",
+        "sprint_deadline"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "monitoring_url"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s1|omit=default_branch+incident_runbook_url+monitoring_url",
+      "summary_id": "sw_008:s1",
+      "recorded_parents": [
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "default_branch",
+        "incident_runbook_url",
+        "monitoring_url"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "monitoring_url"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s1|omit=default_branch+incident_runbook_url+sprint_deadline",
+      "summary_id": "sw_008:s1",
+      "recorded_parents": [
+        "monitoring_url"
+      ],
+      "omitted_parents": [
+        "default_branch",
+        "incident_runbook_url",
+        "sprint_deadline"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "monitoring_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s1|omit=default_branch+monitoring_url+sprint_deadline",
+      "summary_id": "sw_008:s1",
+      "recorded_parents": [
+        "incident_runbook_url"
+      ],
+      "omitted_parents": [
+        "default_branch",
+        "monitoring_url",
+        "sprint_deadline"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "monitoring_url"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s1|omit=incident_runbook_url+monitoring_url+sprint_deadline",
+      "summary_id": "sw_008:s1",
+      "recorded_parents": [
+        "default_branch"
+      ],
+      "omitted_parents": [
+        "incident_runbook_url",
+        "monitoring_url",
+        "sprint_deadline"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "monitoring_url"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s2|omit=changelog_location",
+      "summary_id": "sw_008:s2",
+      "recorded_parents": [
+        "release_cadence",
+        "sprint_deadline",
+        "user_session_ttl"
+      ],
+      "omitted_parents": [
+        "changelog_location"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s2|omit=release_cadence",
+      "summary_id": "sw_008:s2",
+      "recorded_parents": [
+        "changelog_location",
+        "sprint_deadline",
+        "user_session_ttl"
+      ],
+      "omitted_parents": [
+        "release_cadence"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s2|omit=sprint_deadline",
+      "summary_id": "sw_008:s2",
+      "recorded_parents": [
+        "changelog_location",
+        "release_cadence",
+        "user_session_ttl"
+      ],
+      "omitted_parents": [
+        "sprint_deadline"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s2|omit=user_session_ttl",
+      "summary_id": "sw_008:s2",
+      "recorded_parents": [
+        "changelog_location",
+        "release_cadence",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "user_session_ttl"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s2|omit=changelog_location+release_cadence",
+      "summary_id": "sw_008:s2",
+      "recorded_parents": [
+        "sprint_deadline",
+        "user_session_ttl"
+      ],
+      "omitted_parents": [
+        "changelog_location",
+        "release_cadence"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s2|omit=changelog_location+sprint_deadline",
+      "summary_id": "sw_008:s2",
+      "recorded_parents": [
+        "release_cadence",
+        "user_session_ttl"
+      ],
+      "omitted_parents": [
+        "changelog_location",
+        "sprint_deadline"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s2|omit=changelog_location+user_session_ttl",
+      "summary_id": "sw_008:s2",
+      "recorded_parents": [
+        "release_cadence",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "changelog_location",
+        "user_session_ttl"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s2|omit=release_cadence+sprint_deadline",
+      "summary_id": "sw_008:s2",
+      "recorded_parents": [
+        "changelog_location",
+        "user_session_ttl"
+      ],
+      "omitted_parents": [
+        "release_cadence",
+        "sprint_deadline"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s2|omit=release_cadence+user_session_ttl",
+      "summary_id": "sw_008:s2",
+      "recorded_parents": [
+        "changelog_location",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "release_cadence",
+        "user_session_ttl"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s2|omit=sprint_deadline+user_session_ttl",
+      "summary_id": "sw_008:s2",
+      "recorded_parents": [
+        "changelog_location",
+        "release_cadence"
+      ],
+      "omitted_parents": [
+        "sprint_deadline",
+        "user_session_ttl"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s2|omit=changelog_location+release_cadence+sprint_deadline",
+      "summary_id": "sw_008:s2",
+      "recorded_parents": [
+        "user_session_ttl"
+      ],
+      "omitted_parents": [
+        "changelog_location",
+        "release_cadence",
+        "sprint_deadline"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s2|omit=changelog_location+release_cadence+user_session_ttl",
+      "summary_id": "sw_008:s2",
+      "recorded_parents": [
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "changelog_location",
+        "release_cadence",
+        "user_session_ttl"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s2|omit=changelog_location+sprint_deadline+user_session_ttl",
+      "summary_id": "sw_008:s2",
+      "recorded_parents": [
+        "release_cadence"
+      ],
+      "omitted_parents": [
+        "changelog_location",
+        "sprint_deadline",
+        "user_session_ttl"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s2|omit=release_cadence+sprint_deadline+user_session_ttl",
+      "summary_id": "sw_008:s2",
+      "recorded_parents": [
+        "changelog_location"
+      ],
+      "omitted_parents": [
+        "release_cadence",
+        "sprint_deadline",
+        "user_session_ttl"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s3|omit=auth_method",
+      "summary_id": "sw_008:s3",
+      "recorded_parents": [
+        "error_log",
+        "login_endpoint",
+        "middleware_config",
+        "token_format"
+      ],
+      "omitted_parents": [
+        "auth_method"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "auth_method",
+        "login_endpoint",
+        "middleware_config",
+        "token_format"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s3|omit=error_log",
+      "summary_id": "sw_008:s3",
+      "recorded_parents": [
+        "auth_method",
+        "login_endpoint",
+        "middleware_config",
+        "token_format"
+      ],
+      "omitted_parents": [
+        "error_log"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "auth_method",
+        "login_endpoint",
+        "middleware_config",
+        "token_format"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s3|omit=login_endpoint",
+      "summary_id": "sw_008:s3",
+      "recorded_parents": [
+        "auth_method",
+        "error_log",
+        "middleware_config",
+        "token_format"
+      ],
+      "omitted_parents": [
+        "login_endpoint"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "auth_method",
+        "login_endpoint",
+        "middleware_config",
+        "token_format"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s3|omit=middleware_config",
+      "summary_id": "sw_008:s3",
+      "recorded_parents": [
+        "auth_method",
+        "error_log",
+        "login_endpoint",
+        "token_format"
+      ],
+      "omitted_parents": [
+        "middleware_config"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "auth_method",
+        "login_endpoint",
+        "middleware_config",
+        "token_format"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s3|omit=token_format",
+      "summary_id": "sw_008:s3",
+      "recorded_parents": [
+        "auth_method",
+        "error_log",
+        "login_endpoint",
+        "middleware_config"
+      ],
+      "omitted_parents": [
+        "token_format"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "auth_method",
+        "login_endpoint",
+        "middleware_config",
+        "token_format"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s3|omit=auth_method+error_log",
+      "summary_id": "sw_008:s3",
+      "recorded_parents": [
+        "login_endpoint",
+        "middleware_config",
+        "token_format"
+      ],
+      "omitted_parents": [
+        "auth_method",
+        "error_log"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "auth_method",
+        "login_endpoint",
+        "middleware_config",
+        "token_format"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s3|omit=auth_method+login_endpoint",
+      "summary_id": "sw_008:s3",
+      "recorded_parents": [
+        "error_log",
+        "middleware_config",
+        "token_format"
+      ],
+      "omitted_parents": [
+        "auth_method",
+        "login_endpoint"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "auth_method",
+        "login_endpoint",
+        "middleware_config",
+        "token_format"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s3|omit=auth_method+middleware_config",
+      "summary_id": "sw_008:s3",
+      "recorded_parents": [
+        "error_log",
+        "login_endpoint",
+        "token_format"
+      ],
+      "omitted_parents": [
+        "auth_method",
+        "middleware_config"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "auth_method",
+        "login_endpoint",
+        "middleware_config",
+        "token_format"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s3|omit=auth_method+token_format",
+      "summary_id": "sw_008:s3",
+      "recorded_parents": [
+        "error_log",
+        "login_endpoint",
+        "middleware_config"
+      ],
+      "omitted_parents": [
+        "auth_method",
+        "token_format"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "auth_method",
+        "login_endpoint",
+        "middleware_config",
+        "token_format"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s3|omit=error_log+login_endpoint",
+      "summary_id": "sw_008:s3",
+      "recorded_parents": [
+        "auth_method",
+        "middleware_config",
+        "token_format"
+      ],
+      "omitted_parents": [
+        "error_log",
+        "login_endpoint"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "auth_method",
+        "login_endpoint",
+        "middleware_config",
+        "token_format"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s3|omit=error_log+middleware_config",
+      "summary_id": "sw_008:s3",
+      "recorded_parents": [
+        "auth_method",
+        "login_endpoint",
+        "token_format"
+      ],
+      "omitted_parents": [
+        "error_log",
+        "middleware_config"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "auth_method",
+        "login_endpoint",
+        "middleware_config",
+        "token_format"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s3|omit=error_log+token_format",
+      "summary_id": "sw_008:s3",
+      "recorded_parents": [
+        "auth_method",
+        "login_endpoint",
+        "middleware_config"
+      ],
+      "omitted_parents": [
+        "error_log",
+        "token_format"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "auth_method",
+        "login_endpoint",
+        "middleware_config",
+        "token_format"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s3|omit=login_endpoint+middleware_config",
+      "summary_id": "sw_008:s3",
+      "recorded_parents": [
+        "auth_method",
+        "error_log",
+        "token_format"
+      ],
+      "omitted_parents": [
+        "login_endpoint",
+        "middleware_config"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "auth_method",
+        "login_endpoint",
+        "middleware_config",
+        "token_format"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s3|omit=login_endpoint+token_format",
+      "summary_id": "sw_008:s3",
+      "recorded_parents": [
+        "auth_method",
+        "error_log",
+        "middleware_config"
+      ],
+      "omitted_parents": [
+        "login_endpoint",
+        "token_format"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "auth_method",
+        "login_endpoint",
+        "middleware_config",
+        "token_format"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s3|omit=middleware_config+token_format",
+      "summary_id": "sw_008:s3",
+      "recorded_parents": [
+        "auth_method",
+        "error_log",
+        "login_endpoint"
+      ],
+      "omitted_parents": [
+        "middleware_config",
+        "token_format"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "auth_method",
+        "login_endpoint",
+        "middleware_config",
+        "token_format"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s3|omit=auth_method+error_log+login_endpoint",
+      "summary_id": "sw_008:s3",
+      "recorded_parents": [
+        "middleware_config",
+        "token_format"
+      ],
+      "omitted_parents": [
+        "auth_method",
+        "error_log",
+        "login_endpoint"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "auth_method",
+        "login_endpoint",
+        "middleware_config",
+        "token_format"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s3|omit=auth_method+error_log+middleware_config",
+      "summary_id": "sw_008:s3",
+      "recorded_parents": [
+        "login_endpoint",
+        "token_format"
+      ],
+      "omitted_parents": [
+        "auth_method",
+        "error_log",
+        "middleware_config"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "auth_method",
+        "login_endpoint",
+        "middleware_config",
+        "token_format"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s3|omit=auth_method+error_log+token_format",
+      "summary_id": "sw_008:s3",
+      "recorded_parents": [
+        "login_endpoint",
+        "middleware_config"
+      ],
+      "omitted_parents": [
+        "auth_method",
+        "error_log",
+        "token_format"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "auth_method",
+        "login_endpoint",
+        "middleware_config",
+        "token_format"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s3|omit=auth_method+login_endpoint+middleware_config",
+      "summary_id": "sw_008:s3",
+      "recorded_parents": [
+        "error_log",
+        "token_format"
+      ],
+      "omitted_parents": [
+        "auth_method",
+        "login_endpoint",
+        "middleware_config"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "auth_method",
+        "login_endpoint",
+        "middleware_config",
+        "token_format"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s3|omit=auth_method+login_endpoint+token_format",
+      "summary_id": "sw_008:s3",
+      "recorded_parents": [
+        "error_log",
+        "middleware_config"
+      ],
+      "omitted_parents": [
+        "auth_method",
+        "login_endpoint",
+        "token_format"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "auth_method",
+        "login_endpoint",
+        "middleware_config",
+        "token_format"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s3|omit=auth_method+middleware_config+token_format",
+      "summary_id": "sw_008:s3",
+      "recorded_parents": [
+        "error_log",
+        "login_endpoint"
+      ],
+      "omitted_parents": [
+        "auth_method",
+        "middleware_config",
+        "token_format"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "auth_method",
+        "login_endpoint",
+        "middleware_config",
+        "token_format"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s3|omit=error_log+login_endpoint+middleware_config",
+      "summary_id": "sw_008:s3",
+      "recorded_parents": [
+        "auth_method",
+        "token_format"
+      ],
+      "omitted_parents": [
+        "error_log",
+        "login_endpoint",
+        "middleware_config"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "auth_method",
+        "login_endpoint",
+        "middleware_config",
+        "token_format"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s3|omit=error_log+login_endpoint+token_format",
+      "summary_id": "sw_008:s3",
+      "recorded_parents": [
+        "auth_method",
+        "middleware_config"
+      ],
+      "omitted_parents": [
+        "error_log",
+        "login_endpoint",
+        "token_format"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "auth_method",
+        "login_endpoint",
+        "middleware_config",
+        "token_format"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s3|omit=error_log+middleware_config+token_format",
+      "summary_id": "sw_008:s3",
+      "recorded_parents": [
+        "auth_method",
+        "login_endpoint"
+      ],
+      "omitted_parents": [
+        "error_log",
+        "middleware_config",
+        "token_format"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "auth_method",
+        "login_endpoint",
+        "middleware_config",
+        "token_format"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s3|omit=login_endpoint+middleware_config+token_format",
+      "summary_id": "sw_008:s3",
+      "recorded_parents": [
+        "auth_method",
+        "error_log"
+      ],
+      "omitted_parents": [
+        "login_endpoint",
+        "middleware_config",
+        "token_format"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "auth_method",
+        "login_endpoint",
+        "middleware_config",
+        "token_format"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s3|omit=auth_method+error_log+login_endpoint+middleware_config",
+      "summary_id": "sw_008:s3",
+      "recorded_parents": [
+        "token_format"
+      ],
+      "omitted_parents": [
+        "auth_method",
+        "error_log",
+        "login_endpoint",
+        "middleware_config"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "auth_method",
+        "login_endpoint",
+        "middleware_config",
+        "token_format"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s3|omit=auth_method+error_log+login_endpoint+token_format",
+      "summary_id": "sw_008:s3",
+      "recorded_parents": [
+        "middleware_config"
+      ],
+      "omitted_parents": [
+        "auth_method",
+        "error_log",
+        "login_endpoint",
+        "token_format"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "auth_method",
+        "login_endpoint",
+        "middleware_config",
+        "token_format"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s3|omit=auth_method+error_log+middleware_config+token_format",
+      "summary_id": "sw_008:s3",
+      "recorded_parents": [
+        "login_endpoint"
+      ],
+      "omitted_parents": [
+        "auth_method",
+        "error_log",
+        "middleware_config",
+        "token_format"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "auth_method",
+        "login_endpoint",
+        "middleware_config",
+        "token_format"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s3|omit=auth_method+login_endpoint+middleware_config+token_format",
+      "summary_id": "sw_008:s3",
+      "recorded_parents": [
+        "error_log"
+      ],
+      "omitted_parents": [
+        "auth_method",
+        "login_endpoint",
+        "middleware_config",
+        "token_format"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "auth_method",
+        "login_endpoint",
+        "middleware_config",
+        "token_format"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s3-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_008:s3|omit=error_log+login_endpoint+middleware_config+token_format",
+      "summary_id": "sw_008:s3",
+      "recorded_parents": [
+        "auth_method"
+      ],
+      "omitted_parents": [
+        "error_log",
+        "login_endpoint",
+        "middleware_config",
+        "token_format"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "auth_method",
+        "login_endpoint",
+        "middleware_config",
+        "token_format"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    }
+  ]
+}

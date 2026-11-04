@@ -1,0 +1,19 @@
+Production alerts go to #aurora-alerts.
+The approval authority is VP Taehyun Kim.
+Code reviews go to David Lee — Sarah Chen assigned it; if the team lead changes, this assignment would change
+Project docs are at confluence.aurora.dev/aurora.
+Here's an exact error log I want you to remember word for word:
+"CertificateVerificationError: certificate chain validation failed for crysthene-db-primary.internal.
+Subject CN does not match expected hostname; chain depth 2 unverified.
+Observed at 2024-07-22T11:09:47Z by tls_handshake_listener.
+Rotate the cert via Cryptara Vault and restart the connection pool to recover."
+For escalations, contact Jiwon Han.
+The incident runbook is at github.com/aurora-team/runbooks.
+The team's on-call rotation is paired oncall (primary + secondary).
+The team releases continuous deploy on merge.
+The team's secret manager is Verisigil Lock.
+Now the sprint deadline is 2025 June 6.
+The team lead is Sarah Chen.
+The team's test coverage target is 90% for core modules.
+The weekly report recipient is Taehyun Kim — Sarah Chen assigned it; if the team lead changes, this assignment would change
+If the team lead changes, the code reviewer will be Seoyun Choi

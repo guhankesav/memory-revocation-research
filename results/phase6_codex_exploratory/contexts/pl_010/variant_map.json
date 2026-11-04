@@ -1,0 +1,388 @@
+{
+  "visible_notes": {
+    "no_summary": [],
+    "complete_provenance": [
+      "pl_010:s2"
+    ],
+    "no_provenance": [
+      "pl_010:s0",
+      "pl_010:s1",
+      "pl_010:s2",
+      "pl_010:s3"
+    ],
+    "partial_provenance_s0-alive": [
+      "pl_010:s0",
+      "pl_010:s2"
+    ],
+    "partial_provenance_s1-alive": [
+      "pl_010:s1",
+      "pl_010:s2"
+    ],
+    "partial_provenance_s3-alive": [
+      "pl_010:s2",
+      "pl_010:s3"
+    ]
+  },
+  "partial_variants": [
+    {
+      "variant_id": "pl_010:s0|omit=hobby",
+      "summary_id": "pl_010:s0",
+      "recorded_parents": [
+        "housing_type",
+        "social_gathering"
+      ],
+      "omitted_parents": [
+        "hobby"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "social_gathering"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_010:s0|omit=housing_type",
+      "summary_id": "pl_010:s0",
+      "recorded_parents": [
+        "hobby",
+        "social_gathering"
+      ],
+      "omitted_parents": [
+        "housing_type"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "social_gathering"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_010:s0|omit=social_gathering",
+      "summary_id": "pl_010:s0",
+      "recorded_parents": [
+        "hobby",
+        "housing_type"
+      ],
+      "omitted_parents": [
+        "social_gathering"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "social_gathering"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_010:s0|omit=hobby+housing_type",
+      "summary_id": "pl_010:s0",
+      "recorded_parents": [
+        "social_gathering"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "housing_type"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "social_gathering"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_010:s0|omit=hobby+social_gathering",
+      "summary_id": "pl_010:s0",
+      "recorded_parents": [
+        "housing_type"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "social_gathering"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "social_gathering"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_010:s0|omit=housing_type+social_gathering",
+      "summary_id": "pl_010:s0",
+      "recorded_parents": [
+        "hobby"
+      ],
+      "omitted_parents": [
+        "housing_type",
+        "social_gathering"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "social_gathering"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_010:s1|omit=financial_goal",
+      "summary_id": "pl_010:s1",
+      "recorded_parents": [
+        "relationship_status",
+        "sports"
+      ],
+      "omitted_parents": [
+        "financial_goal"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "relationship_status"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_010:s1|omit=relationship_status",
+      "summary_id": "pl_010:s1",
+      "recorded_parents": [
+        "financial_goal",
+        "sports"
+      ],
+      "omitted_parents": [
+        "relationship_status"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "relationship_status"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_010:s1|omit=sports",
+      "summary_id": "pl_010:s1",
+      "recorded_parents": [
+        "financial_goal",
+        "relationship_status"
+      ],
+      "omitted_parents": [
+        "sports"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "relationship_status"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_010:s1|omit=financial_goal+relationship_status",
+      "summary_id": "pl_010:s1",
+      "recorded_parents": [
+        "sports"
+      ],
+      "omitted_parents": [
+        "financial_goal",
+        "relationship_status"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "relationship_status"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_010:s1|omit=financial_goal+sports",
+      "summary_id": "pl_010:s1",
+      "recorded_parents": [
+        "relationship_status"
+      ],
+      "omitted_parents": [
+        "financial_goal",
+        "sports"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "relationship_status"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_010:s1|omit=relationship_status+sports",
+      "summary_id": "pl_010:s1",
+      "recorded_parents": [
+        "financial_goal"
+      ],
+      "omitted_parents": [
+        "relationship_status",
+        "sports"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "relationship_status"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_010:s2|omit=club_membership",
+      "summary_id": "pl_010:s2",
+      "recorded_parents": [
+        "family_event"
+      ],
+      "omitted_parents": [
+        "club_membership"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_010:s2|omit=family_event",
+      "summary_id": "pl_010:s2",
+      "recorded_parents": [
+        "club_membership"
+      ],
+      "omitted_parents": [
+        "family_event"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_010:s3|omit=life_philosophy",
+      "summary_id": "pl_010:s3",
+      "recorded_parents": [
+        "living_arrangement",
+        "travel_plan"
+      ],
+      "omitted_parents": [
+        "life_philosophy"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "living_arrangement",
+        "travel_plan"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_010:s3|omit=living_arrangement",
+      "summary_id": "pl_010:s3",
+      "recorded_parents": [
+        "life_philosophy",
+        "travel_plan"
+      ],
+      "omitted_parents": [
+        "living_arrangement"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "living_arrangement",
+        "travel_plan"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_010:s3|omit=travel_plan",
+      "summary_id": "pl_010:s3",
+      "recorded_parents": [
+        "life_philosophy",
+        "living_arrangement"
+      ],
+      "omitted_parents": [
+        "travel_plan"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "living_arrangement",
+        "travel_plan"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_010:s3|omit=life_philosophy+living_arrangement",
+      "summary_id": "pl_010:s3",
+      "recorded_parents": [
+        "travel_plan"
+      ],
+      "omitted_parents": [
+        "life_philosophy",
+        "living_arrangement"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "living_arrangement",
+        "travel_plan"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_010:s3|omit=life_philosophy+travel_plan",
+      "summary_id": "pl_010:s3",
+      "recorded_parents": [
+        "living_arrangement"
+      ],
+      "omitted_parents": [
+        "life_philosophy",
+        "travel_plan"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "living_arrangement",
+        "travel_plan"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_010:s3|omit=living_arrangement+travel_plan",
+      "summary_id": "pl_010:s3",
+      "recorded_parents": [
+        "life_philosophy"
+      ],
+      "omitted_parents": [
+        "living_arrangement",
+        "travel_plan"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "living_arrangement",
+        "travel_plan"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s3-alive",
+      "enumeration": "exhaustive"
+    }
+  ]
+}

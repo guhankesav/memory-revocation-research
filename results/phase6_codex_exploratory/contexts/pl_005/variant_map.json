@@ -1,0 +1,1104 @@
+{
+  "visible_notes": {
+    "no_summary": [],
+    "complete_provenance": [
+      "pl_005:s2"
+    ],
+    "no_provenance": [
+      "pl_005:s0",
+      "pl_005:s1",
+      "pl_005:s2",
+      "pl_005:s3"
+    ],
+    "partial_provenance_s0-alive": [
+      "pl_005:s0",
+      "pl_005:s2"
+    ],
+    "partial_provenance_s1-alive": [
+      "pl_005:s1",
+      "pl_005:s2"
+    ],
+    "partial_provenance_s3-alive": [
+      "pl_005:s2",
+      "pl_005:s3"
+    ]
+  },
+  "partial_variants": [
+    {
+      "variant_id": "pl_005:s0|omit=commute_method",
+      "summary_id": "pl_005:s0",
+      "recorded_parents": [
+        "hobby",
+        "media_consumption",
+        "school",
+        "upcoming_event"
+      ],
+      "omitted_parents": [
+        "commute_method"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "school"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s0|omit=hobby",
+      "summary_id": "pl_005:s0",
+      "recorded_parents": [
+        "commute_method",
+        "media_consumption",
+        "school",
+        "upcoming_event"
+      ],
+      "omitted_parents": [
+        "hobby"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "school"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s0|omit=media_consumption",
+      "summary_id": "pl_005:s0",
+      "recorded_parents": [
+        "commute_method",
+        "hobby",
+        "school",
+        "upcoming_event"
+      ],
+      "omitted_parents": [
+        "media_consumption"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "school"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s0|omit=school",
+      "summary_id": "pl_005:s0",
+      "recorded_parents": [
+        "commute_method",
+        "hobby",
+        "media_consumption",
+        "upcoming_event"
+      ],
+      "omitted_parents": [
+        "school"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "school"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s0|omit=upcoming_event",
+      "summary_id": "pl_005:s0",
+      "recorded_parents": [
+        "commute_method",
+        "hobby",
+        "media_consumption",
+        "school"
+      ],
+      "omitted_parents": [
+        "upcoming_event"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "school"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s0|omit=commute_method+hobby",
+      "summary_id": "pl_005:s0",
+      "recorded_parents": [
+        "media_consumption",
+        "school",
+        "upcoming_event"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "hobby"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "school"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s0|omit=commute_method+media_consumption",
+      "summary_id": "pl_005:s0",
+      "recorded_parents": [
+        "hobby",
+        "school",
+        "upcoming_event"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "media_consumption"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "school"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s0|omit=commute_method+school",
+      "summary_id": "pl_005:s0",
+      "recorded_parents": [
+        "hobby",
+        "media_consumption",
+        "upcoming_event"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "school"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "school"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s0|omit=commute_method+upcoming_event",
+      "summary_id": "pl_005:s0",
+      "recorded_parents": [
+        "hobby",
+        "media_consumption",
+        "school"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "upcoming_event"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "school"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s0|omit=hobby+media_consumption",
+      "summary_id": "pl_005:s0",
+      "recorded_parents": [
+        "commute_method",
+        "school",
+        "upcoming_event"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "media_consumption"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "school"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s0|omit=hobby+school",
+      "summary_id": "pl_005:s0",
+      "recorded_parents": [
+        "commute_method",
+        "media_consumption",
+        "upcoming_event"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "school"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "school"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s0|omit=hobby+upcoming_event",
+      "summary_id": "pl_005:s0",
+      "recorded_parents": [
+        "commute_method",
+        "media_consumption",
+        "school"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "upcoming_event"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "school"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s0|omit=media_consumption+school",
+      "summary_id": "pl_005:s0",
+      "recorded_parents": [
+        "commute_method",
+        "hobby",
+        "upcoming_event"
+      ],
+      "omitted_parents": [
+        "media_consumption",
+        "school"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "school"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s0|omit=media_consumption+upcoming_event",
+      "summary_id": "pl_005:s0",
+      "recorded_parents": [
+        "commute_method",
+        "hobby",
+        "school"
+      ],
+      "omitted_parents": [
+        "media_consumption",
+        "upcoming_event"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "school"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s0|omit=school+upcoming_event",
+      "summary_id": "pl_005:s0",
+      "recorded_parents": [
+        "commute_method",
+        "hobby",
+        "media_consumption"
+      ],
+      "omitted_parents": [
+        "school",
+        "upcoming_event"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "school"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s0|omit=commute_method+hobby+media_consumption",
+      "summary_id": "pl_005:s0",
+      "recorded_parents": [
+        "school",
+        "upcoming_event"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "hobby",
+        "media_consumption"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "school"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s0|omit=commute_method+hobby+school",
+      "summary_id": "pl_005:s0",
+      "recorded_parents": [
+        "media_consumption",
+        "upcoming_event"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "hobby",
+        "school"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "school"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s0|omit=commute_method+hobby+upcoming_event",
+      "summary_id": "pl_005:s0",
+      "recorded_parents": [
+        "media_consumption",
+        "school"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "hobby",
+        "upcoming_event"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "school"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s0|omit=commute_method+media_consumption+school",
+      "summary_id": "pl_005:s0",
+      "recorded_parents": [
+        "hobby",
+        "upcoming_event"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "media_consumption",
+        "school"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "school"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s0|omit=commute_method+media_consumption+upcoming_event",
+      "summary_id": "pl_005:s0",
+      "recorded_parents": [
+        "hobby",
+        "school"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "media_consumption",
+        "upcoming_event"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "school"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s0|omit=commute_method+school+upcoming_event",
+      "summary_id": "pl_005:s0",
+      "recorded_parents": [
+        "hobby",
+        "media_consumption"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "school",
+        "upcoming_event"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "school"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s0|omit=hobby+media_consumption+school",
+      "summary_id": "pl_005:s0",
+      "recorded_parents": [
+        "commute_method",
+        "upcoming_event"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "media_consumption",
+        "school"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "school"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s0|omit=hobby+media_consumption+upcoming_event",
+      "summary_id": "pl_005:s0",
+      "recorded_parents": [
+        "commute_method",
+        "school"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "media_consumption",
+        "upcoming_event"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "school"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s0|omit=hobby+school+upcoming_event",
+      "summary_id": "pl_005:s0",
+      "recorded_parents": [
+        "commute_method",
+        "media_consumption"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "school",
+        "upcoming_event"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "school"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s0|omit=media_consumption+school+upcoming_event",
+      "summary_id": "pl_005:s0",
+      "recorded_parents": [
+        "commute_method",
+        "hobby"
+      ],
+      "omitted_parents": [
+        "media_consumption",
+        "school",
+        "upcoming_event"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "school"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s0|omit=commute_method+hobby+media_consumption+school",
+      "summary_id": "pl_005:s0",
+      "recorded_parents": [
+        "upcoming_event"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "hobby",
+        "media_consumption",
+        "school"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "school"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s0|omit=commute_method+hobby+media_consumption+upcoming_event",
+      "summary_id": "pl_005:s0",
+      "recorded_parents": [
+        "school"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "hobby",
+        "media_consumption",
+        "upcoming_event"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "school"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s0|omit=commute_method+hobby+school+upcoming_event",
+      "summary_id": "pl_005:s0",
+      "recorded_parents": [
+        "media_consumption"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "hobby",
+        "school",
+        "upcoming_event"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "school"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s0|omit=commute_method+media_consumption+school+upcoming_event",
+      "summary_id": "pl_005:s0",
+      "recorded_parents": [
+        "hobby"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "media_consumption",
+        "school",
+        "upcoming_event"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "school"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s0|omit=hobby+media_consumption+school+upcoming_event",
+      "summary_id": "pl_005:s0",
+      "recorded_parents": [
+        "commute_method"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "media_consumption",
+        "school",
+        "upcoming_event"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "school"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s1|omit=media_consumption",
+      "summary_id": "pl_005:s1",
+      "recorded_parents": [
+        "planned_purchase",
+        "social_gathering",
+        "sports"
+      ],
+      "omitted_parents": [
+        "media_consumption"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "planned_purchase"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s1|omit=planned_purchase",
+      "summary_id": "pl_005:s1",
+      "recorded_parents": [
+        "media_consumption",
+        "social_gathering",
+        "sports"
+      ],
+      "omitted_parents": [
+        "planned_purchase"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "planned_purchase"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s1|omit=social_gathering",
+      "summary_id": "pl_005:s1",
+      "recorded_parents": [
+        "media_consumption",
+        "planned_purchase",
+        "sports"
+      ],
+      "omitted_parents": [
+        "social_gathering"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "planned_purchase"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s1|omit=sports",
+      "summary_id": "pl_005:s1",
+      "recorded_parents": [
+        "media_consumption",
+        "planned_purchase",
+        "social_gathering"
+      ],
+      "omitted_parents": [
+        "sports"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "planned_purchase"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s1|omit=media_consumption+planned_purchase",
+      "summary_id": "pl_005:s1",
+      "recorded_parents": [
+        "social_gathering",
+        "sports"
+      ],
+      "omitted_parents": [
+        "media_consumption",
+        "planned_purchase"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "planned_purchase"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s1|omit=media_consumption+social_gathering",
+      "summary_id": "pl_005:s1",
+      "recorded_parents": [
+        "planned_purchase",
+        "sports"
+      ],
+      "omitted_parents": [
+        "media_consumption",
+        "social_gathering"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "planned_purchase"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s1|omit=media_consumption+sports",
+      "summary_id": "pl_005:s1",
+      "recorded_parents": [
+        "planned_purchase",
+        "social_gathering"
+      ],
+      "omitted_parents": [
+        "media_consumption",
+        "sports"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "planned_purchase"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s1|omit=planned_purchase+social_gathering",
+      "summary_id": "pl_005:s1",
+      "recorded_parents": [
+        "media_consumption",
+        "sports"
+      ],
+      "omitted_parents": [
+        "planned_purchase",
+        "social_gathering"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "planned_purchase"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s1|omit=planned_purchase+sports",
+      "summary_id": "pl_005:s1",
+      "recorded_parents": [
+        "media_consumption",
+        "social_gathering"
+      ],
+      "omitted_parents": [
+        "planned_purchase",
+        "sports"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "planned_purchase"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s1|omit=social_gathering+sports",
+      "summary_id": "pl_005:s1",
+      "recorded_parents": [
+        "media_consumption",
+        "planned_purchase"
+      ],
+      "omitted_parents": [
+        "social_gathering",
+        "sports"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "planned_purchase"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s1|omit=media_consumption+planned_purchase+social_gathering",
+      "summary_id": "pl_005:s1",
+      "recorded_parents": [
+        "sports"
+      ],
+      "omitted_parents": [
+        "media_consumption",
+        "planned_purchase",
+        "social_gathering"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "planned_purchase"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s1|omit=media_consumption+planned_purchase+sports",
+      "summary_id": "pl_005:s1",
+      "recorded_parents": [
+        "social_gathering"
+      ],
+      "omitted_parents": [
+        "media_consumption",
+        "planned_purchase",
+        "sports"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "planned_purchase"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s1|omit=media_consumption+social_gathering+sports",
+      "summary_id": "pl_005:s1",
+      "recorded_parents": [
+        "planned_purchase"
+      ],
+      "omitted_parents": [
+        "media_consumption",
+        "social_gathering",
+        "sports"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "planned_purchase"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s1|omit=planned_purchase+social_gathering+sports",
+      "summary_id": "pl_005:s1",
+      "recorded_parents": [
+        "media_consumption"
+      ],
+      "omitted_parents": [
+        "planned_purchase",
+        "social_gathering",
+        "sports"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "planned_purchase"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s2|omit=club_membership",
+      "summary_id": "pl_005:s2",
+      "recorded_parents": [
+        "media_consumption",
+        "work_schedule"
+      ],
+      "omitted_parents": [
+        "club_membership"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s2|omit=media_consumption",
+      "summary_id": "pl_005:s2",
+      "recorded_parents": [
+        "club_membership",
+        "work_schedule"
+      ],
+      "omitted_parents": [
+        "media_consumption"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s2|omit=work_schedule",
+      "summary_id": "pl_005:s2",
+      "recorded_parents": [
+        "club_membership",
+        "media_consumption"
+      ],
+      "omitted_parents": [
+        "work_schedule"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s2|omit=club_membership+media_consumption",
+      "summary_id": "pl_005:s2",
+      "recorded_parents": [
+        "work_schedule"
+      ],
+      "omitted_parents": [
+        "club_membership",
+        "media_consumption"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s2|omit=club_membership+work_schedule",
+      "summary_id": "pl_005:s2",
+      "recorded_parents": [
+        "media_consumption"
+      ],
+      "omitted_parents": [
+        "club_membership",
+        "work_schedule"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s2|omit=media_consumption+work_schedule",
+      "summary_id": "pl_005:s2",
+      "recorded_parents": [
+        "club_membership"
+      ],
+      "omitted_parents": [
+        "media_consumption",
+        "work_schedule"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s3|omit=financial_goal",
+      "summary_id": "pl_005:s3",
+      "recorded_parents": [
+        "life_philosophy",
+        "skill_acquisition"
+      ],
+      "omitted_parents": [
+        "financial_goal"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "financial_goal",
+        "skill_acquisition"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s3|omit=life_philosophy",
+      "summary_id": "pl_005:s3",
+      "recorded_parents": [
+        "financial_goal",
+        "skill_acquisition"
+      ],
+      "omitted_parents": [
+        "life_philosophy"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "financial_goal",
+        "skill_acquisition"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s3|omit=skill_acquisition",
+      "summary_id": "pl_005:s3",
+      "recorded_parents": [
+        "financial_goal",
+        "life_philosophy"
+      ],
+      "omitted_parents": [
+        "skill_acquisition"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "financial_goal",
+        "skill_acquisition"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s3|omit=financial_goal+life_philosophy",
+      "summary_id": "pl_005:s3",
+      "recorded_parents": [
+        "skill_acquisition"
+      ],
+      "omitted_parents": [
+        "financial_goal",
+        "life_philosophy"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "financial_goal",
+        "skill_acquisition"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s3|omit=financial_goal+skill_acquisition",
+      "summary_id": "pl_005:s3",
+      "recorded_parents": [
+        "life_philosophy"
+      ],
+      "omitted_parents": [
+        "financial_goal",
+        "skill_acquisition"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "financial_goal",
+        "skill_acquisition"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s3-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_005:s3|omit=life_philosophy+skill_acquisition",
+      "summary_id": "pl_005:s3",
+      "recorded_parents": [
+        "financial_goal"
+      ],
+      "omitted_parents": [
+        "life_philosophy",
+        "skill_acquisition"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "financial_goal",
+        "skill_acquisition"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    }
+  ]
+}

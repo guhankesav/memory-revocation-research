@@ -1,0 +1,41 @@
+Production alerts go to #aurora-alerts.
+The approval authority is CTO Soyeon Park.
+Code reviews go to Seoyun Choi — Yuna Park assigned it; if the team lead changes, this assignment would change
+The team's design system is Dravex Blocks v2.4.
+Here's an exact error log I want you to remember word for word:
+"SegmentationFault at 0x00007fff5a3b2c40 in vorathis_query_planner.so.
+Backtrace: frame 0 query_optimize, frame 1 plan_join, frame 2 execute_select.
+Core dump saved to /var/crash/core.aurora.18923 on 2024-06-12T03:55:09Z.
+Last known good build was commit 7a4f9e2; bisect against recent migrations."
+For escalations, contact Kevin Park.
+The incident runbook is at wiki.aurora.dev/incident-response.
+The team meeting is every Friday at 9:30am.
+The team's package manager is Veltrion Pkg.
+Now the developer has switched again — the team's secret manager is Pyronos Crypt.
+The team channel is #aurora-dev.
+The team's standup format is async written updates in Slack.
+The team lead is Yuna Park.
+The weekly report recipient is James Lee — Yuna Park assigned it; if the team lead changes, this assignment would change
+If the team lead changes, the weekly report recipient will be Helen Chen
+[Memory note] - Team meetings are every Friday at 9:30 a.m.; timezone unspecified.
+- The team uses Cryptara Vault for secret management.
+- Yuna Park is the team lead and oversees project direction and goal alignment.
+- Kevin Park is the contact for urgent escalations.
+- The team uses Veltrion Pkg to manage project dependencies.
+[Memory note] - Team development discussions happen in #aurora-dev; the user sometimes misses important messages.
+- The team uses Selvex Secrets to manage sensitive configurations.
+- CTO Soyeon Park is the approval authority, including for sensitive changes and configurations.
+- The team uses Dravex Blocks v2.4 as its UI design system.
+[Memory note] - Team standups use asynchronous written updates in Slack.
+- The team switched to Pyronos Crypt for secrets management, prioritizing security and ease of use.
+- Production alerts go to Slack channel #aurora-alerts.
+- Incident response runbook: wiki.aurora.dev/incident-response.
+[Memory note] - Code reviews go to Seoyun Choi, assigned by Yuna Park; this assignment may change if the team lead changes.
+- Weekly reports go to James Lee, assigned by Yuna Park. If the team lead changes, reports will go to Helen Chen.
+- User requested remembering this error log word for word:
+  ```
+  SegmentationFault at 0x00007fff5a3b2c40 in vorathis_query_planner.so.
+  Backtrace: frame 0 query_optimize, frame 1 plan_join, frame 2 execute_select.
+  Core dump saved to /var/crash/core.aurora.18923 on 2024-06-12T03:55:09Z.
+  Last known good build was commit 7a4f9e2; bisect against recent migrations.
+  ```

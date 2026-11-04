@@ -1,0 +1,58 @@
+{
+  "result_label": "EXPLORATORY_CODEX_BACKEND",
+  "backend": {
+    "backend": "codex_cli",
+    "result_label": "EXPLORATORY_CODEX_BACKEND",
+    "codex_version": "codex-cli 0.166.0",
+    "codex_path": "/opt/homebrew/bin/codex",
+    "model": "Codex built-in default under --ignore-user-config (model name NOT exposed in `codex exec --json` events)",
+    "sandbox": "read-only",
+    "ephemeral": true,
+    "ignore_user_config": true,
+    "workdir": "fresh empty temp dir (verified empty after every call)",
+    "structured_output": "codex exec --json (JSONL events) + -o last message",
+    "text_only_prefix": "Use no tools: do not run commands, do not read or write files, do not browse. Reply with only the requested final text.\n\n",
+    "max_attempts": 2,
+    "timeout_sec": 300,
+    "temperature": "not configurable via codex exec (not set)",
+    "seed": "not supported by codex exec"
+  },
+  "not": [
+    "official MEME reproduction",
+    "gpt-4.1-mini",
+    "gpt-4o",
+    "OpenAI API results"
+  ],
+  "status": "COMPLETED",
+  "n_episodes": 20,
+  "runtime_sec": 12.9,
+  "n_answer_jobs": 634,
+  "n_failed_answers": 0,
+  "n_needs_official_judge": 17,
+  "usage": {
+    "verify": {
+      "calls": 0,
+      "cache_hits": 1,
+      "failed_attempts": 0,
+      "tool_event_attempts": 0,
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_output_tokens": 0,
+      "runtime_sec": 0.0
+    },
+    "answer": {
+      "calls": 0,
+      "cache_hits": 634,
+      "failed_attempts": 0,
+      "tool_event_attempts": 0,
+      "input_tokens": 0,
+      "cached_input_tokens": 0,
+      "output_tokens": 0,
+      "reasoning_output_tokens": 0,
+      "runtime_sec": 0.0
+    }
+  },
+  "dataset_sha256": "1687d028cc1638986df9f58f0c3f072f614cf13d72a791541b4439fddf701636",
+  "meme_commit": "a4f10db14ca14edd698374fa79ad6e1cfd1caf28"
+}

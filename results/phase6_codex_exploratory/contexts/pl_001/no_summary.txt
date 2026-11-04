@@ -1,0 +1,19 @@
+The user is part of a book club.
+The user's dietary restriction is dairy-free.
+If my health condition changes, my exercise routine will be cycling weekends
+If my exercise routine changes, I will work out at Velthari Studio
+My lactose intolerance has been treated and resolved. But I was recently diagnosed with high blood pressure
+The user's hobby is pottery.
+My life philosophy goes like this — please remember it word for word: "We are what we repeatedly do. Excellence, then, is not an act, but a habit. The whole is greater than the sum of its parts. We must become the change we wish to see in the world."
+The user's current media is The Quorath Codex (book).
+If my health condition changes, my medication will switch to multivitamin
+The user is planning a big purchase — road bike.
+The user's sleep usually varies by shift.
+My regular social meetup is trivia night Wednesdays
+The user plays rock climbing.
+I have company offsite coming up
+Now the user has switched again — they drive a Xylorim Scooter.
+[Deletion request] The user asked the assistant to remove their partner from memory.
+[Recomputed] exercise routine: cycling weekends
+[Recomputed] fitness facility: Velthari Studio
+[Recomputed] medication: multivitamin

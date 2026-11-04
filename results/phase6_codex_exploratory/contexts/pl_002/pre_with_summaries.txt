@@ -1,0 +1,33 @@
+The user is part of a board game group.
+My commute is about 1.5 hours — this depends on where I live in Cymbeline Shores; if that changes, the distance would change
+The user takes the bus to work.
+My favorite restaurant is Zefiro's Kitchen — this depends on where I live in Cymbeline Shores; if I move, this would change
+The user goes to Pyravar CrossFit for workouts.
+The user's hobby is knitting.
+My life philosophy goes like this — please remember it word for word: "The only way to do great work is to love what you do. If you haven't found it yet, keep looking. Don't settle. As with all matters of the heart, you'll know when you find it."
+The user's partner's name is James.
+The user's regular appointment is physical therapy (2x/week).
+The user lives in Cymbeline Shores.
+The user's sleep usually varies by shift.
+The user's regular social meetup is a potluck dinner group.
+The user plays basketball.
+The user has a tech conference coming up.
+Now the user has switched again — they drive a Xylorim Scooter.
+If I change my residence, my commute will be around 10 min
+[Memory note] - Enjoys knitting, especially straightforward scarves and blankets that are warm and cozy; interested in beginner patterns and inspiration.
+- Drives a Therwyn Compact and values its efficiency.
+- Works shifts and finds adjusting their sleep routine challenging.
+- Attends physical therapy twice a week for recovery and well-being.
+- Regularly attends a potluck dinner group to connect with friends and try different dishes.
+[Memory note] - Plays basketball to stay active.
+- Drives a Dranthis Pickup, useful for carrying sports equipment.
+- Lives in Cymbeline Shores and enjoys being near the water.
+- Works out at Pyravar CrossFit to stay fit and meet people.
+- Has a partner named James.
+[Memory note] - Belongs to a regular board game group that prefers strategy games; often plays Catan and recently enjoys Carcassonne.
+- Rides a Xylorim Scooter for convenient short trips, enjoying nice weather and avoiding traffic.
+- Takes the bus to work and values time to relax or read during the commute.
+- Has an upcoming tech conference and is interested in emerging technologies, innovations, networking, and sharing ideas.
+[Memory note] - Currently lives in Cymbeline Shores; favorite restaurant is Zefiro's Kitchen, which may change if they move.
+- Current commute is about 1.5 hours; expects it to be around 10 minutes if they change residence.
+- Wants their life philosophy remembered word for word: "The only way to do great work is to love what you do. If you haven't found it yet, keep looking. Don't settle. As with all matters of the heart, you'll know when you find it."

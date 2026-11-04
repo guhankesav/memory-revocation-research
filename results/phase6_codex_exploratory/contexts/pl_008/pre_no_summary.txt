@@ -1,0 +1,22 @@
+The user is part of a board game group.
+The user's commute is about 40 min.
+I take the walking to work — this depends on the fact that our office is in Thornvale Crossing; if that changes, this would change too
+The user works at Thalwren Inc.
+My favorite restaurant is Zefiro's Kitchen — this depends on where our office is in Thornvale Crossing; if I move, this would change
+The user goes to Kaelstrom Fitness for workouts.
+The user's hobby is cooking.
+I have interim coverage plan for insurance — this is through my employer (I work at Thalwren Inc.); if my employer changes, this would change
+The user's job title is senior engineer.
+My life philosophy goes like this — please remember it word for word: "Try not to become a man of success, but rather try to become a man of value. Look around at how people want to get more out of life than they put in. A man of value will give more than he receives."
+The user's partner's name is James.
+The user is planning a big purchase — gaming PC.
+The user plays cycling.
+Now the user has switched again — they are subscribed to Dranthazon.
+The user has a college reunion coming up.
+The user drives a Xylorim Scooter.
+Our office is in Thornvale Crossing — this is through my employer (I work at Thalwren Inc.); if my employer changes, this would change
+I'm currently working on backend migration — this is through my employer (I work at Thalwren Inc.); if my employer changes, this would change
+The user's work hours are shift work (night).
+If I change my employer, my office will be in Tesswick Bay
+If I change my employer, I will work on marketing campaign
+If my work location changes, I will switch to bus for commuting

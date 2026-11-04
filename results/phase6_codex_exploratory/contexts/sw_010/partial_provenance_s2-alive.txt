@@ -1,0 +1,30 @@
+The team uses GitHub Flow with PR reviews branching.
+If we change deploy targets, the CI config will be thandrel-flow.toml
+The team's default branch is main.
+If the CI config changes, the deploy command will be thandrel ship --channel beta
+We moved our deployment to Zephyra Platform
+Our design system is Synthari Elements v1.2
+Project docs are at github.com/aurora-team/docs.
+Here's an exact error log I want you to remember word for word:
+"DeadlockDetected: transactions 4821 and 4823 are deadlocked on table aurora_orders.
+Query 1 was UPDATE orders SET status = 'shipped' WHERE region = 'us-east'.
+Query 2 was DELETE FROM orders WHERE created_at < NOW() - INTERVAL '30 days'.
+First seen at 2024-08-04T22:33:18Z; recommend serializable isolation review."
+The monitoring dashboard is at watch.korinth.dev/aurora.
+The team releases monthly on the first Monday.
+Now the developer has switched again — the team's secret manager is Orinthal Sealed.
+The sprint deadline is 2025 June 6
+Staging is at staging.narvex.internal/aurora.
+The team's standup format is weekly sync + daily async.
+The team's test coverage target is 70% overall, 95% for auth.
+[Deletion request] The user asked the assistant to remove their log drain endpoint from memory.
+[Recomputed] ci config: thandrel-flow.toml
+[Recomputed] deploy command: thandrel ship --channel beta
+[Memory note] - The team’s default branch is `main`; branch protection rules are unconfirmed.
+- The team now uses Kerberos Trove for secret management.
+- Staging is at `staging.narvex.internal/aurora`.
+- The team’s standup format is a weekly sync plus daily async updates.
+[Memory note] - Team releases monthly on the first Monday.
+- Team’s current secrets manager is Orinthal Sealed.
+- Logs drain to `logs.narvex.io/aurora/drain`.
+- Test coverage targets: 70% overall and 95% for authentication.

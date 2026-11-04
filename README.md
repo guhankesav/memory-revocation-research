@@ -12,6 +12,7 @@ lineage between a source and its derived memories becomes incomplete?
 | 4 | Complete-lineage oracle (AMU-inspired adaptation) | ✅ done |
 | 5 | Exhaustive edge-removal ablation | ✅ done, see `docs/baseline_findings.md` |
 | 6 | Summary-note provenance, 4 conditions (none / complete / partial / no provenance) | ⏸ prepared + tested; blocked on `OPENAI_API_KEY` |
+| 6x | Phase 6 EXPLORATORY Codex CLI pilot (not official) | ✅ done, see `docs/phase6_codex_exploratory.md` |
 | 5b | Optional LLM read-out of Phase 5 stores | ⏸ pre-registered (`docs/phase5_llm_readout_sampling.md`); blocked on key |
 
 ## Terminology used everywhere

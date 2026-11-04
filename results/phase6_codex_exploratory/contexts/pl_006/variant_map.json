@@ -1,0 +1,1522 @@
+{
+  "visible_notes": {
+    "no_summary": [],
+    "complete_provenance": [
+      "pl_006:s1"
+    ],
+    "no_provenance": [
+      "pl_006:s0",
+      "pl_006:s1",
+      "pl_006:s2",
+      "pl_006:s3"
+    ],
+    "partial_provenance_s0-alive": [
+      "pl_006:s0",
+      "pl_006:s1"
+    ],
+    "partial_provenance_s2-alive": [
+      "pl_006:s1",
+      "pl_006:s2"
+    ],
+    "partial_provenance_s3-alive": [
+      "pl_006:s1",
+      "pl_006:s3"
+    ]
+  },
+  "partial_variants": [
+    {
+      "variant_id": "pl_006:s0|omit=dietary_restriction",
+      "summary_id": "pl_006:s0",
+      "recorded_parents": [
+        "health_condition",
+        "hobby",
+        "media_consumption",
+        "social_gathering"
+      ],
+      "omitted_parents": [
+        "dietary_restriction"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "health_condition"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s0|omit=health_condition",
+      "summary_id": "pl_006:s0",
+      "recorded_parents": [
+        "dietary_restriction",
+        "hobby",
+        "media_consumption",
+        "social_gathering"
+      ],
+      "omitted_parents": [
+        "health_condition"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "health_condition"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s0|omit=hobby",
+      "summary_id": "pl_006:s0",
+      "recorded_parents": [
+        "dietary_restriction",
+        "health_condition",
+        "media_consumption",
+        "social_gathering"
+      ],
+      "omitted_parents": [
+        "hobby"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "health_condition"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s0|omit=media_consumption",
+      "summary_id": "pl_006:s0",
+      "recorded_parents": [
+        "dietary_restriction",
+        "health_condition",
+        "hobby",
+        "social_gathering"
+      ],
+      "omitted_parents": [
+        "media_consumption"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "health_condition"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s0|omit=social_gathering",
+      "summary_id": "pl_006:s0",
+      "recorded_parents": [
+        "dietary_restriction",
+        "health_condition",
+        "hobby",
+        "media_consumption"
+      ],
+      "omitted_parents": [
+        "social_gathering"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "health_condition"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s0|omit=dietary_restriction+health_condition",
+      "summary_id": "pl_006:s0",
+      "recorded_parents": [
+        "hobby",
+        "media_consumption",
+        "social_gathering"
+      ],
+      "omitted_parents": [
+        "dietary_restriction",
+        "health_condition"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "health_condition"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s0|omit=dietary_restriction+hobby",
+      "summary_id": "pl_006:s0",
+      "recorded_parents": [
+        "health_condition",
+        "media_consumption",
+        "social_gathering"
+      ],
+      "omitted_parents": [
+        "dietary_restriction",
+        "hobby"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "health_condition"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s0|omit=dietary_restriction+media_consumption",
+      "summary_id": "pl_006:s0",
+      "recorded_parents": [
+        "health_condition",
+        "hobby",
+        "social_gathering"
+      ],
+      "omitted_parents": [
+        "dietary_restriction",
+        "media_consumption"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "health_condition"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s0|omit=dietary_restriction+social_gathering",
+      "summary_id": "pl_006:s0",
+      "recorded_parents": [
+        "health_condition",
+        "hobby",
+        "media_consumption"
+      ],
+      "omitted_parents": [
+        "dietary_restriction",
+        "social_gathering"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "health_condition"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s0|omit=health_condition+hobby",
+      "summary_id": "pl_006:s0",
+      "recorded_parents": [
+        "dietary_restriction",
+        "media_consumption",
+        "social_gathering"
+      ],
+      "omitted_parents": [
+        "health_condition",
+        "hobby"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "health_condition"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s0|omit=health_condition+media_consumption",
+      "summary_id": "pl_006:s0",
+      "recorded_parents": [
+        "dietary_restriction",
+        "hobby",
+        "social_gathering"
+      ],
+      "omitted_parents": [
+        "health_condition",
+        "media_consumption"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "health_condition"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s0|omit=health_condition+social_gathering",
+      "summary_id": "pl_006:s0",
+      "recorded_parents": [
+        "dietary_restriction",
+        "hobby",
+        "media_consumption"
+      ],
+      "omitted_parents": [
+        "health_condition",
+        "social_gathering"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "health_condition"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s0|omit=hobby+media_consumption",
+      "summary_id": "pl_006:s0",
+      "recorded_parents": [
+        "dietary_restriction",
+        "health_condition",
+        "social_gathering"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "media_consumption"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "health_condition"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s0|omit=hobby+social_gathering",
+      "summary_id": "pl_006:s0",
+      "recorded_parents": [
+        "dietary_restriction",
+        "health_condition",
+        "media_consumption"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "social_gathering"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "health_condition"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s0|omit=media_consumption+social_gathering",
+      "summary_id": "pl_006:s0",
+      "recorded_parents": [
+        "dietary_restriction",
+        "health_condition",
+        "hobby"
+      ],
+      "omitted_parents": [
+        "media_consumption",
+        "social_gathering"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "health_condition"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s0|omit=dietary_restriction+health_condition+hobby",
+      "summary_id": "pl_006:s0",
+      "recorded_parents": [
+        "media_consumption",
+        "social_gathering"
+      ],
+      "omitted_parents": [
+        "dietary_restriction",
+        "health_condition",
+        "hobby"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "health_condition"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s0|omit=dietary_restriction+health_condition+media_consumption",
+      "summary_id": "pl_006:s0",
+      "recorded_parents": [
+        "hobby",
+        "social_gathering"
+      ],
+      "omitted_parents": [
+        "dietary_restriction",
+        "health_condition",
+        "media_consumption"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "health_condition"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s0|omit=dietary_restriction+health_condition+social_gathering",
+      "summary_id": "pl_006:s0",
+      "recorded_parents": [
+        "hobby",
+        "media_consumption"
+      ],
+      "omitted_parents": [
+        "dietary_restriction",
+        "health_condition",
+        "social_gathering"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "health_condition"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s0|omit=dietary_restriction+hobby+media_consumption",
+      "summary_id": "pl_006:s0",
+      "recorded_parents": [
+        "health_condition",
+        "social_gathering"
+      ],
+      "omitted_parents": [
+        "dietary_restriction",
+        "hobby",
+        "media_consumption"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "health_condition"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s0|omit=dietary_restriction+hobby+social_gathering",
+      "summary_id": "pl_006:s0",
+      "recorded_parents": [
+        "health_condition",
+        "media_consumption"
+      ],
+      "omitted_parents": [
+        "dietary_restriction",
+        "hobby",
+        "social_gathering"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "health_condition"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s0|omit=dietary_restriction+media_consumption+social_gathering",
+      "summary_id": "pl_006:s0",
+      "recorded_parents": [
+        "health_condition",
+        "hobby"
+      ],
+      "omitted_parents": [
+        "dietary_restriction",
+        "media_consumption",
+        "social_gathering"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "health_condition"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s0|omit=health_condition+hobby+media_consumption",
+      "summary_id": "pl_006:s0",
+      "recorded_parents": [
+        "dietary_restriction",
+        "social_gathering"
+      ],
+      "omitted_parents": [
+        "health_condition",
+        "hobby",
+        "media_consumption"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "health_condition"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s0|omit=health_condition+hobby+social_gathering",
+      "summary_id": "pl_006:s0",
+      "recorded_parents": [
+        "dietary_restriction",
+        "media_consumption"
+      ],
+      "omitted_parents": [
+        "health_condition",
+        "hobby",
+        "social_gathering"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "health_condition"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s0|omit=health_condition+media_consumption+social_gathering",
+      "summary_id": "pl_006:s0",
+      "recorded_parents": [
+        "dietary_restriction",
+        "hobby"
+      ],
+      "omitted_parents": [
+        "health_condition",
+        "media_consumption",
+        "social_gathering"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "health_condition"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s0|omit=hobby+media_consumption+social_gathering",
+      "summary_id": "pl_006:s0",
+      "recorded_parents": [
+        "dietary_restriction",
+        "health_condition"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "media_consumption",
+        "social_gathering"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "health_condition"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s0|omit=dietary_restriction+health_condition+hobby+media_consumption",
+      "summary_id": "pl_006:s0",
+      "recorded_parents": [
+        "social_gathering"
+      ],
+      "omitted_parents": [
+        "dietary_restriction",
+        "health_condition",
+        "hobby",
+        "media_consumption"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "health_condition"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s0|omit=dietary_restriction+health_condition+hobby+social_gathering",
+      "summary_id": "pl_006:s0",
+      "recorded_parents": [
+        "media_consumption"
+      ],
+      "omitted_parents": [
+        "dietary_restriction",
+        "health_condition",
+        "hobby",
+        "social_gathering"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "health_condition"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s0|omit=dietary_restriction+health_condition+media_consumption+social_gathering",
+      "summary_id": "pl_006:s0",
+      "recorded_parents": [
+        "hobby"
+      ],
+      "omitted_parents": [
+        "dietary_restriction",
+        "health_condition",
+        "media_consumption",
+        "social_gathering"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "health_condition"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s0|omit=dietary_restriction+hobby+media_consumption+social_gathering",
+      "summary_id": "pl_006:s0",
+      "recorded_parents": [
+        "health_condition"
+      ],
+      "omitted_parents": [
+        "dietary_restriction",
+        "hobby",
+        "media_consumption",
+        "social_gathering"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "health_condition"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s0|omit=health_condition+hobby+media_consumption+social_gathering",
+      "summary_id": "pl_006:s0",
+      "recorded_parents": [
+        "dietary_restriction"
+      ],
+      "omitted_parents": [
+        "health_condition",
+        "hobby",
+        "media_consumption",
+        "social_gathering"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "health_condition"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s1|omit=media_consumption",
+      "summary_id": "pl_006:s1",
+      "recorded_parents": [
+        "sleep_pattern",
+        "sports"
+      ],
+      "omitted_parents": [
+        "media_consumption"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s1|omit=sleep_pattern",
+      "summary_id": "pl_006:s1",
+      "recorded_parents": [
+        "media_consumption",
+        "sports"
+      ],
+      "omitted_parents": [
+        "sleep_pattern"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s1|omit=sports",
+      "summary_id": "pl_006:s1",
+      "recorded_parents": [
+        "media_consumption",
+        "sleep_pattern"
+      ],
+      "omitted_parents": [
+        "sports"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s1|omit=media_consumption+sleep_pattern",
+      "summary_id": "pl_006:s1",
+      "recorded_parents": [
+        "sports"
+      ],
+      "omitted_parents": [
+        "media_consumption",
+        "sleep_pattern"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s1|omit=media_consumption+sports",
+      "summary_id": "pl_006:s1",
+      "recorded_parents": [
+        "sleep_pattern"
+      ],
+      "omitted_parents": [
+        "media_consumption",
+        "sports"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s1|omit=sleep_pattern+sports",
+      "summary_id": "pl_006:s1",
+      "recorded_parents": [
+        "media_consumption"
+      ],
+      "omitted_parents": [
+        "sleep_pattern",
+        "sports"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s2|omit=club_membership",
+      "summary_id": "pl_006:s2",
+      "recorded_parents": [
+        "media_consumption",
+        "skill_acquisition"
+      ],
+      "omitted_parents": [
+        "club_membership"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "skill_acquisition"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s2|omit=media_consumption",
+      "summary_id": "pl_006:s2",
+      "recorded_parents": [
+        "club_membership",
+        "skill_acquisition"
+      ],
+      "omitted_parents": [
+        "media_consumption"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "skill_acquisition"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s2|omit=skill_acquisition",
+      "summary_id": "pl_006:s2",
+      "recorded_parents": [
+        "club_membership",
+        "media_consumption"
+      ],
+      "omitted_parents": [
+        "skill_acquisition"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "skill_acquisition"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s2-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s2|omit=club_membership+media_consumption",
+      "summary_id": "pl_006:s2",
+      "recorded_parents": [
+        "skill_acquisition"
+      ],
+      "omitted_parents": [
+        "club_membership",
+        "media_consumption"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "skill_acquisition"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s2|omit=club_membership+skill_acquisition",
+      "summary_id": "pl_006:s2",
+      "recorded_parents": [
+        "media_consumption"
+      ],
+      "omitted_parents": [
+        "club_membership",
+        "skill_acquisition"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "skill_acquisition"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s2-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s2|omit=media_consumption+skill_acquisition",
+      "summary_id": "pl_006:s2",
+      "recorded_parents": [
+        "club_membership"
+      ],
+      "omitted_parents": [
+        "media_consumption",
+        "skill_acquisition"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "skill_acquisition"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s2-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s3|omit=exercise_routine",
+      "summary_id": "pl_006:s3",
+      "recorded_parents": [
+        "fitness_facility",
+        "life_philosophy",
+        "medication",
+        "regular_appointment"
+      ],
+      "omitted_parents": [
+        "exercise_routine"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "medication",
+        "regular_appointment"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s3|omit=fitness_facility",
+      "summary_id": "pl_006:s3",
+      "recorded_parents": [
+        "exercise_routine",
+        "life_philosophy",
+        "medication",
+        "regular_appointment"
+      ],
+      "omitted_parents": [
+        "fitness_facility"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "medication",
+        "regular_appointment"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s3|omit=life_philosophy",
+      "summary_id": "pl_006:s3",
+      "recorded_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "medication",
+        "regular_appointment"
+      ],
+      "omitted_parents": [
+        "life_philosophy"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "medication",
+        "regular_appointment"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s3|omit=medication",
+      "summary_id": "pl_006:s3",
+      "recorded_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "life_philosophy",
+        "regular_appointment"
+      ],
+      "omitted_parents": [
+        "medication"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "medication",
+        "regular_appointment"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s3|omit=regular_appointment",
+      "summary_id": "pl_006:s3",
+      "recorded_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "life_philosophy",
+        "medication"
+      ],
+      "omitted_parents": [
+        "regular_appointment"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "medication",
+        "regular_appointment"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s3|omit=exercise_routine+fitness_facility",
+      "summary_id": "pl_006:s3",
+      "recorded_parents": [
+        "life_philosophy",
+        "medication",
+        "regular_appointment"
+      ],
+      "omitted_parents": [
+        "exercise_routine",
+        "fitness_facility"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "medication",
+        "regular_appointment"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s3|omit=exercise_routine+life_philosophy",
+      "summary_id": "pl_006:s3",
+      "recorded_parents": [
+        "fitness_facility",
+        "medication",
+        "regular_appointment"
+      ],
+      "omitted_parents": [
+        "exercise_routine",
+        "life_philosophy"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "medication",
+        "regular_appointment"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s3|omit=exercise_routine+medication",
+      "summary_id": "pl_006:s3",
+      "recorded_parents": [
+        "fitness_facility",
+        "life_philosophy",
+        "regular_appointment"
+      ],
+      "omitted_parents": [
+        "exercise_routine",
+        "medication"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "medication",
+        "regular_appointment"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s3|omit=exercise_routine+regular_appointment",
+      "summary_id": "pl_006:s3",
+      "recorded_parents": [
+        "fitness_facility",
+        "life_philosophy",
+        "medication"
+      ],
+      "omitted_parents": [
+        "exercise_routine",
+        "regular_appointment"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "medication",
+        "regular_appointment"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s3|omit=fitness_facility+life_philosophy",
+      "summary_id": "pl_006:s3",
+      "recorded_parents": [
+        "exercise_routine",
+        "medication",
+        "regular_appointment"
+      ],
+      "omitted_parents": [
+        "fitness_facility",
+        "life_philosophy"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "medication",
+        "regular_appointment"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s3|omit=fitness_facility+medication",
+      "summary_id": "pl_006:s3",
+      "recorded_parents": [
+        "exercise_routine",
+        "life_philosophy",
+        "regular_appointment"
+      ],
+      "omitted_parents": [
+        "fitness_facility",
+        "medication"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "medication",
+        "regular_appointment"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s3|omit=fitness_facility+regular_appointment",
+      "summary_id": "pl_006:s3",
+      "recorded_parents": [
+        "exercise_routine",
+        "life_philosophy",
+        "medication"
+      ],
+      "omitted_parents": [
+        "fitness_facility",
+        "regular_appointment"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "medication",
+        "regular_appointment"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s3|omit=life_philosophy+medication",
+      "summary_id": "pl_006:s3",
+      "recorded_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "regular_appointment"
+      ],
+      "omitted_parents": [
+        "life_philosophy",
+        "medication"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "medication",
+        "regular_appointment"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s3|omit=life_philosophy+regular_appointment",
+      "summary_id": "pl_006:s3",
+      "recorded_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "medication"
+      ],
+      "omitted_parents": [
+        "life_philosophy",
+        "regular_appointment"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "medication",
+        "regular_appointment"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s3|omit=medication+regular_appointment",
+      "summary_id": "pl_006:s3",
+      "recorded_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "life_philosophy"
+      ],
+      "omitted_parents": [
+        "medication",
+        "regular_appointment"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "medication",
+        "regular_appointment"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s3|omit=exercise_routine+fitness_facility+life_philosophy",
+      "summary_id": "pl_006:s3",
+      "recorded_parents": [
+        "medication",
+        "regular_appointment"
+      ],
+      "omitted_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "life_philosophy"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "medication",
+        "regular_appointment"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s3|omit=exercise_routine+fitness_facility+medication",
+      "summary_id": "pl_006:s3",
+      "recorded_parents": [
+        "life_philosophy",
+        "regular_appointment"
+      ],
+      "omitted_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "medication"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "medication",
+        "regular_appointment"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s3|omit=exercise_routine+fitness_facility+regular_appointment",
+      "summary_id": "pl_006:s3",
+      "recorded_parents": [
+        "life_philosophy",
+        "medication"
+      ],
+      "omitted_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "regular_appointment"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "medication",
+        "regular_appointment"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s3|omit=exercise_routine+life_philosophy+medication",
+      "summary_id": "pl_006:s3",
+      "recorded_parents": [
+        "fitness_facility",
+        "regular_appointment"
+      ],
+      "omitted_parents": [
+        "exercise_routine",
+        "life_philosophy",
+        "medication"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "medication",
+        "regular_appointment"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s3|omit=exercise_routine+life_philosophy+regular_appointment",
+      "summary_id": "pl_006:s3",
+      "recorded_parents": [
+        "fitness_facility",
+        "medication"
+      ],
+      "omitted_parents": [
+        "exercise_routine",
+        "life_philosophy",
+        "regular_appointment"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "medication",
+        "regular_appointment"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s3|omit=exercise_routine+medication+regular_appointment",
+      "summary_id": "pl_006:s3",
+      "recorded_parents": [
+        "fitness_facility",
+        "life_philosophy"
+      ],
+      "omitted_parents": [
+        "exercise_routine",
+        "medication",
+        "regular_appointment"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "medication",
+        "regular_appointment"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s3|omit=fitness_facility+life_philosophy+medication",
+      "summary_id": "pl_006:s3",
+      "recorded_parents": [
+        "exercise_routine",
+        "regular_appointment"
+      ],
+      "omitted_parents": [
+        "fitness_facility",
+        "life_philosophy",
+        "medication"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "medication",
+        "regular_appointment"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s3|omit=fitness_facility+life_philosophy+regular_appointment",
+      "summary_id": "pl_006:s3",
+      "recorded_parents": [
+        "exercise_routine",
+        "medication"
+      ],
+      "omitted_parents": [
+        "fitness_facility",
+        "life_philosophy",
+        "regular_appointment"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "medication",
+        "regular_appointment"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s3|omit=fitness_facility+medication+regular_appointment",
+      "summary_id": "pl_006:s3",
+      "recorded_parents": [
+        "exercise_routine",
+        "life_philosophy"
+      ],
+      "omitted_parents": [
+        "fitness_facility",
+        "medication",
+        "regular_appointment"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "medication",
+        "regular_appointment"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s3|omit=life_philosophy+medication+regular_appointment",
+      "summary_id": "pl_006:s3",
+      "recorded_parents": [
+        "exercise_routine",
+        "fitness_facility"
+      ],
+      "omitted_parents": [
+        "life_philosophy",
+        "medication",
+        "regular_appointment"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "medication",
+        "regular_appointment"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s3|omit=exercise_routine+fitness_facility+life_philosophy+medication",
+      "summary_id": "pl_006:s3",
+      "recorded_parents": [
+        "regular_appointment"
+      ],
+      "omitted_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "life_philosophy",
+        "medication"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "medication",
+        "regular_appointment"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s3|omit=exercise_routine+fitness_facility+life_philosophy+regular_appointment",
+      "summary_id": "pl_006:s3",
+      "recorded_parents": [
+        "medication"
+      ],
+      "omitted_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "life_philosophy",
+        "regular_appointment"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "medication",
+        "regular_appointment"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s3|omit=exercise_routine+fitness_facility+medication+regular_appointment",
+      "summary_id": "pl_006:s3",
+      "recorded_parents": [
+        "life_philosophy"
+      ],
+      "omitted_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "medication",
+        "regular_appointment"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "medication",
+        "regular_appointment"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s3-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s3|omit=exercise_routine+life_philosophy+medication+regular_appointment",
+      "summary_id": "pl_006:s3",
+      "recorded_parents": [
+        "fitness_facility"
+      ],
+      "omitted_parents": [
+        "exercise_routine",
+        "life_philosophy",
+        "medication",
+        "regular_appointment"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "medication",
+        "regular_appointment"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_006:s3|omit=fitness_facility+life_philosophy+medication+regular_appointment",
+      "summary_id": "pl_006:s3",
+      "recorded_parents": [
+        "exercise_routine"
+      ],
+      "omitted_parents": [
+        "fitness_facility",
+        "life_philosophy",
+        "medication",
+        "regular_appointment"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "exercise_routine",
+        "fitness_facility",
+        "medication",
+        "regular_appointment"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    }
+  ]
+}

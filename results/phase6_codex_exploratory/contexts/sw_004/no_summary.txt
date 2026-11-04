@@ -1,0 +1,20 @@
+Production alerts go to #aurora-alerts.
+The approval authority is VP Taehyun Kim.
+We use GitFlow with release branches branching
+If the team lead changes, the code reviewer will be Seoyun Choi
+Project docs are at confluence.aurora.dev/aurora.
+Here's an exact error log I want you to remember word for word:
+"CertificateVerificationError: certificate chain validation failed for crysthene-db-primary.internal.
+Subject CN does not match expected hostname; chain depth 2 unverified.
+Observed at 2024-07-22T11:09:47Z by tls_handshake_listener.
+Rotate the cert via Cryptara Vault and restart the connection pool to recover."
+For escalations, contact Jiwon Han.
+The incident runbook is at github.com/aurora-team/runbooks.
+The team's on-call rotation is paired oncall (primary + secondary).
+The team releases continuous deploy on merge.
+The team's secret manager is Verisigil Lock.
+Our team channel is #aurora-eng
+Now the sprint deadline is 2025 June 6.
+Minjun Lee is our new team lead
+[Deletion request] The user asked the assistant to remove their test coverage target from memory.
+[Recomputed] code reviewer: Seoyun Choi

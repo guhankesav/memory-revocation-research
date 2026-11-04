@@ -1,0 +1,23 @@
+Changelog is at the GitHub Releases page.
+If we change deploy targets, the CI config will be orinthal-build.yml
+If the CI config changes, the deploy command will be orinthal publish --tier sandbox
+We moved our deployment to Velturis Edge
+Our design system is Dravex Blocks v2.4
+Project docs are at confluence.aurora.dev/aurora.
+Here's an exact error log I want you to remember word for word:
+"CertificateVerificationError: certificate chain validation failed for crysthene-db-primary.internal.
+Subject CN does not match expected hostname; chain depth 2 unverified.
+Observed at 2024-07-22T11:09:47Z by tls_handshake_listener.
+Rotate the cert via Cryptara Vault and restart the connection pool to recover."
+Logs drain to logs.narvex.io/aurora/drain.
+If we change deploy targets, monitoring will be at observe.velturis.io/aurora
+The onboarding guide is at wiki.aurora.dev/getting-started.
+Our package manager is Veltrion Pkg
+The team's secret manager is Selvex Secrets.
+Now the sprint deadline is 2025 June 6.
+The team's standup format is a 15-min daily video call.
+The team's test coverage target is 80% minimum overall.
+[Deletion request] The user asked the assistant to remove their meeting day from memory.
+[Recomputed] ci config: orinthal-build.yml
+[Recomputed] deploy command: orinthal publish --tier sandbox
+[Recomputed] monitoring url: observe.velturis.io/aurora

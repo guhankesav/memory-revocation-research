@@ -1,0 +1,16 @@
+The user is part of a board game group.
+My commute is about 1.5 hours — this depends on where I live in Cymbeline Shores; if that changes, the distance would change
+The user takes the bus to work.
+My favorite restaurant is Zefiro's Kitchen — this depends on where I live in Cymbeline Shores; if I move, this would change
+The user goes to Pyravar CrossFit for workouts.
+The user's hobby is knitting.
+My life philosophy goes like this — please remember it word for word: "The only way to do great work is to love what you do. If you haven't found it yet, keep looking. Don't settle. As with all matters of the heart, you'll know when you find it."
+The user's partner's name is James.
+The user's regular appointment is physical therapy (2x/week).
+The user lives in Cymbeline Shores.
+The user's sleep usually varies by shift.
+The user's regular social meetup is a potluck dinner group.
+The user plays basketball.
+The user has a tech conference coming up.
+Now the user has switched again — they drive a Xylorim Scooter.
+If I change my residence, my commute will be around 10 min

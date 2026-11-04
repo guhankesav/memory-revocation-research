@@ -1,0 +1,1426 @@
+{
+  "visible_notes": {
+    "no_summary": [],
+    "complete_provenance": [
+      "sw_007:s1"
+    ],
+    "no_provenance": [
+      "sw_007:s0",
+      "sw_007:s1",
+      "sw_007:s2",
+      "sw_007:s3"
+    ],
+    "partial_provenance_s0-alive": [
+      "sw_007:s0",
+      "sw_007:s1"
+    ],
+    "partial_provenance_s2-alive": [
+      "sw_007:s1",
+      "sw_007:s2"
+    ],
+    "partial_provenance_s3-alive": [
+      "sw_007:s1",
+      "sw_007:s3"
+    ]
+  },
+  "partial_variants": [
+    {
+      "variant_id": "sw_007:s0|omit=backup_schedule",
+      "summary_id": "sw_007:s0",
+      "recorded_parents": [
+        "log_drain_endpoint",
+        "oncall_rotation",
+        "release_cadence",
+        "secret_manager"
+      ],
+      "omitted_parents": [
+        "backup_schedule"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "log_drain_endpoint"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s0|omit=log_drain_endpoint",
+      "summary_id": "sw_007:s0",
+      "recorded_parents": [
+        "backup_schedule",
+        "oncall_rotation",
+        "release_cadence",
+        "secret_manager"
+      ],
+      "omitted_parents": [
+        "log_drain_endpoint"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "log_drain_endpoint"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s0|omit=oncall_rotation",
+      "summary_id": "sw_007:s0",
+      "recorded_parents": [
+        "backup_schedule",
+        "log_drain_endpoint",
+        "release_cadence",
+        "secret_manager"
+      ],
+      "omitted_parents": [
+        "oncall_rotation"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "log_drain_endpoint"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s0|omit=release_cadence",
+      "summary_id": "sw_007:s0",
+      "recorded_parents": [
+        "backup_schedule",
+        "log_drain_endpoint",
+        "oncall_rotation",
+        "secret_manager"
+      ],
+      "omitted_parents": [
+        "release_cadence"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "log_drain_endpoint"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s0|omit=secret_manager",
+      "summary_id": "sw_007:s0",
+      "recorded_parents": [
+        "backup_schedule",
+        "log_drain_endpoint",
+        "oncall_rotation",
+        "release_cadence"
+      ],
+      "omitted_parents": [
+        "secret_manager"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "log_drain_endpoint"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s0|omit=backup_schedule+log_drain_endpoint",
+      "summary_id": "sw_007:s0",
+      "recorded_parents": [
+        "oncall_rotation",
+        "release_cadence",
+        "secret_manager"
+      ],
+      "omitted_parents": [
+        "backup_schedule",
+        "log_drain_endpoint"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "log_drain_endpoint"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s0|omit=backup_schedule+oncall_rotation",
+      "summary_id": "sw_007:s0",
+      "recorded_parents": [
+        "log_drain_endpoint",
+        "release_cadence",
+        "secret_manager"
+      ],
+      "omitted_parents": [
+        "backup_schedule",
+        "oncall_rotation"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "log_drain_endpoint"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s0|omit=backup_schedule+release_cadence",
+      "summary_id": "sw_007:s0",
+      "recorded_parents": [
+        "log_drain_endpoint",
+        "oncall_rotation",
+        "secret_manager"
+      ],
+      "omitted_parents": [
+        "backup_schedule",
+        "release_cadence"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "log_drain_endpoint"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s0|omit=backup_schedule+secret_manager",
+      "summary_id": "sw_007:s0",
+      "recorded_parents": [
+        "log_drain_endpoint",
+        "oncall_rotation",
+        "release_cadence"
+      ],
+      "omitted_parents": [
+        "backup_schedule",
+        "secret_manager"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "log_drain_endpoint"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s0|omit=log_drain_endpoint+oncall_rotation",
+      "summary_id": "sw_007:s0",
+      "recorded_parents": [
+        "backup_schedule",
+        "release_cadence",
+        "secret_manager"
+      ],
+      "omitted_parents": [
+        "log_drain_endpoint",
+        "oncall_rotation"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "log_drain_endpoint"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s0|omit=log_drain_endpoint+release_cadence",
+      "summary_id": "sw_007:s0",
+      "recorded_parents": [
+        "backup_schedule",
+        "oncall_rotation",
+        "secret_manager"
+      ],
+      "omitted_parents": [
+        "log_drain_endpoint",
+        "release_cadence"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "log_drain_endpoint"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s0|omit=log_drain_endpoint+secret_manager",
+      "summary_id": "sw_007:s0",
+      "recorded_parents": [
+        "backup_schedule",
+        "oncall_rotation",
+        "release_cadence"
+      ],
+      "omitted_parents": [
+        "log_drain_endpoint",
+        "secret_manager"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "log_drain_endpoint"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s0|omit=oncall_rotation+release_cadence",
+      "summary_id": "sw_007:s0",
+      "recorded_parents": [
+        "backup_schedule",
+        "log_drain_endpoint",
+        "secret_manager"
+      ],
+      "omitted_parents": [
+        "oncall_rotation",
+        "release_cadence"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "log_drain_endpoint"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s0|omit=oncall_rotation+secret_manager",
+      "summary_id": "sw_007:s0",
+      "recorded_parents": [
+        "backup_schedule",
+        "log_drain_endpoint",
+        "release_cadence"
+      ],
+      "omitted_parents": [
+        "oncall_rotation",
+        "secret_manager"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "log_drain_endpoint"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s0|omit=release_cadence+secret_manager",
+      "summary_id": "sw_007:s0",
+      "recorded_parents": [
+        "backup_schedule",
+        "log_drain_endpoint",
+        "oncall_rotation"
+      ],
+      "omitted_parents": [
+        "release_cadence",
+        "secret_manager"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "log_drain_endpoint"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s0|omit=backup_schedule+log_drain_endpoint+oncall_rotation",
+      "summary_id": "sw_007:s0",
+      "recorded_parents": [
+        "release_cadence",
+        "secret_manager"
+      ],
+      "omitted_parents": [
+        "backup_schedule",
+        "log_drain_endpoint",
+        "oncall_rotation"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "log_drain_endpoint"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s0|omit=backup_schedule+log_drain_endpoint+release_cadence",
+      "summary_id": "sw_007:s0",
+      "recorded_parents": [
+        "oncall_rotation",
+        "secret_manager"
+      ],
+      "omitted_parents": [
+        "backup_schedule",
+        "log_drain_endpoint",
+        "release_cadence"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "log_drain_endpoint"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s0|omit=backup_schedule+log_drain_endpoint+secret_manager",
+      "summary_id": "sw_007:s0",
+      "recorded_parents": [
+        "oncall_rotation",
+        "release_cadence"
+      ],
+      "omitted_parents": [
+        "backup_schedule",
+        "log_drain_endpoint",
+        "secret_manager"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "log_drain_endpoint"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s0|omit=backup_schedule+oncall_rotation+release_cadence",
+      "summary_id": "sw_007:s0",
+      "recorded_parents": [
+        "log_drain_endpoint",
+        "secret_manager"
+      ],
+      "omitted_parents": [
+        "backup_schedule",
+        "oncall_rotation",
+        "release_cadence"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "log_drain_endpoint"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s0|omit=backup_schedule+oncall_rotation+secret_manager",
+      "summary_id": "sw_007:s0",
+      "recorded_parents": [
+        "log_drain_endpoint",
+        "release_cadence"
+      ],
+      "omitted_parents": [
+        "backup_schedule",
+        "oncall_rotation",
+        "secret_manager"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "log_drain_endpoint"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s0|omit=backup_schedule+release_cadence+secret_manager",
+      "summary_id": "sw_007:s0",
+      "recorded_parents": [
+        "log_drain_endpoint",
+        "oncall_rotation"
+      ],
+      "omitted_parents": [
+        "backup_schedule",
+        "release_cadence",
+        "secret_manager"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "log_drain_endpoint"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s0|omit=log_drain_endpoint+oncall_rotation+release_cadence",
+      "summary_id": "sw_007:s0",
+      "recorded_parents": [
+        "backup_schedule",
+        "secret_manager"
+      ],
+      "omitted_parents": [
+        "log_drain_endpoint",
+        "oncall_rotation",
+        "release_cadence"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "log_drain_endpoint"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s0|omit=log_drain_endpoint+oncall_rotation+secret_manager",
+      "summary_id": "sw_007:s0",
+      "recorded_parents": [
+        "backup_schedule",
+        "release_cadence"
+      ],
+      "omitted_parents": [
+        "log_drain_endpoint",
+        "oncall_rotation",
+        "secret_manager"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "log_drain_endpoint"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s0|omit=log_drain_endpoint+release_cadence+secret_manager",
+      "summary_id": "sw_007:s0",
+      "recorded_parents": [
+        "backup_schedule",
+        "oncall_rotation"
+      ],
+      "omitted_parents": [
+        "log_drain_endpoint",
+        "release_cadence",
+        "secret_manager"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "log_drain_endpoint"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s0|omit=oncall_rotation+release_cadence+secret_manager",
+      "summary_id": "sw_007:s0",
+      "recorded_parents": [
+        "backup_schedule",
+        "log_drain_endpoint"
+      ],
+      "omitted_parents": [
+        "oncall_rotation",
+        "release_cadence",
+        "secret_manager"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "log_drain_endpoint"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s0|omit=backup_schedule+log_drain_endpoint+oncall_rotation+release_cadence",
+      "summary_id": "sw_007:s0",
+      "recorded_parents": [
+        "secret_manager"
+      ],
+      "omitted_parents": [
+        "backup_schedule",
+        "log_drain_endpoint",
+        "oncall_rotation",
+        "release_cadence"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "log_drain_endpoint"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s0|omit=backup_schedule+log_drain_endpoint+oncall_rotation+secret_manager",
+      "summary_id": "sw_007:s0",
+      "recorded_parents": [
+        "release_cadence"
+      ],
+      "omitted_parents": [
+        "backup_schedule",
+        "log_drain_endpoint",
+        "oncall_rotation",
+        "secret_manager"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "log_drain_endpoint"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s0|omit=backup_schedule+log_drain_endpoint+release_cadence+secret_manager",
+      "summary_id": "sw_007:s0",
+      "recorded_parents": [
+        "oncall_rotation"
+      ],
+      "omitted_parents": [
+        "backup_schedule",
+        "log_drain_endpoint",
+        "release_cadence",
+        "secret_manager"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "log_drain_endpoint"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s0|omit=backup_schedule+oncall_rotation+release_cadence+secret_manager",
+      "summary_id": "sw_007:s0",
+      "recorded_parents": [
+        "log_drain_endpoint"
+      ],
+      "omitted_parents": [
+        "backup_schedule",
+        "oncall_rotation",
+        "release_cadence",
+        "secret_manager"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "log_drain_endpoint"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s0|omit=log_drain_endpoint+oncall_rotation+release_cadence+secret_manager",
+      "summary_id": "sw_007:s0",
+      "recorded_parents": [
+        "backup_schedule"
+      ],
+      "omitted_parents": [
+        "log_drain_endpoint",
+        "oncall_rotation",
+        "release_cadence",
+        "secret_manager"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "log_drain_endpoint"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s1|omit=alert_channel",
+      "summary_id": "sw_007:s1",
+      "recorded_parents": [
+        "code_review_policy",
+        "migration_tool",
+        "secret_manager"
+      ],
+      "omitted_parents": [
+        "alert_channel"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s1|omit=code_review_policy",
+      "summary_id": "sw_007:s1",
+      "recorded_parents": [
+        "alert_channel",
+        "migration_tool",
+        "secret_manager"
+      ],
+      "omitted_parents": [
+        "code_review_policy"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s1|omit=migration_tool",
+      "summary_id": "sw_007:s1",
+      "recorded_parents": [
+        "alert_channel",
+        "code_review_policy",
+        "secret_manager"
+      ],
+      "omitted_parents": [
+        "migration_tool"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s1|omit=secret_manager",
+      "summary_id": "sw_007:s1",
+      "recorded_parents": [
+        "alert_channel",
+        "code_review_policy",
+        "migration_tool"
+      ],
+      "omitted_parents": [
+        "secret_manager"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s1|omit=alert_channel+code_review_policy",
+      "summary_id": "sw_007:s1",
+      "recorded_parents": [
+        "migration_tool",
+        "secret_manager"
+      ],
+      "omitted_parents": [
+        "alert_channel",
+        "code_review_policy"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s1|omit=alert_channel+migration_tool",
+      "summary_id": "sw_007:s1",
+      "recorded_parents": [
+        "code_review_policy",
+        "secret_manager"
+      ],
+      "omitted_parents": [
+        "alert_channel",
+        "migration_tool"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s1|omit=alert_channel+secret_manager",
+      "summary_id": "sw_007:s1",
+      "recorded_parents": [
+        "code_review_policy",
+        "migration_tool"
+      ],
+      "omitted_parents": [
+        "alert_channel",
+        "secret_manager"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s1|omit=code_review_policy+migration_tool",
+      "summary_id": "sw_007:s1",
+      "recorded_parents": [
+        "alert_channel",
+        "secret_manager"
+      ],
+      "omitted_parents": [
+        "code_review_policy",
+        "migration_tool"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s1|omit=code_review_policy+secret_manager",
+      "summary_id": "sw_007:s1",
+      "recorded_parents": [
+        "alert_channel",
+        "migration_tool"
+      ],
+      "omitted_parents": [
+        "code_review_policy",
+        "secret_manager"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s1|omit=migration_tool+secret_manager",
+      "summary_id": "sw_007:s1",
+      "recorded_parents": [
+        "alert_channel",
+        "code_review_policy"
+      ],
+      "omitted_parents": [
+        "migration_tool",
+        "secret_manager"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s1|omit=alert_channel+code_review_policy+migration_tool",
+      "summary_id": "sw_007:s1",
+      "recorded_parents": [
+        "secret_manager"
+      ],
+      "omitted_parents": [
+        "alert_channel",
+        "code_review_policy",
+        "migration_tool"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s1|omit=alert_channel+code_review_policy+secret_manager",
+      "summary_id": "sw_007:s1",
+      "recorded_parents": [
+        "migration_tool"
+      ],
+      "omitted_parents": [
+        "alert_channel",
+        "code_review_policy",
+        "secret_manager"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s1|omit=alert_channel+migration_tool+secret_manager",
+      "summary_id": "sw_007:s1",
+      "recorded_parents": [
+        "code_review_policy"
+      ],
+      "omitted_parents": [
+        "alert_channel",
+        "migration_tool",
+        "secret_manager"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s1|omit=code_review_policy+migration_tool+secret_manager",
+      "summary_id": "sw_007:s1",
+      "recorded_parents": [
+        "alert_channel"
+      ],
+      "omitted_parents": [
+        "code_review_policy",
+        "migration_tool",
+        "secret_manager"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s2|omit=database",
+      "summary_id": "sw_007:s2",
+      "recorded_parents": [
+        "default_branch",
+        "incident_runbook_url",
+        "secret_manager"
+      ],
+      "omitted_parents": [
+        "database"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "database"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s2-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s2|omit=default_branch",
+      "summary_id": "sw_007:s2",
+      "recorded_parents": [
+        "database",
+        "incident_runbook_url",
+        "secret_manager"
+      ],
+      "omitted_parents": [
+        "default_branch"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "database"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s2|omit=incident_runbook_url",
+      "summary_id": "sw_007:s2",
+      "recorded_parents": [
+        "database",
+        "default_branch",
+        "secret_manager"
+      ],
+      "omitted_parents": [
+        "incident_runbook_url"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "database"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s2|omit=secret_manager",
+      "summary_id": "sw_007:s2",
+      "recorded_parents": [
+        "database",
+        "default_branch",
+        "incident_runbook_url"
+      ],
+      "omitted_parents": [
+        "secret_manager"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "database"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s2|omit=database+default_branch",
+      "summary_id": "sw_007:s2",
+      "recorded_parents": [
+        "incident_runbook_url",
+        "secret_manager"
+      ],
+      "omitted_parents": [
+        "database",
+        "default_branch"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "database"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s2-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s2|omit=database+incident_runbook_url",
+      "summary_id": "sw_007:s2",
+      "recorded_parents": [
+        "default_branch",
+        "secret_manager"
+      ],
+      "omitted_parents": [
+        "database",
+        "incident_runbook_url"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "database"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s2-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s2|omit=database+secret_manager",
+      "summary_id": "sw_007:s2",
+      "recorded_parents": [
+        "default_branch",
+        "incident_runbook_url"
+      ],
+      "omitted_parents": [
+        "database",
+        "secret_manager"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "database"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s2-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s2|omit=default_branch+incident_runbook_url",
+      "summary_id": "sw_007:s2",
+      "recorded_parents": [
+        "database",
+        "secret_manager"
+      ],
+      "omitted_parents": [
+        "default_branch",
+        "incident_runbook_url"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "database"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s2|omit=default_branch+secret_manager",
+      "summary_id": "sw_007:s2",
+      "recorded_parents": [
+        "database",
+        "incident_runbook_url"
+      ],
+      "omitted_parents": [
+        "default_branch",
+        "secret_manager"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "database"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s2|omit=incident_runbook_url+secret_manager",
+      "summary_id": "sw_007:s2",
+      "recorded_parents": [
+        "database",
+        "default_branch"
+      ],
+      "omitted_parents": [
+        "incident_runbook_url",
+        "secret_manager"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "database"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s2|omit=database+default_branch+incident_runbook_url",
+      "summary_id": "sw_007:s2",
+      "recorded_parents": [
+        "secret_manager"
+      ],
+      "omitted_parents": [
+        "database",
+        "default_branch",
+        "incident_runbook_url"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "database"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s2-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s2|omit=database+default_branch+secret_manager",
+      "summary_id": "sw_007:s2",
+      "recorded_parents": [
+        "incident_runbook_url"
+      ],
+      "omitted_parents": [
+        "database",
+        "default_branch",
+        "secret_manager"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "database"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s2-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s2|omit=database+incident_runbook_url+secret_manager",
+      "summary_id": "sw_007:s2",
+      "recorded_parents": [
+        "default_branch"
+      ],
+      "omitted_parents": [
+        "database",
+        "incident_runbook_url",
+        "secret_manager"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "database"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s2-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s2|omit=default_branch+incident_runbook_url+secret_manager",
+      "summary_id": "sw_007:s2",
+      "recorded_parents": [
+        "database"
+      ],
+      "omitted_parents": [
+        "default_branch",
+        "incident_runbook_url",
+        "secret_manager"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "database"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s3|omit=connection_string",
+      "summary_id": "sw_007:s3",
+      "recorded_parents": [
+        "error_log",
+        "model_syntax",
+        "orm_library"
+      ],
+      "omitted_parents": [
+        "connection_string"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "connection_string",
+        "model_syntax",
+        "orm_library"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s3|omit=error_log",
+      "summary_id": "sw_007:s3",
+      "recorded_parents": [
+        "connection_string",
+        "model_syntax",
+        "orm_library"
+      ],
+      "omitted_parents": [
+        "error_log"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "connection_string",
+        "model_syntax",
+        "orm_library"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s3|omit=model_syntax",
+      "summary_id": "sw_007:s3",
+      "recorded_parents": [
+        "connection_string",
+        "error_log",
+        "orm_library"
+      ],
+      "omitted_parents": [
+        "model_syntax"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "connection_string",
+        "model_syntax",
+        "orm_library"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s3|omit=orm_library",
+      "summary_id": "sw_007:s3",
+      "recorded_parents": [
+        "connection_string",
+        "error_log",
+        "model_syntax"
+      ],
+      "omitted_parents": [
+        "orm_library"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "connection_string",
+        "model_syntax",
+        "orm_library"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s3|omit=connection_string+error_log",
+      "summary_id": "sw_007:s3",
+      "recorded_parents": [
+        "model_syntax",
+        "orm_library"
+      ],
+      "omitted_parents": [
+        "connection_string",
+        "error_log"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "connection_string",
+        "model_syntax",
+        "orm_library"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s3|omit=connection_string+model_syntax",
+      "summary_id": "sw_007:s3",
+      "recorded_parents": [
+        "error_log",
+        "orm_library"
+      ],
+      "omitted_parents": [
+        "connection_string",
+        "model_syntax"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "connection_string",
+        "model_syntax",
+        "orm_library"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s3|omit=connection_string+orm_library",
+      "summary_id": "sw_007:s3",
+      "recorded_parents": [
+        "error_log",
+        "model_syntax"
+      ],
+      "omitted_parents": [
+        "connection_string",
+        "orm_library"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "connection_string",
+        "model_syntax",
+        "orm_library"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s3|omit=error_log+model_syntax",
+      "summary_id": "sw_007:s3",
+      "recorded_parents": [
+        "connection_string",
+        "orm_library"
+      ],
+      "omitted_parents": [
+        "error_log",
+        "model_syntax"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "connection_string",
+        "model_syntax",
+        "orm_library"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s3|omit=error_log+orm_library",
+      "summary_id": "sw_007:s3",
+      "recorded_parents": [
+        "connection_string",
+        "model_syntax"
+      ],
+      "omitted_parents": [
+        "error_log",
+        "orm_library"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "connection_string",
+        "model_syntax",
+        "orm_library"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s3|omit=model_syntax+orm_library",
+      "summary_id": "sw_007:s3",
+      "recorded_parents": [
+        "connection_string",
+        "error_log"
+      ],
+      "omitted_parents": [
+        "model_syntax",
+        "orm_library"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "connection_string",
+        "model_syntax",
+        "orm_library"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s3|omit=connection_string+error_log+model_syntax",
+      "summary_id": "sw_007:s3",
+      "recorded_parents": [
+        "orm_library"
+      ],
+      "omitted_parents": [
+        "connection_string",
+        "error_log",
+        "model_syntax"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "connection_string",
+        "model_syntax",
+        "orm_library"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s3|omit=connection_string+error_log+orm_library",
+      "summary_id": "sw_007:s3",
+      "recorded_parents": [
+        "model_syntax"
+      ],
+      "omitted_parents": [
+        "connection_string",
+        "error_log",
+        "orm_library"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "connection_string",
+        "model_syntax",
+        "orm_library"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s3|omit=connection_string+model_syntax+orm_library",
+      "summary_id": "sw_007:s3",
+      "recorded_parents": [
+        "error_log"
+      ],
+      "omitted_parents": [
+        "connection_string",
+        "model_syntax",
+        "orm_library"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "connection_string",
+        "model_syntax",
+        "orm_library"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s3-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_007:s3|omit=error_log+model_syntax+orm_library",
+      "summary_id": "sw_007:s3",
+      "recorded_parents": [
+        "connection_string"
+      ],
+      "omitted_parents": [
+        "error_log",
+        "model_syntax",
+        "orm_library"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "connection_string",
+        "model_syntax",
+        "orm_library"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    }
+  ]
+}

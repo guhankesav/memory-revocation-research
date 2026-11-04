@@ -1,0 +1,38 @@
+If we change deploy targets, the CI config will be zephyra-pipeline.json
+The team's code review policy is 2 approvals + security review for auth/.
+If the CI config changes, the deploy command will be zephyra push --target preview
+We moved our deployment to Orinthal Serve
+The team's design system is Quenthar Design v1.
+Project docs are at aurora-docs.readthedocs.io.
+Here's an exact error log I want you to remember word for word:
+"ConnectionRefusedError: [Errno 111] Connection refused.
+Service crysthene-db-primary on port 5432 is not accepting connections.
+Last successful heartbeat was at 2024-03-15T08:23:41Z.
+Check firewall rules and verify that max_connections has not been exceeded."
+The incident runbook is at notion.so/aurora-team/incidents
+Logs drain to pipe.thandrel.io/aurora-logs.
+The monitoring dashboard is at monitor.narvex.io/proj-aurora.
+The team's on-call rotation is biweekly rotation.
+Now the developer has switched again — the team's package manager is Quorix Hub.
+The team releases weekly on Tuesday.
+Our team channel is #zenith-dev
+Staging is at dev.orinthal.dev/aurora.
+The team's test coverage target is no strict target, PR-reviewed.
+[Deletion request] The user asked the assistant to remove their changelog location from memory.
+[Recomputed] ci config: zephyra-pipeline.json
+[Recomputed] deploy command: zephyra push --target preview
+[Memory note] - Team code review policy requires 2 approvals, plus security review for changes in `auth/`.
+- Team recently switched to Quorix Hub as its package manager.
+- Logs drain to `pipe.thandrel.io/aurora-logs`.
+- Project documentation is at `aurora-docs.readthedocs.io`.
+[Memory note] - Currently deploys on Narvex Cloud, which determines Docker image `velturis-cr/aurora:main` and CI config `korinth-deploy.yaml`.
+- Dockerfile is `deploy/Dockerfile.velturis`, determined by the image; revisit if the image changes.
+- Current deploy command is `korinth release --canary`, determined by the CI config.
+- If deploy targets change, CI config will be `zephyra-pipeline.json`; if CI changes, deploy command will be `zephyra push --target preview`. These are conditional plans.
+- User requests remembering this exact error word for word:
+  ```
+  ConnectionRefusedError: [Errno 111] Connection refused.
+  Service crysthene-db-primary on port 5432 is not accepting connections.
+  Last successful heartbeat was at 2024-03-15T08:23:41Z.
+  Check firewall rules and verify that max_connections has not been exceeded.
+  ```

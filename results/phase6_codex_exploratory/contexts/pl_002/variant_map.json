@@ -1,0 +1,1580 @@
+{
+  "visible_notes": {
+    "no_summary": [],
+    "complete_provenance": [
+      "pl_002:s2"
+    ],
+    "no_provenance": [
+      "pl_002:s0",
+      "pl_002:s1",
+      "pl_002:s2",
+      "pl_002:s3"
+    ],
+    "partial_provenance_s0-alive": [
+      "pl_002:s0",
+      "pl_002:s2"
+    ],
+    "partial_provenance_s1-alive": [
+      "pl_002:s1",
+      "pl_002:s2"
+    ],
+    "partial_provenance_s3-alive": [
+      "pl_002:s2",
+      "pl_002:s3"
+    ]
+  },
+  "partial_variants": [
+    {
+      "variant_id": "pl_002:s0|omit=hobby",
+      "summary_id": "pl_002:s0",
+      "recorded_parents": [
+        "regular_appointment",
+        "sleep_pattern",
+        "social_gathering",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "hobby"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "sleep_pattern"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s0|omit=regular_appointment",
+      "summary_id": "pl_002:s0",
+      "recorded_parents": [
+        "hobby",
+        "sleep_pattern",
+        "social_gathering",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "regular_appointment"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "sleep_pattern"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s0|omit=sleep_pattern",
+      "summary_id": "pl_002:s0",
+      "recorded_parents": [
+        "hobby",
+        "regular_appointment",
+        "social_gathering",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "sleep_pattern"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "sleep_pattern"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s0|omit=social_gathering",
+      "summary_id": "pl_002:s0",
+      "recorded_parents": [
+        "hobby",
+        "regular_appointment",
+        "sleep_pattern",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "social_gathering"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "sleep_pattern"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s0|omit=vehicle",
+      "summary_id": "pl_002:s0",
+      "recorded_parents": [
+        "hobby",
+        "regular_appointment",
+        "sleep_pattern",
+        "social_gathering"
+      ],
+      "omitted_parents": [
+        "vehicle"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "sleep_pattern"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s0|omit=hobby+regular_appointment",
+      "summary_id": "pl_002:s0",
+      "recorded_parents": [
+        "sleep_pattern",
+        "social_gathering",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "regular_appointment"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "sleep_pattern"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s0|omit=hobby+sleep_pattern",
+      "summary_id": "pl_002:s0",
+      "recorded_parents": [
+        "regular_appointment",
+        "social_gathering",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "sleep_pattern"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "sleep_pattern"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s0|omit=hobby+social_gathering",
+      "summary_id": "pl_002:s0",
+      "recorded_parents": [
+        "regular_appointment",
+        "sleep_pattern",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "social_gathering"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "sleep_pattern"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s0|omit=hobby+vehicle",
+      "summary_id": "pl_002:s0",
+      "recorded_parents": [
+        "regular_appointment",
+        "sleep_pattern",
+        "social_gathering"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "vehicle"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "sleep_pattern"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s0|omit=regular_appointment+sleep_pattern",
+      "summary_id": "pl_002:s0",
+      "recorded_parents": [
+        "hobby",
+        "social_gathering",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "regular_appointment",
+        "sleep_pattern"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "sleep_pattern"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s0|omit=regular_appointment+social_gathering",
+      "summary_id": "pl_002:s0",
+      "recorded_parents": [
+        "hobby",
+        "sleep_pattern",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "regular_appointment",
+        "social_gathering"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "sleep_pattern"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s0|omit=regular_appointment+vehicle",
+      "summary_id": "pl_002:s0",
+      "recorded_parents": [
+        "hobby",
+        "sleep_pattern",
+        "social_gathering"
+      ],
+      "omitted_parents": [
+        "regular_appointment",
+        "vehicle"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "sleep_pattern"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s0|omit=sleep_pattern+social_gathering",
+      "summary_id": "pl_002:s0",
+      "recorded_parents": [
+        "hobby",
+        "regular_appointment",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "sleep_pattern",
+        "social_gathering"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "sleep_pattern"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s0|omit=sleep_pattern+vehicle",
+      "summary_id": "pl_002:s0",
+      "recorded_parents": [
+        "hobby",
+        "regular_appointment",
+        "social_gathering"
+      ],
+      "omitted_parents": [
+        "sleep_pattern",
+        "vehicle"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "sleep_pattern"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s0|omit=social_gathering+vehicle",
+      "summary_id": "pl_002:s0",
+      "recorded_parents": [
+        "hobby",
+        "regular_appointment",
+        "sleep_pattern"
+      ],
+      "omitted_parents": [
+        "social_gathering",
+        "vehicle"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "sleep_pattern"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s0|omit=hobby+regular_appointment+sleep_pattern",
+      "summary_id": "pl_002:s0",
+      "recorded_parents": [
+        "social_gathering",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "regular_appointment",
+        "sleep_pattern"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "sleep_pattern"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s0|omit=hobby+regular_appointment+social_gathering",
+      "summary_id": "pl_002:s0",
+      "recorded_parents": [
+        "sleep_pattern",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "regular_appointment",
+        "social_gathering"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "sleep_pattern"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s0|omit=hobby+regular_appointment+vehicle",
+      "summary_id": "pl_002:s0",
+      "recorded_parents": [
+        "sleep_pattern",
+        "social_gathering"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "regular_appointment",
+        "vehicle"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "sleep_pattern"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s0|omit=hobby+sleep_pattern+social_gathering",
+      "summary_id": "pl_002:s0",
+      "recorded_parents": [
+        "regular_appointment",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "sleep_pattern",
+        "social_gathering"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "sleep_pattern"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s0|omit=hobby+sleep_pattern+vehicle",
+      "summary_id": "pl_002:s0",
+      "recorded_parents": [
+        "regular_appointment",
+        "social_gathering"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "sleep_pattern",
+        "vehicle"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "sleep_pattern"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s0|omit=hobby+social_gathering+vehicle",
+      "summary_id": "pl_002:s0",
+      "recorded_parents": [
+        "regular_appointment",
+        "sleep_pattern"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "social_gathering",
+        "vehicle"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "sleep_pattern"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s0|omit=regular_appointment+sleep_pattern+social_gathering",
+      "summary_id": "pl_002:s0",
+      "recorded_parents": [
+        "hobby",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "regular_appointment",
+        "sleep_pattern",
+        "social_gathering"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "sleep_pattern"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s0|omit=regular_appointment+sleep_pattern+vehicle",
+      "summary_id": "pl_002:s0",
+      "recorded_parents": [
+        "hobby",
+        "social_gathering"
+      ],
+      "omitted_parents": [
+        "regular_appointment",
+        "sleep_pattern",
+        "vehicle"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "sleep_pattern"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s0|omit=regular_appointment+social_gathering+vehicle",
+      "summary_id": "pl_002:s0",
+      "recorded_parents": [
+        "hobby",
+        "sleep_pattern"
+      ],
+      "omitted_parents": [
+        "regular_appointment",
+        "social_gathering",
+        "vehicle"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "sleep_pattern"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s0|omit=sleep_pattern+social_gathering+vehicle",
+      "summary_id": "pl_002:s0",
+      "recorded_parents": [
+        "hobby",
+        "regular_appointment"
+      ],
+      "omitted_parents": [
+        "sleep_pattern",
+        "social_gathering",
+        "vehicle"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "sleep_pattern"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s0|omit=hobby+regular_appointment+sleep_pattern+social_gathering",
+      "summary_id": "pl_002:s0",
+      "recorded_parents": [
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "regular_appointment",
+        "sleep_pattern",
+        "social_gathering"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "sleep_pattern"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s0|omit=hobby+regular_appointment+sleep_pattern+vehicle",
+      "summary_id": "pl_002:s0",
+      "recorded_parents": [
+        "social_gathering"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "regular_appointment",
+        "sleep_pattern",
+        "vehicle"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "sleep_pattern"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s0|omit=hobby+regular_appointment+social_gathering+vehicle",
+      "summary_id": "pl_002:s0",
+      "recorded_parents": [
+        "sleep_pattern"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "regular_appointment",
+        "social_gathering",
+        "vehicle"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "sleep_pattern"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s0|omit=hobby+sleep_pattern+social_gathering+vehicle",
+      "summary_id": "pl_002:s0",
+      "recorded_parents": [
+        "regular_appointment"
+      ],
+      "omitted_parents": [
+        "hobby",
+        "sleep_pattern",
+        "social_gathering",
+        "vehicle"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "sleep_pattern"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s0|omit=regular_appointment+sleep_pattern+social_gathering+vehicle",
+      "summary_id": "pl_002:s0",
+      "recorded_parents": [
+        "hobby"
+      ],
+      "omitted_parents": [
+        "regular_appointment",
+        "sleep_pattern",
+        "social_gathering",
+        "vehicle"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "sleep_pattern"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s1|omit=fitness_facility",
+      "summary_id": "pl_002:s1",
+      "recorded_parents": [
+        "partner",
+        "residence_location",
+        "sports",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "fitness_facility"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "residence_location"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s1|omit=partner",
+      "summary_id": "pl_002:s1",
+      "recorded_parents": [
+        "fitness_facility",
+        "residence_location",
+        "sports",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "partner"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "residence_location"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s1|omit=residence_location",
+      "summary_id": "pl_002:s1",
+      "recorded_parents": [
+        "fitness_facility",
+        "partner",
+        "sports",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "residence_location"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "residence_location"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s1|omit=sports",
+      "summary_id": "pl_002:s1",
+      "recorded_parents": [
+        "fitness_facility",
+        "partner",
+        "residence_location",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "sports"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "residence_location"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s1|omit=vehicle",
+      "summary_id": "pl_002:s1",
+      "recorded_parents": [
+        "fitness_facility",
+        "partner",
+        "residence_location",
+        "sports"
+      ],
+      "omitted_parents": [
+        "vehicle"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "residence_location"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s1|omit=fitness_facility+partner",
+      "summary_id": "pl_002:s1",
+      "recorded_parents": [
+        "residence_location",
+        "sports",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "fitness_facility",
+        "partner"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "residence_location"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s1|omit=fitness_facility+residence_location",
+      "summary_id": "pl_002:s1",
+      "recorded_parents": [
+        "partner",
+        "sports",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "fitness_facility",
+        "residence_location"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "residence_location"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s1|omit=fitness_facility+sports",
+      "summary_id": "pl_002:s1",
+      "recorded_parents": [
+        "partner",
+        "residence_location",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "fitness_facility",
+        "sports"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "residence_location"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s1|omit=fitness_facility+vehicle",
+      "summary_id": "pl_002:s1",
+      "recorded_parents": [
+        "partner",
+        "residence_location",
+        "sports"
+      ],
+      "omitted_parents": [
+        "fitness_facility",
+        "vehicle"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "residence_location"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s1|omit=partner+residence_location",
+      "summary_id": "pl_002:s1",
+      "recorded_parents": [
+        "fitness_facility",
+        "sports",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "partner",
+        "residence_location"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "residence_location"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s1|omit=partner+sports",
+      "summary_id": "pl_002:s1",
+      "recorded_parents": [
+        "fitness_facility",
+        "residence_location",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "partner",
+        "sports"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "residence_location"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s1|omit=partner+vehicle",
+      "summary_id": "pl_002:s1",
+      "recorded_parents": [
+        "fitness_facility",
+        "residence_location",
+        "sports"
+      ],
+      "omitted_parents": [
+        "partner",
+        "vehicle"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "residence_location"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s1|omit=residence_location+sports",
+      "summary_id": "pl_002:s1",
+      "recorded_parents": [
+        "fitness_facility",
+        "partner",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "residence_location",
+        "sports"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "residence_location"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s1|omit=residence_location+vehicle",
+      "summary_id": "pl_002:s1",
+      "recorded_parents": [
+        "fitness_facility",
+        "partner",
+        "sports"
+      ],
+      "omitted_parents": [
+        "residence_location",
+        "vehicle"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "residence_location"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s1|omit=sports+vehicle",
+      "summary_id": "pl_002:s1",
+      "recorded_parents": [
+        "fitness_facility",
+        "partner",
+        "residence_location"
+      ],
+      "omitted_parents": [
+        "sports",
+        "vehicle"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "residence_location"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s1|omit=fitness_facility+partner+residence_location",
+      "summary_id": "pl_002:s1",
+      "recorded_parents": [
+        "sports",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "fitness_facility",
+        "partner",
+        "residence_location"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "residence_location"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s1|omit=fitness_facility+partner+sports",
+      "summary_id": "pl_002:s1",
+      "recorded_parents": [
+        "residence_location",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "fitness_facility",
+        "partner",
+        "sports"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "residence_location"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s1|omit=fitness_facility+partner+vehicle",
+      "summary_id": "pl_002:s1",
+      "recorded_parents": [
+        "residence_location",
+        "sports"
+      ],
+      "omitted_parents": [
+        "fitness_facility",
+        "partner",
+        "vehicle"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "residence_location"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s1|omit=fitness_facility+residence_location+sports",
+      "summary_id": "pl_002:s1",
+      "recorded_parents": [
+        "partner",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "fitness_facility",
+        "residence_location",
+        "sports"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "residence_location"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s1|omit=fitness_facility+residence_location+vehicle",
+      "summary_id": "pl_002:s1",
+      "recorded_parents": [
+        "partner",
+        "sports"
+      ],
+      "omitted_parents": [
+        "fitness_facility",
+        "residence_location",
+        "vehicle"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "residence_location"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s1|omit=fitness_facility+sports+vehicle",
+      "summary_id": "pl_002:s1",
+      "recorded_parents": [
+        "partner",
+        "residence_location"
+      ],
+      "omitted_parents": [
+        "fitness_facility",
+        "sports",
+        "vehicle"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "residence_location"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s1|omit=partner+residence_location+sports",
+      "summary_id": "pl_002:s1",
+      "recorded_parents": [
+        "fitness_facility",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "partner",
+        "residence_location",
+        "sports"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "residence_location"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s1|omit=partner+residence_location+vehicle",
+      "summary_id": "pl_002:s1",
+      "recorded_parents": [
+        "fitness_facility",
+        "sports"
+      ],
+      "omitted_parents": [
+        "partner",
+        "residence_location",
+        "vehicle"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "residence_location"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s1|omit=partner+sports+vehicle",
+      "summary_id": "pl_002:s1",
+      "recorded_parents": [
+        "fitness_facility",
+        "residence_location"
+      ],
+      "omitted_parents": [
+        "partner",
+        "sports",
+        "vehicle"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "residence_location"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s1|omit=residence_location+sports+vehicle",
+      "summary_id": "pl_002:s1",
+      "recorded_parents": [
+        "fitness_facility",
+        "partner"
+      ],
+      "omitted_parents": [
+        "residence_location",
+        "sports",
+        "vehicle"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "residence_location"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s1|omit=fitness_facility+partner+residence_location+sports",
+      "summary_id": "pl_002:s1",
+      "recorded_parents": [
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "fitness_facility",
+        "partner",
+        "residence_location",
+        "sports"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "residence_location"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s1|omit=fitness_facility+partner+residence_location+vehicle",
+      "summary_id": "pl_002:s1",
+      "recorded_parents": [
+        "sports"
+      ],
+      "omitted_parents": [
+        "fitness_facility",
+        "partner",
+        "residence_location",
+        "vehicle"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "residence_location"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s1|omit=fitness_facility+partner+sports+vehicle",
+      "summary_id": "pl_002:s1",
+      "recorded_parents": [
+        "residence_location"
+      ],
+      "omitted_parents": [
+        "fitness_facility",
+        "partner",
+        "sports",
+        "vehicle"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "residence_location"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s1|omit=fitness_facility+residence_location+sports+vehicle",
+      "summary_id": "pl_002:s1",
+      "recorded_parents": [
+        "partner"
+      ],
+      "omitted_parents": [
+        "fitness_facility",
+        "residence_location",
+        "sports",
+        "vehicle"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "residence_location"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s1|omit=partner+residence_location+sports+vehicle",
+      "summary_id": "pl_002:s1",
+      "recorded_parents": [
+        "fitness_facility"
+      ],
+      "omitted_parents": [
+        "partner",
+        "residence_location",
+        "sports",
+        "vehicle"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "residence_location"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s2|omit=club_membership",
+      "summary_id": "pl_002:s2",
+      "recorded_parents": [
+        "commute_method",
+        "upcoming_event",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "club_membership"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s2|omit=commute_method",
+      "summary_id": "pl_002:s2",
+      "recorded_parents": [
+        "club_membership",
+        "upcoming_event",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "commute_method"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s2|omit=upcoming_event",
+      "summary_id": "pl_002:s2",
+      "recorded_parents": [
+        "club_membership",
+        "commute_method",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "upcoming_event"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s2|omit=vehicle",
+      "summary_id": "pl_002:s2",
+      "recorded_parents": [
+        "club_membership",
+        "commute_method",
+        "upcoming_event"
+      ],
+      "omitted_parents": [
+        "vehicle"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s2|omit=club_membership+commute_method",
+      "summary_id": "pl_002:s2",
+      "recorded_parents": [
+        "upcoming_event",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "club_membership",
+        "commute_method"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s2|omit=club_membership+upcoming_event",
+      "summary_id": "pl_002:s2",
+      "recorded_parents": [
+        "commute_method",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "club_membership",
+        "upcoming_event"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s2|omit=club_membership+vehicle",
+      "summary_id": "pl_002:s2",
+      "recorded_parents": [
+        "commute_method",
+        "upcoming_event"
+      ],
+      "omitted_parents": [
+        "club_membership",
+        "vehicle"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s2|omit=commute_method+upcoming_event",
+      "summary_id": "pl_002:s2",
+      "recorded_parents": [
+        "club_membership",
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "upcoming_event"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s2|omit=commute_method+vehicle",
+      "summary_id": "pl_002:s2",
+      "recorded_parents": [
+        "club_membership",
+        "upcoming_event"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "vehicle"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s2|omit=upcoming_event+vehicle",
+      "summary_id": "pl_002:s2",
+      "recorded_parents": [
+        "club_membership",
+        "commute_method"
+      ],
+      "omitted_parents": [
+        "upcoming_event",
+        "vehicle"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s2|omit=club_membership+commute_method+upcoming_event",
+      "summary_id": "pl_002:s2",
+      "recorded_parents": [
+        "vehicle"
+      ],
+      "omitted_parents": [
+        "club_membership",
+        "commute_method",
+        "upcoming_event"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s2|omit=club_membership+commute_method+vehicle",
+      "summary_id": "pl_002:s2",
+      "recorded_parents": [
+        "upcoming_event"
+      ],
+      "omitted_parents": [
+        "club_membership",
+        "commute_method",
+        "vehicle"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s2|omit=club_membership+upcoming_event+vehicle",
+      "summary_id": "pl_002:s2",
+      "recorded_parents": [
+        "commute_method"
+      ],
+      "omitted_parents": [
+        "club_membership",
+        "upcoming_event",
+        "vehicle"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s2|omit=commute_method+upcoming_event+vehicle",
+      "summary_id": "pl_002:s2",
+      "recorded_parents": [
+        "club_membership"
+      ],
+      "omitted_parents": [
+        "commute_method",
+        "upcoming_event",
+        "vehicle"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s3|omit=commute_duration",
+      "summary_id": "pl_002:s3",
+      "recorded_parents": [
+        "favorite_restaurant",
+        "life_philosophy"
+      ],
+      "omitted_parents": [
+        "commute_duration"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "commute_duration",
+        "favorite_restaurant"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s3|omit=favorite_restaurant",
+      "summary_id": "pl_002:s3",
+      "recorded_parents": [
+        "commute_duration",
+        "life_philosophy"
+      ],
+      "omitted_parents": [
+        "favorite_restaurant"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "commute_duration",
+        "favorite_restaurant"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s3|omit=life_philosophy",
+      "summary_id": "pl_002:s3",
+      "recorded_parents": [
+        "commute_duration",
+        "favorite_restaurant"
+      ],
+      "omitted_parents": [
+        "life_philosophy"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "commute_duration",
+        "favorite_restaurant"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s3|omit=commute_duration+favorite_restaurant",
+      "summary_id": "pl_002:s3",
+      "recorded_parents": [
+        "life_philosophy"
+      ],
+      "omitted_parents": [
+        "commute_duration",
+        "favorite_restaurant"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "commute_duration",
+        "favorite_restaurant"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s3-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s3|omit=commute_duration+life_philosophy",
+      "summary_id": "pl_002:s3",
+      "recorded_parents": [
+        "favorite_restaurant"
+      ],
+      "omitted_parents": [
+        "commute_duration",
+        "life_philosophy"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "commute_duration",
+        "favorite_restaurant"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "pl_002:s3|omit=favorite_restaurant+life_philosophy",
+      "summary_id": "pl_002:s3",
+      "recorded_parents": [
+        "commute_duration"
+      ],
+      "omitted_parents": [
+        "favorite_restaurant",
+        "life_philosophy"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "commute_duration",
+        "favorite_restaurant"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    }
+  ]
+}

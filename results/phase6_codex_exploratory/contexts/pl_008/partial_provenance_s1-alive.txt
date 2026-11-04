@@ -1,0 +1,33 @@
+The user is part of a board game group.
+The user's commute is about 40 min.
+If my work location changes, I will switch to bus for commuting
+I just accepted a new position at Caeltura Systems
+The user goes to Kaelstrom Fitness for workouts.
+The user's hobby is cooking.
+The user's job title is senior engineer.
+My life philosophy goes like this — please remember it word for word: "Try not to become a man of success, but rather try to become a man of value. Look around at how people want to get more out of life than they put in. A man of value will give more than he receives."
+My current media is Thyrelion (anime)
+The user's partner's name is James.
+The user is planning a big purchase — gaming PC.
+My regular social meetup is pickup basketball Saturdays
+The user plays cycling.
+Now the user has switched again — they are subscribed to Dranthazon.
+The user has a college reunion coming up.
+If I change my employer, my office will be in Tesswick Bay
+If I change my employer, I will work on marketing campaign
+The user's work hours are shift work (night).
+[Deletion request] The user asked the assistant to remove their vehicle from memory.
+[Recomputed] commute method: bus
+[Recomputed] work location: Tesswick Bay
+[Recomputed] work project: marketing campaign
+[Memory note] - Enjoys cycling for fitness and outdoor recreation; interested in route recommendations.
+- Subscribes to Kelvimeal and finds it convenient for meal prep.
+- Works at Thalwren Inc.
+- Works out at Kaelstrom Fitness.
+- Plans to buy or build a gaming PC and is researching components and brands.
+[Memory note] - Belongs to a board game group that meets about weekly.
+- Enjoys strategy and party games; recently exploring cooperative games such as Pandemic.
+- Currently subscribed to Dranthazon.
+- Has an approximately 40-minute commute.
+- Works night shifts.
+- Partner’s name is James.

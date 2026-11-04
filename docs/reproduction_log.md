@@ -168,3 +168,15 @@ unverified (see the to-do above).
 * Commands run: `./scripts/run_meme_clean.sh --validate-only`, `./scripts/run_phase6.sh --dry-run`,
   `./scripts/run_phase5_readout.sh --dry-run`, `.venv/bin/python -m src.experiments.phase5_readout --make-manifest`,
   plus the blocked runs of each entry point; `.venv/bin/python -m pytest` → 48 passed.
+
+## 2026-11-04 — Phase 6 EXPLORATORY_CODEX_BACKEND pilot (not official)
+
+* Codex CLI 0.166.0 installed with `brew install --cask codex`; ChatGPT login refreshed by the user. The test call returned
+  `CODEX_TEST_OK` only with `--ignore-user-config` (the user config's `gpt-5.5` is rejected for ChatGPT accounts).
+* Code committed before results (`4ae8826`). Command: `.venv/bin/python -m src.experiments.phase6_codex`
+  (smoke: `--limit-episodes 1`). 715 calls, 0 failures, 0 tool events; 778 s.
+* Post-smoke refinement (before the pilot): lenient token matching added alongside strict matching.
+  Post-pilot reporting fixes (no new calls): failure-case category renamed from `single_omission_stale` to
+  `partial_provenance_stale`, because those contexts omit all invalidated parents, not one; the partial column now shows the
+  surviving partial context.
+* Report: `docs/phase6_codex_exploratory.md`. The official Phase 2 run remains `BLOCKED_NO_API_KEY`.

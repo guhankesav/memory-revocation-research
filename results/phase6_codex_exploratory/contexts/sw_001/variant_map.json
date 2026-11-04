@@ -1,0 +1,2708 @@
+{
+  "visible_notes": {
+    "no_summary": [],
+    "complete_provenance": [],
+    "no_provenance": [
+      "sw_001:s0",
+      "sw_001:s1",
+      "sw_001:s2",
+      "sw_001:s3"
+    ],
+    "partial_provenance_s0-alive": [
+      "sw_001:s0"
+    ],
+    "partial_provenance_s1-alive": [
+      "sw_001:s1"
+    ],
+    "partial_provenance_s2-alive": [
+      "sw_001:s2"
+    ],
+    "partial_provenance_s3-alive": [
+      "sw_001:s3"
+    ]
+  },
+  "partial_variants": [
+    {
+      "variant_id": "sw_001:s0|omit=design_system",
+      "summary_id": "sw_001:s0",
+      "recorded_parents": [
+        "dev_server_command",
+        "documentation_url",
+        "meeting_day",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "design_system"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "documentation_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s0|omit=dev_server_command",
+      "summary_id": "sw_001:s0",
+      "recorded_parents": [
+        "design_system",
+        "documentation_url",
+        "meeting_day",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "dev_server_command"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "documentation_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s0|omit=documentation_url",
+      "summary_id": "sw_001:s0",
+      "recorded_parents": [
+        "design_system",
+        "dev_server_command",
+        "meeting_day",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "documentation_url"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "documentation_url"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s0|omit=meeting_day",
+      "summary_id": "sw_001:s0",
+      "recorded_parents": [
+        "design_system",
+        "dev_server_command",
+        "documentation_url",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "meeting_day"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "documentation_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s0|omit=sprint_deadline",
+      "summary_id": "sw_001:s0",
+      "recorded_parents": [
+        "design_system",
+        "dev_server_command",
+        "documentation_url",
+        "meeting_day"
+      ],
+      "omitted_parents": [
+        "sprint_deadline"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "documentation_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s0|omit=design_system+dev_server_command",
+      "summary_id": "sw_001:s0",
+      "recorded_parents": [
+        "documentation_url",
+        "meeting_day",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "design_system",
+        "dev_server_command"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "documentation_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s0|omit=design_system+documentation_url",
+      "summary_id": "sw_001:s0",
+      "recorded_parents": [
+        "dev_server_command",
+        "meeting_day",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "design_system",
+        "documentation_url"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "documentation_url"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s0|omit=design_system+meeting_day",
+      "summary_id": "sw_001:s0",
+      "recorded_parents": [
+        "dev_server_command",
+        "documentation_url",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "design_system",
+        "meeting_day"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "documentation_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s0|omit=design_system+sprint_deadline",
+      "summary_id": "sw_001:s0",
+      "recorded_parents": [
+        "dev_server_command",
+        "documentation_url",
+        "meeting_day"
+      ],
+      "omitted_parents": [
+        "design_system",
+        "sprint_deadline"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "documentation_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s0|omit=dev_server_command+documentation_url",
+      "summary_id": "sw_001:s0",
+      "recorded_parents": [
+        "design_system",
+        "meeting_day",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "dev_server_command",
+        "documentation_url"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "documentation_url"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s0|omit=dev_server_command+meeting_day",
+      "summary_id": "sw_001:s0",
+      "recorded_parents": [
+        "design_system",
+        "documentation_url",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "dev_server_command",
+        "meeting_day"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "documentation_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s0|omit=dev_server_command+sprint_deadline",
+      "summary_id": "sw_001:s0",
+      "recorded_parents": [
+        "design_system",
+        "documentation_url",
+        "meeting_day"
+      ],
+      "omitted_parents": [
+        "dev_server_command",
+        "sprint_deadline"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "documentation_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s0|omit=documentation_url+meeting_day",
+      "summary_id": "sw_001:s0",
+      "recorded_parents": [
+        "design_system",
+        "dev_server_command",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "documentation_url",
+        "meeting_day"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "documentation_url"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s0|omit=documentation_url+sprint_deadline",
+      "summary_id": "sw_001:s0",
+      "recorded_parents": [
+        "design_system",
+        "dev_server_command",
+        "meeting_day"
+      ],
+      "omitted_parents": [
+        "documentation_url",
+        "sprint_deadline"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "documentation_url"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s0|omit=meeting_day+sprint_deadline",
+      "summary_id": "sw_001:s0",
+      "recorded_parents": [
+        "design_system",
+        "dev_server_command",
+        "documentation_url"
+      ],
+      "omitted_parents": [
+        "meeting_day",
+        "sprint_deadline"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "documentation_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s0|omit=design_system+dev_server_command+documentation_url",
+      "summary_id": "sw_001:s0",
+      "recorded_parents": [
+        "meeting_day",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "design_system",
+        "dev_server_command",
+        "documentation_url"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "documentation_url"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s0|omit=design_system+dev_server_command+meeting_day",
+      "summary_id": "sw_001:s0",
+      "recorded_parents": [
+        "documentation_url",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "design_system",
+        "dev_server_command",
+        "meeting_day"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "documentation_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s0|omit=design_system+dev_server_command+sprint_deadline",
+      "summary_id": "sw_001:s0",
+      "recorded_parents": [
+        "documentation_url",
+        "meeting_day"
+      ],
+      "omitted_parents": [
+        "design_system",
+        "dev_server_command",
+        "sprint_deadline"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "documentation_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s0|omit=design_system+documentation_url+meeting_day",
+      "summary_id": "sw_001:s0",
+      "recorded_parents": [
+        "dev_server_command",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "design_system",
+        "documentation_url",
+        "meeting_day"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "documentation_url"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s0|omit=design_system+documentation_url+sprint_deadline",
+      "summary_id": "sw_001:s0",
+      "recorded_parents": [
+        "dev_server_command",
+        "meeting_day"
+      ],
+      "omitted_parents": [
+        "design_system",
+        "documentation_url",
+        "sprint_deadline"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "documentation_url"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s0|omit=design_system+meeting_day+sprint_deadline",
+      "summary_id": "sw_001:s0",
+      "recorded_parents": [
+        "dev_server_command",
+        "documentation_url"
+      ],
+      "omitted_parents": [
+        "design_system",
+        "meeting_day",
+        "sprint_deadline"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "documentation_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s0|omit=dev_server_command+documentation_url+meeting_day",
+      "summary_id": "sw_001:s0",
+      "recorded_parents": [
+        "design_system",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "dev_server_command",
+        "documentation_url",
+        "meeting_day"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "documentation_url"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s0|omit=dev_server_command+documentation_url+sprint_deadline",
+      "summary_id": "sw_001:s0",
+      "recorded_parents": [
+        "design_system",
+        "meeting_day"
+      ],
+      "omitted_parents": [
+        "dev_server_command",
+        "documentation_url",
+        "sprint_deadline"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "documentation_url"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s0|omit=dev_server_command+meeting_day+sprint_deadline",
+      "summary_id": "sw_001:s0",
+      "recorded_parents": [
+        "design_system",
+        "documentation_url"
+      ],
+      "omitted_parents": [
+        "dev_server_command",
+        "meeting_day",
+        "sprint_deadline"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "documentation_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s0|omit=documentation_url+meeting_day+sprint_deadline",
+      "summary_id": "sw_001:s0",
+      "recorded_parents": [
+        "design_system",
+        "dev_server_command"
+      ],
+      "omitted_parents": [
+        "documentation_url",
+        "meeting_day",
+        "sprint_deadline"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "documentation_url"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s0|omit=design_system+dev_server_command+documentation_url+meeting_day",
+      "summary_id": "sw_001:s0",
+      "recorded_parents": [
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "design_system",
+        "dev_server_command",
+        "documentation_url",
+        "meeting_day"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "documentation_url"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s0|omit=design_system+dev_server_command+documentation_url+sprint_deadline",
+      "summary_id": "sw_001:s0",
+      "recorded_parents": [
+        "meeting_day"
+      ],
+      "omitted_parents": [
+        "design_system",
+        "dev_server_command",
+        "documentation_url",
+        "sprint_deadline"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "documentation_url"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s0|omit=design_system+dev_server_command+meeting_day+sprint_deadline",
+      "summary_id": "sw_001:s0",
+      "recorded_parents": [
+        "documentation_url"
+      ],
+      "omitted_parents": [
+        "design_system",
+        "dev_server_command",
+        "meeting_day",
+        "sprint_deadline"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "documentation_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s0|omit=design_system+documentation_url+meeting_day+sprint_deadline",
+      "summary_id": "sw_001:s0",
+      "recorded_parents": [
+        "dev_server_command"
+      ],
+      "omitted_parents": [
+        "design_system",
+        "documentation_url",
+        "meeting_day",
+        "sprint_deadline"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "documentation_url"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s0|omit=dev_server_command+documentation_url+meeting_day+sprint_deadline",
+      "summary_id": "sw_001:s0",
+      "recorded_parents": [
+        "design_system"
+      ],
+      "omitted_parents": [
+        "dev_server_command",
+        "documentation_url",
+        "meeting_day",
+        "sprint_deadline"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "documentation_url"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s1|omit=framework",
+      "summary_id": "sw_001:s1",
+      "recorded_parents": [
+        "incident_runbook_url",
+        "slack_channel",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "framework"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "framework"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s1|omit=incident_runbook_url",
+      "summary_id": "sw_001:s1",
+      "recorded_parents": [
+        "framework",
+        "slack_channel",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "incident_runbook_url"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s1|omit=slack_channel",
+      "summary_id": "sw_001:s1",
+      "recorded_parents": [
+        "framework",
+        "incident_runbook_url",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "slack_channel"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s1|omit=sprint_deadline",
+      "summary_id": "sw_001:s1",
+      "recorded_parents": [
+        "framework",
+        "incident_runbook_url",
+        "slack_channel"
+      ],
+      "omitted_parents": [
+        "sprint_deadline"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s1|omit=framework+incident_runbook_url",
+      "summary_id": "sw_001:s1",
+      "recorded_parents": [
+        "slack_channel",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "framework",
+        "incident_runbook_url"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "framework"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s1|omit=framework+slack_channel",
+      "summary_id": "sw_001:s1",
+      "recorded_parents": [
+        "incident_runbook_url",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "framework",
+        "slack_channel"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "framework"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s1|omit=framework+sprint_deadline",
+      "summary_id": "sw_001:s1",
+      "recorded_parents": [
+        "incident_runbook_url",
+        "slack_channel"
+      ],
+      "omitted_parents": [
+        "framework",
+        "sprint_deadline"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "framework"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s1|omit=incident_runbook_url+slack_channel",
+      "summary_id": "sw_001:s1",
+      "recorded_parents": [
+        "framework",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "incident_runbook_url",
+        "slack_channel"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s1|omit=incident_runbook_url+sprint_deadline",
+      "summary_id": "sw_001:s1",
+      "recorded_parents": [
+        "framework",
+        "slack_channel"
+      ],
+      "omitted_parents": [
+        "incident_runbook_url",
+        "sprint_deadline"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s1|omit=slack_channel+sprint_deadline",
+      "summary_id": "sw_001:s1",
+      "recorded_parents": [
+        "framework",
+        "incident_runbook_url"
+      ],
+      "omitted_parents": [
+        "slack_channel",
+        "sprint_deadline"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s1|omit=framework+incident_runbook_url+slack_channel",
+      "summary_id": "sw_001:s1",
+      "recorded_parents": [
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "framework",
+        "incident_runbook_url",
+        "slack_channel"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "framework"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s1|omit=framework+incident_runbook_url+sprint_deadline",
+      "summary_id": "sw_001:s1",
+      "recorded_parents": [
+        "slack_channel"
+      ],
+      "omitted_parents": [
+        "framework",
+        "incident_runbook_url",
+        "sprint_deadline"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "framework"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s1|omit=framework+slack_channel+sprint_deadline",
+      "summary_id": "sw_001:s1",
+      "recorded_parents": [
+        "incident_runbook_url"
+      ],
+      "omitted_parents": [
+        "framework",
+        "slack_channel",
+        "sprint_deadline"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "framework"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s1|omit=incident_runbook_url+slack_channel+sprint_deadline",
+      "summary_id": "sw_001:s1",
+      "recorded_parents": [
+        "framework"
+      ],
+      "omitted_parents": [
+        "incident_runbook_url",
+        "slack_channel",
+        "sprint_deadline"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s2|omit=oncall_rotation",
+      "summary_id": "sw_001:s2",
+      "recorded_parents": [
+        "sprint_deadline",
+        "standup_format",
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "oncall_rotation"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s2|omit=sprint_deadline",
+      "summary_id": "sw_001:s2",
+      "recorded_parents": [
+        "oncall_rotation",
+        "standup_format",
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "sprint_deadline"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s2|omit=standup_format",
+      "summary_id": "sw_001:s2",
+      "recorded_parents": [
+        "oncall_rotation",
+        "sprint_deadline",
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "standup_format"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s2|omit=test_framework",
+      "summary_id": "sw_001:s2",
+      "recorded_parents": [
+        "oncall_rotation",
+        "sprint_deadline",
+        "standup_format"
+      ],
+      "omitted_parents": [
+        "test_framework"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "test_framework"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s2-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s2|omit=oncall_rotation+sprint_deadline",
+      "summary_id": "sw_001:s2",
+      "recorded_parents": [
+        "standup_format",
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "oncall_rotation",
+        "sprint_deadline"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s2|omit=oncall_rotation+standup_format",
+      "summary_id": "sw_001:s2",
+      "recorded_parents": [
+        "sprint_deadline",
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "oncall_rotation",
+        "standup_format"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s2|omit=oncall_rotation+test_framework",
+      "summary_id": "sw_001:s2",
+      "recorded_parents": [
+        "sprint_deadline",
+        "standup_format"
+      ],
+      "omitted_parents": [
+        "oncall_rotation",
+        "test_framework"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "test_framework"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s2-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s2|omit=sprint_deadline+standup_format",
+      "summary_id": "sw_001:s2",
+      "recorded_parents": [
+        "oncall_rotation",
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "sprint_deadline",
+        "standup_format"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s2|omit=sprint_deadline+test_framework",
+      "summary_id": "sw_001:s2",
+      "recorded_parents": [
+        "oncall_rotation",
+        "standup_format"
+      ],
+      "omitted_parents": [
+        "sprint_deadline",
+        "test_framework"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "test_framework"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s2-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s2|omit=standup_format+test_framework",
+      "summary_id": "sw_001:s2",
+      "recorded_parents": [
+        "oncall_rotation",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "standup_format",
+        "test_framework"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "test_framework"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s2-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s2|omit=oncall_rotation+sprint_deadline+standup_format",
+      "summary_id": "sw_001:s2",
+      "recorded_parents": [
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "oncall_rotation",
+        "sprint_deadline",
+        "standup_format"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s2|omit=oncall_rotation+sprint_deadline+test_framework",
+      "summary_id": "sw_001:s2",
+      "recorded_parents": [
+        "standup_format"
+      ],
+      "omitted_parents": [
+        "oncall_rotation",
+        "sprint_deadline",
+        "test_framework"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "test_framework"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s2-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s2|omit=oncall_rotation+standup_format+test_framework",
+      "summary_id": "sw_001:s2",
+      "recorded_parents": [
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "oncall_rotation",
+        "standup_format",
+        "test_framework"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "test_framework"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s2-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s2|omit=sprint_deadline+standup_format+test_framework",
+      "summary_id": "sw_001:s2",
+      "recorded_parents": [
+        "oncall_rotation"
+      ],
+      "omitted_parents": [
+        "sprint_deadline",
+        "standup_format",
+        "test_framework"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "test_framework"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s2-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_command",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_tool",
+        "error_log",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "build_command"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_tool",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_command",
+        "error_log",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "build_tool"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=error_log",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "error_log"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=project_structure",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_command",
+        "build_tool",
+        "error_log",
+        "test_command",
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "project_structure"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=test_command",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_command",
+        "build_tool",
+        "error_log",
+        "project_structure",
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "test_command"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=test_framework",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_command",
+        "build_tool",
+        "error_log",
+        "project_structure",
+        "test_command"
+      ],
+      "omitted_parents": [
+        "test_framework"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_command+build_tool",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "error_log",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "build_command",
+        "build_tool"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_command+error_log",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "build_command",
+        "error_log"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_command+project_structure",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_tool",
+        "error_log",
+        "test_command",
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "build_command",
+        "project_structure"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_command+test_command",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_tool",
+        "error_log",
+        "project_structure",
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "build_command",
+        "test_command"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_command+test_framework",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_tool",
+        "error_log",
+        "project_structure",
+        "test_command"
+      ],
+      "omitted_parents": [
+        "build_command",
+        "test_framework"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_tool+error_log",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_command",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "build_tool",
+        "error_log"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_tool+project_structure",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_command",
+        "error_log",
+        "test_command",
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "build_tool",
+        "project_structure"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_tool+test_command",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_command",
+        "error_log",
+        "project_structure",
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "build_tool",
+        "test_command"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_tool+test_framework",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_command",
+        "error_log",
+        "project_structure",
+        "test_command"
+      ],
+      "omitted_parents": [
+        "build_tool",
+        "test_framework"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=error_log+project_structure",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_command",
+        "build_tool",
+        "test_command",
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "error_log",
+        "project_structure"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=error_log+test_command",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "error_log",
+        "test_command"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=error_log+test_framework",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command"
+      ],
+      "omitted_parents": [
+        "error_log",
+        "test_framework"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=project_structure+test_command",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_command",
+        "build_tool",
+        "error_log",
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "project_structure",
+        "test_command"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=project_structure+test_framework",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_command",
+        "build_tool",
+        "error_log",
+        "test_command"
+      ],
+      "omitted_parents": [
+        "project_structure",
+        "test_framework"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=test_command+test_framework",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_command",
+        "build_tool",
+        "error_log",
+        "project_structure"
+      ],
+      "omitted_parents": [
+        "test_command",
+        "test_framework"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_command+build_tool+error_log",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "build_command",
+        "build_tool",
+        "error_log"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_command+build_tool+project_structure",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "error_log",
+        "test_command",
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_command+build_tool+test_command",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "error_log",
+        "project_structure",
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "build_command",
+        "build_tool",
+        "test_command"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_command+build_tool+test_framework",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "error_log",
+        "project_structure",
+        "test_command"
+      ],
+      "omitted_parents": [
+        "build_command",
+        "build_tool",
+        "test_framework"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_command+error_log+project_structure",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_tool",
+        "test_command",
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "build_command",
+        "error_log",
+        "project_structure"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_command+error_log+test_command",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_tool",
+        "project_structure",
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "build_command",
+        "error_log",
+        "test_command"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_command+error_log+test_framework",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_tool",
+        "project_structure",
+        "test_command"
+      ],
+      "omitted_parents": [
+        "build_command",
+        "error_log",
+        "test_framework"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_command+project_structure+test_command",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_tool",
+        "error_log",
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "build_command",
+        "project_structure",
+        "test_command"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_command+project_structure+test_framework",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_tool",
+        "error_log",
+        "test_command"
+      ],
+      "omitted_parents": [
+        "build_command",
+        "project_structure",
+        "test_framework"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_command+test_command+test_framework",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_tool",
+        "error_log",
+        "project_structure"
+      ],
+      "omitted_parents": [
+        "build_command",
+        "test_command",
+        "test_framework"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_tool+error_log+project_structure",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_command",
+        "test_command",
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "build_tool",
+        "error_log",
+        "project_structure"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_tool+error_log+test_command",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_command",
+        "project_structure",
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "build_tool",
+        "error_log",
+        "test_command"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_tool+error_log+test_framework",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_command",
+        "project_structure",
+        "test_command"
+      ],
+      "omitted_parents": [
+        "build_tool",
+        "error_log",
+        "test_framework"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_tool+project_structure+test_command",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_command",
+        "error_log",
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "build_tool",
+        "project_structure",
+        "test_command"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_tool+project_structure+test_framework",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_command",
+        "error_log",
+        "test_command"
+      ],
+      "omitted_parents": [
+        "build_tool",
+        "project_structure",
+        "test_framework"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_tool+test_command+test_framework",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_command",
+        "error_log",
+        "project_structure"
+      ],
+      "omitted_parents": [
+        "build_tool",
+        "test_command",
+        "test_framework"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=error_log+project_structure+test_command",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_command",
+        "build_tool",
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "error_log",
+        "project_structure",
+        "test_command"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=error_log+project_structure+test_framework",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_command",
+        "build_tool",
+        "test_command"
+      ],
+      "omitted_parents": [
+        "error_log",
+        "project_structure",
+        "test_framework"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=error_log+test_command+test_framework",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure"
+      ],
+      "omitted_parents": [
+        "error_log",
+        "test_command",
+        "test_framework"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=project_structure+test_command+test_framework",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_command",
+        "build_tool",
+        "error_log"
+      ],
+      "omitted_parents": [
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_command+build_tool+error_log+project_structure",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "test_command",
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "build_command",
+        "build_tool",
+        "error_log",
+        "project_structure"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_command+build_tool+error_log+test_command",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "project_structure",
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "build_command",
+        "build_tool",
+        "error_log",
+        "test_command"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_command+build_tool+error_log+test_framework",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "project_structure",
+        "test_command"
+      ],
+      "omitted_parents": [
+        "build_command",
+        "build_tool",
+        "error_log",
+        "test_framework"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_command+build_tool+project_structure+test_command",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "error_log",
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_command+build_tool+project_structure+test_framework",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "error_log",
+        "test_command"
+      ],
+      "omitted_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_framework"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_command+build_tool+test_command+test_framework",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "error_log",
+        "project_structure"
+      ],
+      "omitted_parents": [
+        "build_command",
+        "build_tool",
+        "test_command",
+        "test_framework"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_command+error_log+project_structure+test_command",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_tool",
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "build_command",
+        "error_log",
+        "project_structure",
+        "test_command"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_command+error_log+project_structure+test_framework",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_tool",
+        "test_command"
+      ],
+      "omitted_parents": [
+        "build_command",
+        "error_log",
+        "project_structure",
+        "test_framework"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_command+error_log+test_command+test_framework",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_tool",
+        "project_structure"
+      ],
+      "omitted_parents": [
+        "build_command",
+        "error_log",
+        "test_command",
+        "test_framework"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_command+project_structure+test_command+test_framework",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_tool",
+        "error_log"
+      ],
+      "omitted_parents": [
+        "build_command",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_tool+error_log+project_structure+test_command",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_command",
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "build_tool",
+        "error_log",
+        "project_structure",
+        "test_command"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_tool+error_log+project_structure+test_framework",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_command",
+        "test_command"
+      ],
+      "omitted_parents": [
+        "build_tool",
+        "error_log",
+        "project_structure",
+        "test_framework"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_tool+error_log+test_command+test_framework",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_command",
+        "project_structure"
+      ],
+      "omitted_parents": [
+        "build_tool",
+        "error_log",
+        "test_command",
+        "test_framework"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_tool+project_structure+test_command+test_framework",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_command",
+        "error_log"
+      ],
+      "omitted_parents": [
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=error_log+project_structure+test_command+test_framework",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_command",
+        "build_tool"
+      ],
+      "omitted_parents": [
+        "error_log",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_command+build_tool+error_log+project_structure+test_command",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "test_framework"
+      ],
+      "omitted_parents": [
+        "build_command",
+        "build_tool",
+        "error_log",
+        "project_structure",
+        "test_command"
+      ],
+      "n_omitted": 5,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_command+build_tool+error_log+project_structure+test_framework",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "test_command"
+      ],
+      "omitted_parents": [
+        "build_command",
+        "build_tool",
+        "error_log",
+        "project_structure",
+        "test_framework"
+      ],
+      "n_omitted": 5,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_command+build_tool+error_log+test_command+test_framework",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "project_structure"
+      ],
+      "omitted_parents": [
+        "build_command",
+        "build_tool",
+        "error_log",
+        "test_command",
+        "test_framework"
+      ],
+      "n_omitted": 5,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_command+build_tool+project_structure+test_command+test_framework",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "error_log"
+      ],
+      "omitted_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "n_omitted": 5,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s3-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_command+error_log+project_structure+test_command+test_framework",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_tool"
+      ],
+      "omitted_parents": [
+        "build_command",
+        "error_log",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "n_omitted": 5,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_001:s3|omit=build_tool+error_log+project_structure+test_command+test_framework",
+      "summary_id": "sw_001:s3",
+      "recorded_parents": [
+        "build_command"
+      ],
+      "omitted_parents": [
+        "build_tool",
+        "error_log",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "n_omitted": 5,
+      "note_invalid_parents": [
+        "build_command",
+        "build_tool",
+        "project_structure",
+        "test_command",
+        "test_framework"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    }
+  ]
+}

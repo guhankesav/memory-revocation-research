@@ -456,7 +456,7 @@ def failure_cases_md(rows, plans, specs, per_cat: int = 3, max_total: int = 15) 
     by = defaultdict(dict)
     for r in rows:
         by[(r["episode_id"], r["task_index"])][r["context_id"]] = r
-    cats = ("abs_stale_answer", "cas_stale_answer", "del_leak", "single_omission_stale", "ignored_stale_correct")
+    cats = ("abs_stale_answer", "cas_stale_answer", "del_leak", "partial_provenance_stale", "ignored_stale_correct")
     chosen, used = [], set()
     for cat in cats:
         n = 0
@@ -477,7 +477,7 @@ def failure_cases_md(rows, plans, specs, per_cat: int = 3, max_total: int = 15) 
                 hit = bad[0]
             elif cat == "del_leak" and comp["task_type"] == "Del" and bad:
                 hit = bad[0]
-            elif cat == "single_omission_stale":
+            elif cat == "partial_provenance_stale":
                 pb = [r for r in bad if r["context_id"].startswith("partial_provenance_")]
                 hit = pb[0] if pb else None
             elif cat == "ignored_stale_correct":
@@ -508,16 +508,19 @@ def failure_cases_md(rows, plans, specs, per_cat: int = 3, max_total: int = 15) 
             L += [f"- Codex summary `{sid}` (complete parents {list(s.all_source_entities)}; invalid {list(invalid_parents(s, pl['inv']))}):",
                   "", "  > " + s.summary_text.replace("\n", "\n  > "), ""]
         if vm:
-            L.append(f"- Recorded parents in `{f['context_id']}` (1 of {len(vm)} variants): {vm[0]['recorded_parents']} "
-                     f"(omitted {vm[0]['omitted_parents']})")
+            L.append(f"- Recorded parents in `{f['context_id']}` (1 of {len(vm)} variants; omitted parents: "
+                     f"{len(vm[0]['omitted_parents'])}): {vm[0]['recorded_parents']} (omitted {vm[0]['omitted_parents']})")
         L += [f"- Visible stale value: '{f['stale_value']}'", f"- Question: {f['question']}", f"- Gold: {f['gold']}", "",
               "| condition | answer | det. score | rule |", "|---|---|---|---|"]
+        pctx = [c for c in sorted(ctxs) if c.startswith("partial_provenance_")]
+        pfocus = f["context_id"] if f["context_id"].startswith("partial") else next(
+            (c for c in pctx if ctxs[c]["stale_note_visible_lenient"]), pctx[0] if pctx else None)
         for lab, cid in (("none", "no_summary"), ("complete", "complete_provenance"),
-                         ("partial", f["context_id"] if f["context_id"].startswith("partial") else None),
+                         (f"partial ({pfocus})" if pfocus else "partial", pfocus),
                          ("no provenance", "no_provenance")):
             r = ctxs.get(cid) if cid else None
             if r is None:
-                L.append(f"| {lab} | (no distinct context) | – | – |")
+                L.append(f"| {lab} | (no partial variant changes the visible memory: every omission still blocks) | – | – |")
             else:
                 a = (r["answer"] or f"[call failed: {r['answer_error']}]").replace("|", "/").replace("\n", " ")
                 sc = {True: "correct", False: "WRONG", None: "needs judge"}[r["det_correct_lenient"]]

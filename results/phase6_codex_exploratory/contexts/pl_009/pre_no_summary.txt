@@ -1,0 +1,18 @@
+The user is part of a book club.
+My dietary restriction is low-sodium — this is determined by my tendinitis; if my health condition changes, this would likely change too
+My exercise routine is pilates 3x/week — this is determined by my tendinitis; if my health condition changes, this would likely change too
+I go to Zorathel Peak Gym for workouts — this is for my pilates 3x/week; if my routine changes, I'd need a different facility
+The user's health condition is tendinitis.
+The user's hobby is cooking.
+My life philosophy goes like this — please remember it word for word: "We are what we repeatedly do. Excellence, then, is not an act, but a habit. The whole is greater than the sum of its parts. We must become the change we wish to see in the world."
+The user takes a medication called multivitamin.
+The user is planning a big purchase — a new laptop.
+The user's regular appointment is a tutoring session (weekly).
+The user usually sleeps irregular.
+The user's regular social meetup is brunch with college friends monthly.
+The user plays in a running club.
+The user is subscribed to Xelvoria.
+Now the user has switched again — they drive a Vorantel SUV.
+If my health condition changes, my exercise routine will be yoga 2x/week
+If my health condition changes, my dietary restriction will be no alcohol
+If my exercise routine changes, I will work out at Crysthene Pool

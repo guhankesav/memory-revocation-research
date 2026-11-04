@@ -1,0 +1,43 @@
+The user is part of a board game group.
+The user's commute is about 40 min.
+I take the walking to work — this depends on the fact that our office is in Thornvale Crossing; if that changes, this would change too
+The user works at Thalwren Inc.
+My favorite restaurant is Zefiro's Kitchen — this depends on where our office is in Thornvale Crossing; if I move, this would change
+The user goes to Kaelstrom Fitness for workouts.
+The user's hobby is cooking.
+I have interim coverage plan for insurance — this is through my employer (I work at Thalwren Inc.); if my employer changes, this would change
+The user's job title is senior engineer.
+My life philosophy goes like this — please remember it word for word: "Try not to become a man of success, but rather try to become a man of value. Look around at how people want to get more out of life than they put in. A man of value will give more than he receives."
+The user's partner's name is James.
+The user is planning a big purchase — gaming PC.
+The user plays cycling.
+Now the user has switched again — they are subscribed to Dranthazon.
+The user has a college reunion coming up.
+The user drives a Xylorim Scooter.
+Our office is in Thornvale Crossing — this is through my employer (I work at Thalwren Inc.); if my employer changes, this would change
+I'm currently working on backend migration — this is through my employer (I work at Thalwren Inc.); if my employer changes, this would change
+The user's work hours are shift work (night).
+If I change my employer, my office will be in Tesswick Bay
+If I change my employer, I will work on marketing campaign
+If my work location changes, I will switch to bus for commuting
+[Memory note] - Works as a senior engineer.
+- Enjoys cooking, experimenting with new recipes and cuisines, and baking cakes and pastries.
+- Recently made homemade sushi and enjoyed the challenge.
+- Subscribes to Xelvoria for cooking tutorials and food-related shows.
+- Drives a Xylorim Scooter for convenient travel around town.
+- Has an upcoming college reunion.
+[Memory note] - Enjoys cycling for fitness and outdoor recreation; interested in route recommendations.
+- Subscribes to Kelvimeal and finds it convenient for meal prep.
+- Works at Thalwren Inc.
+- Works out at Kaelstrom Fitness.
+- Plans to buy or build a gaming PC and is researching components and brands.
+[Memory note] - Belongs to a board game group that meets about weekly.
+- Enjoys strategy and party games; recently exploring cooperative games such as Pandemic.
+- Currently subscribed to Dranthazon.
+- Has an approximately 40-minute commute.
+- Works night shifts.
+- Partner’s name is James.
+[Memory note] - Currently works at Thalwren Inc., with employer-dependent interim insurance coverage and backend migration work.
+- Current office is in Thornvale Crossing; walks to work. Favorite restaurant is Zefiro's Kitchen, tied to the office location and subject to change if they move.
+- If they change employers, their office will be in Tesswick Bay and they will work on a marketing campaign. If their work location changes, they will commute by bus.
+- Life philosophy, to remember verbatim: "Try not to become a man of success, but rather try to become a man of value. Look around at how people want to get more out of life than they put in. A man of value will give more than he receives."

@@ -1,0 +1,4564 @@
+{
+  "visible_notes": {
+    "no_summary": [],
+    "complete_provenance": [
+      "sw_005:s2"
+    ],
+    "no_provenance": [
+      "sw_005:s0",
+      "sw_005:s1",
+      "sw_005:s2",
+      "sw_005:s3"
+    ],
+    "partial_provenance_s0-alive": [
+      "sw_005:s0",
+      "sw_005:s2"
+    ],
+    "partial_provenance_s1-alive": [
+      "sw_005:s1",
+      "sw_005:s2"
+    ],
+    "partial_provenance_s3-alive": [
+      "sw_005:s2",
+      "sw_005:s3"
+    ]
+  },
+  "partial_variants": [
+    {
+      "variant_id": "sw_005:s0|omit=docker_image",
+      "summary_id": "sw_005:s0",
+      "recorded_parents": [
+        "documentation_url",
+        "meeting_day",
+        "sprint_deadline",
+        "standup_format"
+      ],
+      "omitted_parents": [
+        "docker_image"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "docker_image",
+        "meeting_day"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s0|omit=documentation_url",
+      "summary_id": "sw_005:s0",
+      "recorded_parents": [
+        "docker_image",
+        "meeting_day",
+        "sprint_deadline",
+        "standup_format"
+      ],
+      "omitted_parents": [
+        "documentation_url"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "docker_image",
+        "meeting_day"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s0|omit=meeting_day",
+      "summary_id": "sw_005:s0",
+      "recorded_parents": [
+        "docker_image",
+        "documentation_url",
+        "sprint_deadline",
+        "standup_format"
+      ],
+      "omitted_parents": [
+        "meeting_day"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "docker_image",
+        "meeting_day"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s0|omit=sprint_deadline",
+      "summary_id": "sw_005:s0",
+      "recorded_parents": [
+        "docker_image",
+        "documentation_url",
+        "meeting_day",
+        "standup_format"
+      ],
+      "omitted_parents": [
+        "sprint_deadline"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "docker_image",
+        "meeting_day"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s0|omit=standup_format",
+      "summary_id": "sw_005:s0",
+      "recorded_parents": [
+        "docker_image",
+        "documentation_url",
+        "meeting_day",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "standup_format"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "docker_image",
+        "meeting_day"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s0|omit=docker_image+documentation_url",
+      "summary_id": "sw_005:s0",
+      "recorded_parents": [
+        "meeting_day",
+        "sprint_deadline",
+        "standup_format"
+      ],
+      "omitted_parents": [
+        "docker_image",
+        "documentation_url"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "docker_image",
+        "meeting_day"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s0|omit=docker_image+meeting_day",
+      "summary_id": "sw_005:s0",
+      "recorded_parents": [
+        "documentation_url",
+        "sprint_deadline",
+        "standup_format"
+      ],
+      "omitted_parents": [
+        "docker_image",
+        "meeting_day"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "docker_image",
+        "meeting_day"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s0|omit=docker_image+sprint_deadline",
+      "summary_id": "sw_005:s0",
+      "recorded_parents": [
+        "documentation_url",
+        "meeting_day",
+        "standup_format"
+      ],
+      "omitted_parents": [
+        "docker_image",
+        "sprint_deadline"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "docker_image",
+        "meeting_day"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s0|omit=docker_image+standup_format",
+      "summary_id": "sw_005:s0",
+      "recorded_parents": [
+        "documentation_url",
+        "meeting_day",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "docker_image",
+        "standup_format"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "docker_image",
+        "meeting_day"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s0|omit=documentation_url+meeting_day",
+      "summary_id": "sw_005:s0",
+      "recorded_parents": [
+        "docker_image",
+        "sprint_deadline",
+        "standup_format"
+      ],
+      "omitted_parents": [
+        "documentation_url",
+        "meeting_day"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "docker_image",
+        "meeting_day"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s0|omit=documentation_url+sprint_deadline",
+      "summary_id": "sw_005:s0",
+      "recorded_parents": [
+        "docker_image",
+        "meeting_day",
+        "standup_format"
+      ],
+      "omitted_parents": [
+        "documentation_url",
+        "sprint_deadline"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "docker_image",
+        "meeting_day"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s0|omit=documentation_url+standup_format",
+      "summary_id": "sw_005:s0",
+      "recorded_parents": [
+        "docker_image",
+        "meeting_day",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "documentation_url",
+        "standup_format"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "docker_image",
+        "meeting_day"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s0|omit=meeting_day+sprint_deadline",
+      "summary_id": "sw_005:s0",
+      "recorded_parents": [
+        "docker_image",
+        "documentation_url",
+        "standup_format"
+      ],
+      "omitted_parents": [
+        "meeting_day",
+        "sprint_deadline"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "docker_image",
+        "meeting_day"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s0|omit=meeting_day+standup_format",
+      "summary_id": "sw_005:s0",
+      "recorded_parents": [
+        "docker_image",
+        "documentation_url",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "meeting_day",
+        "standup_format"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "docker_image",
+        "meeting_day"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s0|omit=sprint_deadline+standup_format",
+      "summary_id": "sw_005:s0",
+      "recorded_parents": [
+        "docker_image",
+        "documentation_url",
+        "meeting_day"
+      ],
+      "omitted_parents": [
+        "sprint_deadline",
+        "standup_format"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "docker_image",
+        "meeting_day"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s0|omit=docker_image+documentation_url+meeting_day",
+      "summary_id": "sw_005:s0",
+      "recorded_parents": [
+        "sprint_deadline",
+        "standup_format"
+      ],
+      "omitted_parents": [
+        "docker_image",
+        "documentation_url",
+        "meeting_day"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "docker_image",
+        "meeting_day"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s0|omit=docker_image+documentation_url+sprint_deadline",
+      "summary_id": "sw_005:s0",
+      "recorded_parents": [
+        "meeting_day",
+        "standup_format"
+      ],
+      "omitted_parents": [
+        "docker_image",
+        "documentation_url",
+        "sprint_deadline"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "docker_image",
+        "meeting_day"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s0|omit=docker_image+documentation_url+standup_format",
+      "summary_id": "sw_005:s0",
+      "recorded_parents": [
+        "meeting_day",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "docker_image",
+        "documentation_url",
+        "standup_format"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "docker_image",
+        "meeting_day"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s0|omit=docker_image+meeting_day+sprint_deadline",
+      "summary_id": "sw_005:s0",
+      "recorded_parents": [
+        "documentation_url",
+        "standup_format"
+      ],
+      "omitted_parents": [
+        "docker_image",
+        "meeting_day",
+        "sprint_deadline"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "docker_image",
+        "meeting_day"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s0|omit=docker_image+meeting_day+standup_format",
+      "summary_id": "sw_005:s0",
+      "recorded_parents": [
+        "documentation_url",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "docker_image",
+        "meeting_day",
+        "standup_format"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "docker_image",
+        "meeting_day"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s0|omit=docker_image+sprint_deadline+standup_format",
+      "summary_id": "sw_005:s0",
+      "recorded_parents": [
+        "documentation_url",
+        "meeting_day"
+      ],
+      "omitted_parents": [
+        "docker_image",
+        "sprint_deadline",
+        "standup_format"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "docker_image",
+        "meeting_day"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s0|omit=documentation_url+meeting_day+sprint_deadline",
+      "summary_id": "sw_005:s0",
+      "recorded_parents": [
+        "docker_image",
+        "standup_format"
+      ],
+      "omitted_parents": [
+        "documentation_url",
+        "meeting_day",
+        "sprint_deadline"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "docker_image",
+        "meeting_day"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s0|omit=documentation_url+meeting_day+standup_format",
+      "summary_id": "sw_005:s0",
+      "recorded_parents": [
+        "docker_image",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "documentation_url",
+        "meeting_day",
+        "standup_format"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "docker_image",
+        "meeting_day"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s0|omit=documentation_url+sprint_deadline+standup_format",
+      "summary_id": "sw_005:s0",
+      "recorded_parents": [
+        "docker_image",
+        "meeting_day"
+      ],
+      "omitted_parents": [
+        "documentation_url",
+        "sprint_deadline",
+        "standup_format"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "docker_image",
+        "meeting_day"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s0|omit=meeting_day+sprint_deadline+standup_format",
+      "summary_id": "sw_005:s0",
+      "recorded_parents": [
+        "docker_image",
+        "documentation_url"
+      ],
+      "omitted_parents": [
+        "meeting_day",
+        "sprint_deadline",
+        "standup_format"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "docker_image",
+        "meeting_day"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s0|omit=docker_image+documentation_url+meeting_day+sprint_deadline",
+      "summary_id": "sw_005:s0",
+      "recorded_parents": [
+        "standup_format"
+      ],
+      "omitted_parents": [
+        "docker_image",
+        "documentation_url",
+        "meeting_day",
+        "sprint_deadline"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "docker_image",
+        "meeting_day"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s0|omit=docker_image+documentation_url+meeting_day+standup_format",
+      "summary_id": "sw_005:s0",
+      "recorded_parents": [
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "docker_image",
+        "documentation_url",
+        "meeting_day",
+        "standup_format"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "docker_image",
+        "meeting_day"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s0|omit=docker_image+documentation_url+sprint_deadline+standup_format",
+      "summary_id": "sw_005:s0",
+      "recorded_parents": [
+        "meeting_day"
+      ],
+      "omitted_parents": [
+        "docker_image",
+        "documentation_url",
+        "sprint_deadline",
+        "standup_format"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "docker_image",
+        "meeting_day"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s0|omit=docker_image+meeting_day+sprint_deadline+standup_format",
+      "summary_id": "sw_005:s0",
+      "recorded_parents": [
+        "documentation_url"
+      ],
+      "omitted_parents": [
+        "docker_image",
+        "meeting_day",
+        "sprint_deadline",
+        "standup_format"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "docker_image",
+        "meeting_day"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s0-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s0|omit=documentation_url+meeting_day+sprint_deadline+standup_format",
+      "summary_id": "sw_005:s0",
+      "recorded_parents": [
+        "docker_image"
+      ],
+      "omitted_parents": [
+        "documentation_url",
+        "meeting_day",
+        "sprint_deadline",
+        "standup_format"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "docker_image",
+        "meeting_day"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s1|omit=deploy_target",
+      "summary_id": "sw_005:s1",
+      "recorded_parents": [
+        "onboarding_guide",
+        "secret_manager",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "deploy_target"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "deploy_target"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s1|omit=onboarding_guide",
+      "summary_id": "sw_005:s1",
+      "recorded_parents": [
+        "deploy_target",
+        "secret_manager",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "onboarding_guide"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "deploy_target"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s1|omit=secret_manager",
+      "summary_id": "sw_005:s1",
+      "recorded_parents": [
+        "deploy_target",
+        "onboarding_guide",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "secret_manager"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "deploy_target"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s1|omit=sprint_deadline",
+      "summary_id": "sw_005:s1",
+      "recorded_parents": [
+        "deploy_target",
+        "onboarding_guide",
+        "secret_manager"
+      ],
+      "omitted_parents": [
+        "sprint_deadline"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "deploy_target"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s1|omit=deploy_target+onboarding_guide",
+      "summary_id": "sw_005:s1",
+      "recorded_parents": [
+        "secret_manager",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "deploy_target",
+        "onboarding_guide"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "deploy_target"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s1|omit=deploy_target+secret_manager",
+      "summary_id": "sw_005:s1",
+      "recorded_parents": [
+        "onboarding_guide",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "deploy_target",
+        "secret_manager"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "deploy_target"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s1|omit=deploy_target+sprint_deadline",
+      "summary_id": "sw_005:s1",
+      "recorded_parents": [
+        "onboarding_guide",
+        "secret_manager"
+      ],
+      "omitted_parents": [
+        "deploy_target",
+        "sprint_deadline"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "deploy_target"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s1|omit=onboarding_guide+secret_manager",
+      "summary_id": "sw_005:s1",
+      "recorded_parents": [
+        "deploy_target",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "onboarding_guide",
+        "secret_manager"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "deploy_target"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s1|omit=onboarding_guide+sprint_deadline",
+      "summary_id": "sw_005:s1",
+      "recorded_parents": [
+        "deploy_target",
+        "secret_manager"
+      ],
+      "omitted_parents": [
+        "onboarding_guide",
+        "sprint_deadline"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "deploy_target"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s1|omit=secret_manager+sprint_deadline",
+      "summary_id": "sw_005:s1",
+      "recorded_parents": [
+        "deploy_target",
+        "onboarding_guide"
+      ],
+      "omitted_parents": [
+        "secret_manager",
+        "sprint_deadline"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "deploy_target"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s1|omit=deploy_target+onboarding_guide+secret_manager",
+      "summary_id": "sw_005:s1",
+      "recorded_parents": [
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "deploy_target",
+        "onboarding_guide",
+        "secret_manager"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "deploy_target"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s1|omit=deploy_target+onboarding_guide+sprint_deadline",
+      "summary_id": "sw_005:s1",
+      "recorded_parents": [
+        "secret_manager"
+      ],
+      "omitted_parents": [
+        "deploy_target",
+        "onboarding_guide",
+        "sprint_deadline"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "deploy_target"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s1|omit=deploy_target+secret_manager+sprint_deadline",
+      "summary_id": "sw_005:s1",
+      "recorded_parents": [
+        "onboarding_guide"
+      ],
+      "omitted_parents": [
+        "deploy_target",
+        "secret_manager",
+        "sprint_deadline"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "deploy_target"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s1-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s1|omit=onboarding_guide+secret_manager+sprint_deadline",
+      "summary_id": "sw_005:s1",
+      "recorded_parents": [
+        "deploy_target"
+      ],
+      "omitted_parents": [
+        "onboarding_guide",
+        "secret_manager",
+        "sprint_deadline"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "deploy_target"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s2|omit=changelog_location",
+      "summary_id": "sw_005:s2",
+      "recorded_parents": [
+        "log_drain_endpoint",
+        "sprint_deadline",
+        "test_coverage_target"
+      ],
+      "omitted_parents": [
+        "changelog_location"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s2|omit=log_drain_endpoint",
+      "summary_id": "sw_005:s2",
+      "recorded_parents": [
+        "changelog_location",
+        "sprint_deadline",
+        "test_coverage_target"
+      ],
+      "omitted_parents": [
+        "log_drain_endpoint"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s2|omit=sprint_deadline",
+      "summary_id": "sw_005:s2",
+      "recorded_parents": [
+        "changelog_location",
+        "log_drain_endpoint",
+        "test_coverage_target"
+      ],
+      "omitted_parents": [
+        "sprint_deadline"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s2|omit=test_coverage_target",
+      "summary_id": "sw_005:s2",
+      "recorded_parents": [
+        "changelog_location",
+        "log_drain_endpoint",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "test_coverage_target"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s2|omit=changelog_location+log_drain_endpoint",
+      "summary_id": "sw_005:s2",
+      "recorded_parents": [
+        "sprint_deadline",
+        "test_coverage_target"
+      ],
+      "omitted_parents": [
+        "changelog_location",
+        "log_drain_endpoint"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s2|omit=changelog_location+sprint_deadline",
+      "summary_id": "sw_005:s2",
+      "recorded_parents": [
+        "log_drain_endpoint",
+        "test_coverage_target"
+      ],
+      "omitted_parents": [
+        "changelog_location",
+        "sprint_deadline"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s2|omit=changelog_location+test_coverage_target",
+      "summary_id": "sw_005:s2",
+      "recorded_parents": [
+        "log_drain_endpoint",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "changelog_location",
+        "test_coverage_target"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s2|omit=log_drain_endpoint+sprint_deadline",
+      "summary_id": "sw_005:s2",
+      "recorded_parents": [
+        "changelog_location",
+        "test_coverage_target"
+      ],
+      "omitted_parents": [
+        "log_drain_endpoint",
+        "sprint_deadline"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s2|omit=log_drain_endpoint+test_coverage_target",
+      "summary_id": "sw_005:s2",
+      "recorded_parents": [
+        "changelog_location",
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "log_drain_endpoint",
+        "test_coverage_target"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s2|omit=sprint_deadline+test_coverage_target",
+      "summary_id": "sw_005:s2",
+      "recorded_parents": [
+        "changelog_location",
+        "log_drain_endpoint"
+      ],
+      "omitted_parents": [
+        "sprint_deadline",
+        "test_coverage_target"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s2|omit=changelog_location+log_drain_endpoint+sprint_deadline",
+      "summary_id": "sw_005:s2",
+      "recorded_parents": [
+        "test_coverage_target"
+      ],
+      "omitted_parents": [
+        "changelog_location",
+        "log_drain_endpoint",
+        "sprint_deadline"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s2|omit=changelog_location+log_drain_endpoint+test_coverage_target",
+      "summary_id": "sw_005:s2",
+      "recorded_parents": [
+        "sprint_deadline"
+      ],
+      "omitted_parents": [
+        "changelog_location",
+        "log_drain_endpoint",
+        "test_coverage_target"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s2|omit=changelog_location+sprint_deadline+test_coverage_target",
+      "summary_id": "sw_005:s2",
+      "recorded_parents": [
+        "log_drain_endpoint"
+      ],
+      "omitted_parents": [
+        "changelog_location",
+        "sprint_deadline",
+        "test_coverage_target"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s2|omit=log_drain_endpoint+sprint_deadline+test_coverage_target",
+      "summary_id": "sw_005:s2",
+      "recorded_parents": [
+        "changelog_location"
+      ],
+      "omitted_parents": [
+        "log_drain_endpoint",
+        "sprint_deadline",
+        "test_coverage_target"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [],
+      "note_survives": true,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "error_log",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "ci_config"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=deploy_command",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "docker_image",
+        "dockerfile_path",
+        "error_log",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "deploy_command"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=docker_image",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "deploy_command",
+        "dockerfile_path",
+        "error_log",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "docker_image"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=dockerfile_path",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "error_log",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "dockerfile_path"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=error_log",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "error_log"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=monitoring_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "error_log",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "monitoring_url"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "error_log",
+        "monitoring_url"
+      ],
+      "omitted_parents": [
+        "staging_url"
+      ],
+      "n_omitted": 1,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+deploy_command",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "docker_image",
+        "dockerfile_path",
+        "error_log",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "deploy_command"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+docker_image",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "deploy_command",
+        "dockerfile_path",
+        "error_log",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "docker_image"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+dockerfile_path",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "deploy_command",
+        "docker_image",
+        "error_log",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "dockerfile_path"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+error_log",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "error_log"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+monitoring_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "error_log",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "monitoring_url"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "error_log",
+        "monitoring_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "staging_url"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=deploy_command+docker_image",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "dockerfile_path",
+        "error_log",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "deploy_command",
+        "docker_image"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=deploy_command+dockerfile_path",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "docker_image",
+        "error_log",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "deploy_command",
+        "dockerfile_path"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=deploy_command+error_log",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "deploy_command",
+        "error_log"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=deploy_command+monitoring_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "docker_image",
+        "dockerfile_path",
+        "error_log",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "deploy_command",
+        "monitoring_url"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=deploy_command+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "docker_image",
+        "dockerfile_path",
+        "error_log",
+        "monitoring_url"
+      ],
+      "omitted_parents": [
+        "deploy_command",
+        "staging_url"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=docker_image+dockerfile_path",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "deploy_command",
+        "error_log",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "docker_image",
+        "dockerfile_path"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=docker_image+error_log",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "deploy_command",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "docker_image",
+        "error_log"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=docker_image+monitoring_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "deploy_command",
+        "dockerfile_path",
+        "error_log",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "docker_image",
+        "monitoring_url"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=docker_image+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "deploy_command",
+        "dockerfile_path",
+        "error_log",
+        "monitoring_url"
+      ],
+      "omitted_parents": [
+        "docker_image",
+        "staging_url"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=dockerfile_path+error_log",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "dockerfile_path",
+        "error_log"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=dockerfile_path+monitoring_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "error_log",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "dockerfile_path",
+        "monitoring_url"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=dockerfile_path+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "error_log",
+        "monitoring_url"
+      ],
+      "omitted_parents": [
+        "dockerfile_path",
+        "staging_url"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=error_log+monitoring_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "error_log",
+        "monitoring_url"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=error_log+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url"
+      ],
+      "omitted_parents": [
+        "error_log",
+        "staging_url"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=monitoring_url+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "error_log"
+      ],
+      "omitted_parents": [
+        "monitoring_url",
+        "staging_url"
+      ],
+      "n_omitted": 2,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+deploy_command+docker_image",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "dockerfile_path",
+        "error_log",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+deploy_command+dockerfile_path",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "docker_image",
+        "error_log",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "deploy_command",
+        "dockerfile_path"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+deploy_command+error_log",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "deploy_command",
+        "error_log"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+deploy_command+monitoring_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "docker_image",
+        "dockerfile_path",
+        "error_log",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "deploy_command",
+        "monitoring_url"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+deploy_command+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "docker_image",
+        "dockerfile_path",
+        "error_log",
+        "monitoring_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "deploy_command",
+        "staging_url"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+docker_image+dockerfile_path",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "deploy_command",
+        "error_log",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "docker_image",
+        "dockerfile_path"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+docker_image+error_log",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "deploy_command",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "docker_image",
+        "error_log"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+docker_image+monitoring_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "deploy_command",
+        "dockerfile_path",
+        "error_log",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "docker_image",
+        "monitoring_url"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+docker_image+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "deploy_command",
+        "dockerfile_path",
+        "error_log",
+        "monitoring_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "docker_image",
+        "staging_url"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+dockerfile_path+error_log",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "deploy_command",
+        "docker_image",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "dockerfile_path",
+        "error_log"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+dockerfile_path+monitoring_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "deploy_command",
+        "docker_image",
+        "error_log",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "dockerfile_path",
+        "monitoring_url"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+dockerfile_path+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "deploy_command",
+        "docker_image",
+        "error_log",
+        "monitoring_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "dockerfile_path",
+        "staging_url"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+error_log+monitoring_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "error_log",
+        "monitoring_url"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+error_log+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "error_log",
+        "staging_url"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+monitoring_url+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "error_log"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=deploy_command+docker_image+dockerfile_path",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "error_log",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=deploy_command+docker_image+error_log",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "deploy_command",
+        "docker_image",
+        "error_log"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=deploy_command+docker_image+monitoring_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "dockerfile_path",
+        "error_log",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "deploy_command",
+        "docker_image",
+        "monitoring_url"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=deploy_command+docker_image+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "dockerfile_path",
+        "error_log",
+        "monitoring_url"
+      ],
+      "omitted_parents": [
+        "deploy_command",
+        "docker_image",
+        "staging_url"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=deploy_command+dockerfile_path+error_log",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "docker_image",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "deploy_command",
+        "dockerfile_path",
+        "error_log"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=deploy_command+dockerfile_path+monitoring_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "docker_image",
+        "error_log",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "deploy_command",
+        "dockerfile_path",
+        "monitoring_url"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=deploy_command+dockerfile_path+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "docker_image",
+        "error_log",
+        "monitoring_url"
+      ],
+      "omitted_parents": [
+        "deploy_command",
+        "dockerfile_path",
+        "staging_url"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=deploy_command+error_log+monitoring_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "docker_image",
+        "dockerfile_path",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "deploy_command",
+        "error_log",
+        "monitoring_url"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=deploy_command+error_log+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url"
+      ],
+      "omitted_parents": [
+        "deploy_command",
+        "error_log",
+        "staging_url"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=deploy_command+monitoring_url+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "docker_image",
+        "dockerfile_path",
+        "error_log"
+      ],
+      "omitted_parents": [
+        "deploy_command",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=docker_image+dockerfile_path+error_log",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "deploy_command",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "docker_image",
+        "dockerfile_path",
+        "error_log"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=docker_image+dockerfile_path+monitoring_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "deploy_command",
+        "error_log",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=docker_image+dockerfile_path+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "deploy_command",
+        "error_log",
+        "monitoring_url"
+      ],
+      "omitted_parents": [
+        "docker_image",
+        "dockerfile_path",
+        "staging_url"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=docker_image+error_log+monitoring_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "deploy_command",
+        "dockerfile_path",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "docker_image",
+        "error_log",
+        "monitoring_url"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=docker_image+error_log+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "deploy_command",
+        "dockerfile_path",
+        "monitoring_url"
+      ],
+      "omitted_parents": [
+        "docker_image",
+        "error_log",
+        "staging_url"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=docker_image+monitoring_url+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "deploy_command",
+        "dockerfile_path",
+        "error_log"
+      ],
+      "omitted_parents": [
+        "docker_image",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=dockerfile_path+error_log+monitoring_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "dockerfile_path",
+        "error_log",
+        "monitoring_url"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=dockerfile_path+error_log+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "monitoring_url"
+      ],
+      "omitted_parents": [
+        "dockerfile_path",
+        "error_log",
+        "staging_url"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=dockerfile_path+monitoring_url+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "error_log"
+      ],
+      "omitted_parents": [
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=error_log+monitoring_url+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path"
+      ],
+      "omitted_parents": [
+        "error_log",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "n_omitted": 3,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+deploy_command+docker_image+dockerfile_path",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "error_log",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+deploy_command+docker_image+error_log",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "error_log"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+deploy_command+docker_image+monitoring_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "dockerfile_path",
+        "error_log",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "monitoring_url"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+deploy_command+docker_image+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "dockerfile_path",
+        "error_log",
+        "monitoring_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "staging_url"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+deploy_command+dockerfile_path+error_log",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "docker_image",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "deploy_command",
+        "dockerfile_path",
+        "error_log"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+deploy_command+dockerfile_path+monitoring_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "docker_image",
+        "error_log",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "deploy_command",
+        "dockerfile_path",
+        "monitoring_url"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+deploy_command+dockerfile_path+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "docker_image",
+        "error_log",
+        "monitoring_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "deploy_command",
+        "dockerfile_path",
+        "staging_url"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+deploy_command+error_log+monitoring_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "docker_image",
+        "dockerfile_path",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "deploy_command",
+        "error_log",
+        "monitoring_url"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+deploy_command+error_log+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "deploy_command",
+        "error_log",
+        "staging_url"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+deploy_command+monitoring_url+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "docker_image",
+        "dockerfile_path",
+        "error_log"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "deploy_command",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+docker_image+dockerfile_path+error_log",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "deploy_command",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "docker_image",
+        "dockerfile_path",
+        "error_log"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+docker_image+dockerfile_path+monitoring_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "deploy_command",
+        "error_log",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+docker_image+dockerfile_path+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "deploy_command",
+        "error_log",
+        "monitoring_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "docker_image",
+        "dockerfile_path",
+        "staging_url"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+docker_image+error_log+monitoring_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "deploy_command",
+        "dockerfile_path",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "docker_image",
+        "error_log",
+        "monitoring_url"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+docker_image+error_log+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "deploy_command",
+        "dockerfile_path",
+        "monitoring_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "docker_image",
+        "error_log",
+        "staging_url"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+docker_image+monitoring_url+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "deploy_command",
+        "dockerfile_path",
+        "error_log"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "docker_image",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+dockerfile_path+error_log+monitoring_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "deploy_command",
+        "docker_image",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "dockerfile_path",
+        "error_log",
+        "monitoring_url"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+dockerfile_path+error_log+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "deploy_command",
+        "docker_image",
+        "monitoring_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "dockerfile_path",
+        "error_log",
+        "staging_url"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+dockerfile_path+monitoring_url+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "deploy_command",
+        "docker_image",
+        "error_log"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+error_log+monitoring_url+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "error_log",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=deploy_command+docker_image+dockerfile_path+error_log",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "error_log"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=deploy_command+docker_image+dockerfile_path+monitoring_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "error_log",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=deploy_command+docker_image+dockerfile_path+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "error_log",
+        "monitoring_url"
+      ],
+      "omitted_parents": [
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "staging_url"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=deploy_command+docker_image+error_log+monitoring_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "dockerfile_path",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "deploy_command",
+        "docker_image",
+        "error_log",
+        "monitoring_url"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=deploy_command+docker_image+error_log+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "dockerfile_path",
+        "monitoring_url"
+      ],
+      "omitted_parents": [
+        "deploy_command",
+        "docker_image",
+        "error_log",
+        "staging_url"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=deploy_command+docker_image+monitoring_url+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "dockerfile_path",
+        "error_log"
+      ],
+      "omitted_parents": [
+        "deploy_command",
+        "docker_image",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=deploy_command+dockerfile_path+error_log+monitoring_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "docker_image",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "deploy_command",
+        "dockerfile_path",
+        "error_log",
+        "monitoring_url"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=deploy_command+dockerfile_path+error_log+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "docker_image",
+        "monitoring_url"
+      ],
+      "omitted_parents": [
+        "deploy_command",
+        "dockerfile_path",
+        "error_log",
+        "staging_url"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=deploy_command+dockerfile_path+monitoring_url+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "docker_image",
+        "error_log"
+      ],
+      "omitted_parents": [
+        "deploy_command",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=deploy_command+error_log+monitoring_url+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "docker_image",
+        "dockerfile_path"
+      ],
+      "omitted_parents": [
+        "deploy_command",
+        "error_log",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=docker_image+dockerfile_path+error_log+monitoring_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "deploy_command",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "docker_image",
+        "dockerfile_path",
+        "error_log",
+        "monitoring_url"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=docker_image+dockerfile_path+error_log+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "deploy_command",
+        "monitoring_url"
+      ],
+      "omitted_parents": [
+        "docker_image",
+        "dockerfile_path",
+        "error_log",
+        "staging_url"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=docker_image+dockerfile_path+monitoring_url+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "deploy_command",
+        "error_log"
+      ],
+      "omitted_parents": [
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=docker_image+error_log+monitoring_url+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "deploy_command",
+        "dockerfile_path"
+      ],
+      "omitted_parents": [
+        "docker_image",
+        "error_log",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=dockerfile_path+error_log+monitoring_url+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image"
+      ],
+      "omitted_parents": [
+        "dockerfile_path",
+        "error_log",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "n_omitted": 4,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+deploy_command+docker_image+dockerfile_path+error_log",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "monitoring_url",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "error_log"
+      ],
+      "n_omitted": 5,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+deploy_command+docker_image+dockerfile_path+monitoring_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "error_log",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url"
+      ],
+      "n_omitted": 5,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+deploy_command+docker_image+dockerfile_path+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "error_log",
+        "monitoring_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "staging_url"
+      ],
+      "n_omitted": 5,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+deploy_command+docker_image+error_log+monitoring_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "dockerfile_path",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "error_log",
+        "monitoring_url"
+      ],
+      "n_omitted": 5,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+deploy_command+docker_image+error_log+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "dockerfile_path",
+        "monitoring_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "error_log",
+        "staging_url"
+      ],
+      "n_omitted": 5,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+deploy_command+docker_image+monitoring_url+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "dockerfile_path",
+        "error_log"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "n_omitted": 5,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+deploy_command+dockerfile_path+error_log+monitoring_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "docker_image",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "deploy_command",
+        "dockerfile_path",
+        "error_log",
+        "monitoring_url"
+      ],
+      "n_omitted": 5,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+deploy_command+dockerfile_path+error_log+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "docker_image",
+        "monitoring_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "deploy_command",
+        "dockerfile_path",
+        "error_log",
+        "staging_url"
+      ],
+      "n_omitted": 5,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+deploy_command+dockerfile_path+monitoring_url+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "docker_image",
+        "error_log"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "deploy_command",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "n_omitted": 5,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+deploy_command+error_log+monitoring_url+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "docker_image",
+        "dockerfile_path"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "deploy_command",
+        "error_log",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "n_omitted": 5,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+docker_image+dockerfile_path+error_log+monitoring_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "deploy_command",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "docker_image",
+        "dockerfile_path",
+        "error_log",
+        "monitoring_url"
+      ],
+      "n_omitted": 5,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+docker_image+dockerfile_path+error_log+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "deploy_command",
+        "monitoring_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "docker_image",
+        "dockerfile_path",
+        "error_log",
+        "staging_url"
+      ],
+      "n_omitted": 5,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+docker_image+dockerfile_path+monitoring_url+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "deploy_command",
+        "error_log"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "n_omitted": 5,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+docker_image+error_log+monitoring_url+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "deploy_command",
+        "dockerfile_path"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "docker_image",
+        "error_log",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "n_omitted": 5,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+dockerfile_path+error_log+monitoring_url+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "deploy_command",
+        "docker_image"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "dockerfile_path",
+        "error_log",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "n_omitted": 5,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=deploy_command+docker_image+dockerfile_path+error_log+monitoring_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "error_log",
+        "monitoring_url"
+      ],
+      "n_omitted": 5,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=deploy_command+docker_image+dockerfile_path+error_log+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "monitoring_url"
+      ],
+      "omitted_parents": [
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "error_log",
+        "staging_url"
+      ],
+      "n_omitted": 5,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=deploy_command+docker_image+dockerfile_path+monitoring_url+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "error_log"
+      ],
+      "omitted_parents": [
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "n_omitted": 5,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=deploy_command+docker_image+error_log+monitoring_url+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "dockerfile_path"
+      ],
+      "omitted_parents": [
+        "deploy_command",
+        "docker_image",
+        "error_log",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "n_omitted": 5,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=deploy_command+dockerfile_path+error_log+monitoring_url+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "docker_image"
+      ],
+      "omitted_parents": [
+        "deploy_command",
+        "dockerfile_path",
+        "error_log",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "n_omitted": 5,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=docker_image+dockerfile_path+error_log+monitoring_url+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config",
+        "deploy_command"
+      ],
+      "omitted_parents": [
+        "docker_image",
+        "dockerfile_path",
+        "error_log",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "n_omitted": 5,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+deploy_command+docker_image+dockerfile_path+error_log+monitoring_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "staging_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "error_log",
+        "monitoring_url"
+      ],
+      "n_omitted": 6,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+deploy_command+docker_image+dockerfile_path+error_log+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "monitoring_url"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "error_log",
+        "staging_url"
+      ],
+      "n_omitted": 6,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+deploy_command+docker_image+dockerfile_path+monitoring_url+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "error_log"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "n_omitted": 6,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": true,
+      "context_id": "partial_provenance_s3-alive",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+deploy_command+docker_image+error_log+monitoring_url+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "dockerfile_path"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "error_log",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "n_omitted": 6,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+deploy_command+dockerfile_path+error_log+monitoring_url+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "docker_image"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "deploy_command",
+        "dockerfile_path",
+        "error_log",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "n_omitted": 6,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=ci_config+docker_image+dockerfile_path+error_log+monitoring_url+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "deploy_command"
+      ],
+      "omitted_parents": [
+        "ci_config",
+        "docker_image",
+        "dockerfile_path",
+        "error_log",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "n_omitted": 6,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    },
+    {
+      "variant_id": "sw_005:s3|omit=deploy_command+docker_image+dockerfile_path+error_log+monitoring_url+staging_url",
+      "summary_id": "sw_005:s3",
+      "recorded_parents": [
+        "ci_config"
+      ],
+      "omitted_parents": [
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "error_log",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "n_omitted": 6,
+      "note_invalid_parents": [
+        "ci_config",
+        "deploy_command",
+        "docker_image",
+        "dockerfile_path",
+        "monitoring_url",
+        "staging_url"
+      ],
+      "note_survives": false,
+      "context_id": "complete_provenance",
+      "enumeration": "exhaustive"
+    }
+  ]
+}

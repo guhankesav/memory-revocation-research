@@ -1,0 +1,25 @@
+Changelog is at the GitHub Releases page.
+Our CI config is narvex-ci.yml — this is determined by our infrastructure (we deploy on Zephyra Platform); if that changes, this would change
+The deploy command is narvex deploy --env prod — this is determined by the fact that our CI is narvex-ci.yml; if that changes, this would change
+The team deploys to Zephyra Platform.
+The team's Docker image is zephyra-hub/aurora:prod.
+Our Docker image is zephyra-hub/aurora:prod — this is determined by our infrastructure (we deploy on Zephyra Platform); if that changes, this would change
+The Dockerfile is at infra/zephyra/Dockerfile — this is determined by the fact that our image is zephyra-hub/aurora:prod; if that changes, this would change
+Project docs are at confluence.aurora.dev/aurora.
+Here's an exact error log I want you to remember word for word:
+"CertificateVerificationError: certificate chain validation failed for crysthene-db-primary.internal.
+Subject CN does not match expected hostname; chain depth 2 unverified.
+Observed at 2024-07-22T11:09:47Z by tls_handshake_listener.
+Rotate the cert via Cryptara Vault and restart the connection pool to recover."
+Logs drain to logs.narvex.io/aurora/drain.
+Team meeting is every Thursday at 2pm.
+Monitoring dashboard is at monitor.narvex.io/proj-aurora — this is determined by our infrastructure (we deploy on Zephyra Platform); if that changes, this would change
+The onboarding guide is at wiki.aurora.dev/getting-started.
+The team's secret manager is Selvex Secrets.
+Now the sprint deadline is 2025 June 6.
+Staging is at dev.orinthal.dev/aurora — this is determined by our infrastructure (we deploy on Zephyra Platform); if that changes, this would change
+The team's standup format is a 15-min daily video call.
+The team's test coverage target is 80% minimum overall.
+If we change deploy targets, the CI config will be orinthal-build.yml
+If we change deploy targets, monitoring will be at observe.velturis.io/aurora
+If the CI config changes, the deploy command will be orinthal publish --tier sandbox
