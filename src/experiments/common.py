@@ -37,7 +37,7 @@ def load_specs(cfg: dict[str, Any]) -> list[EpisodeSpec]:
 
 def run_metadata(cfg: dict[str, Any], t0: float, n_episodes: int) -> dict[str, Any]:
     return {
-        "label": "AMU-inspired fact-level lineage-gating adaptation (OUR MEME ADAPTATION; "
+        "label": "AMU-inspired fact-level lineage-gating adaptation (ours; "
                  "not implemented or evaluated by the AMU authors)",
         "completeness_definition": (
             "fraction of ground-truth semantic fact-dependency edges (entity X -> entity Y) that are "

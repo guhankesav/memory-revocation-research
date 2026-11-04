@@ -29,7 +29,7 @@ def summarize(rows: list[dict[str, Any]], exclude: set[str]) -> dict[str, Any]:
     for r in rows:
         for t in r["tasks"]:
             key = t["task_type"] + (f"_hop{t['hop']}" if t["hop"] else "")
-            for k in (t["task_type"], key):
+            for k in {t["task_type"], key}:
                 acc[k]["all"].append(int(t["correct"]))
                 if task_ok(t, exclude):
                     acc[k]["clean"].append(int(t["correct"]))

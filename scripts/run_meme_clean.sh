@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
-# Placeholder: Phase 2 is not implemented yet. Fails loudly on purpose so no
-# one mistakes an empty results/ folder for a completed run.
-echo "ERROR: scripts/run_meme_clean.sh belongs to Phase 2, which has not been implemented yet." >&2
-exit 2
+# Phase 2: official MEME BM25 baseline, unchanged, nofiller pilot (10 PL + 10 SW).
+# Needs OPENAI_API_KEY in the environment or .env. Without it the run is recorded as BLOCKED (exit 3).
+# Pass --validate-only to run the no-API dataset checks only.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+.venv/bin/python -m src.meme_adapter.run_official --config "${CONFIG:-configs/meme_pilot.yaml}" "$@"

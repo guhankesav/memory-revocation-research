@@ -1,6 +1,6 @@
 # Phase 5 — secondary variant `rule_text_as_lineage` (rule text also triggers recomputation)
 
-AMU-inspired fact-level lineage-gating adaptation (OUR MEME ADAPTATION / OUR NEW EXPERIMENT). Not a system implemented or evaluated by the AMU authors.
+AMU-inspired fact-level lineage-gating adaptation (our experiment on MEME). Not a system implemented or evaluated by the AMU authors.
 Lineage completeness = retained ground-truth semantic fact-dependency edges / all such edges in the episode (realized per edge mask). This differs from the published AMU experiment, which degrades the fraction of columns recorded per derivation step.
 MEME nofiller, 100 episodes; every edge-removal subset enumerated (no random seeds). Accuracy is deterministic state-level scoring vs. MEME gold on clean tasks (excluded flags: abs_target_has_rule, cas_gold_equals_before, target_never_stated). [brackets] = 95% bootstrap CI over episodes.
 

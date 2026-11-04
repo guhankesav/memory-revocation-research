@@ -7,30 +7,36 @@ lineage between a source and its derived memories becomes incomplete?
 |---|---|---|
 | 0 | Repo setup, pinned vendor code, environments | ✅ done |
 | 1 | Reproduce the published AMU baseline (original code) | ✅ done, see `docs/reproduction_log.md` |
-| 2 | Official MEME BM25 run on nofiller pilot (10 PL + 10 SW) | ⏸ blocked: needs `OPENAI_API_KEY` |
-| 3 | Ground-truth lineage graph from MEME metadata | ⏸ waiting on design decisions D1–D5 |
-| 4 | Perfect-lineage revocation baseline | not started |
-| 5 | Random edge-removal ablation | not started |
-| 6 | Summarization provenance-loss experiment | not started |
+| 2 | Official MEME BM25 run on nofiller pilot (10 PL + 10 SW) | ⏸ implemented + validated; run blocked on `OPENAI_API_KEY` |
+| 3 | Controlled fact-level store from MEME ground truth | ✅ done |
+| 4 | Complete-lineage oracle (AMU-inspired adaptation) | ✅ done |
+| 5 | Exhaustive edge-removal ablation | ✅ done, see `docs/baseline_findings.md` |
+| 6 | Summarization provenance-loss experiment | ⏸ implemented + tested; run blocked on `OPENAI_API_KEY` |
 
-## Provenance labels used everywhere
+## Terminology used everywhere
 
-* **ORIGINAL PAPER CODE**: `external/lineage_aware_memory` (Sangaraju & Vissa, IEEE Access 2026)
-  and `external/meme` (Jung et al., 2026). Cloned at pinned commits, never edited.
-* **OUR REPRODUCTION**: `src/baseline/reproduce_amu.py` runs the AMU authors' scripts unmodified.
-* **OUR MEME ADAPTATION**: lineage-gated revocation on MEME. This is *our* adaptation of the AMU
-  derivation-gating principle and is **not** code or a claim from the AMU authors.
-* **OUR NEW EXPERIMENT**: lineage ablation and summarization laundering.
+* **Published AMU baseline reproduction**: Phase 1, the AMU authors' scripts (`external/lineage_aware_memory`,
+  Sangaraju & Vissa, IEEE Access 2026) run unmodified by `src/baseline/reproduce_amu.py`.
+* **AMU-inspired fact-level lineage-gating adaptation**: our MEME experiments (Phases 3–6). It borrows AMU's
+  *principle* (decide usability from recorded derivation lineage). It is **not** a feature implemented or evaluated by
+  the AMU authors, whose system is lineage-gated *read-time authorization*, not revocation.
+* The two "lineage completeness" definitions differ: AMU = fraction of columns recorded per derivation step;
+  ours = fraction of semantic fact-dependency edges recorded.
+* Vendor code (`external/`, incl. MEME `SeokwonJung-Jay/MEME-public`) is pinned and never edited.
 
 ## Layout
 
 ```
-configs/        baseline.yaml (Phase 1), meme_pilot.yaml (Phase 2 draft)
-docs/           baseline_notes.md, reproduction_log.md, experimental_design.md
+configs/        baseline.yaml (P1), meme_pilot.yaml (P2), meme_lineage.yaml (P3-5), summarization.yaml (P6)
+docs/           baseline_notes.md, reproduction_log.md, experimental_design.md, baseline_findings.md
 external/       PINNED_COMMITS.json + vendor clones (git-ignored)
 src/baseline/   reproduce_amu.py, amu_metrics.py
 src/utils/      structured logging, config loading, run provenance
-src/{meme_adapter,lineage,experiments,evaluation}/   (Phases 2–6)
+src/lineage/    graph.py (generic lineage DAG)
+src/meme_adapter/  load, build_store (P3), export_ground_truth (P3), run_official (P2)
+src/baseline/perfect_lineage.py   maintenance under recorded lineage (P4/5)
+src/evaluation/metrics.py         deterministic state-level metrics
+src/experiments/  complete_lineage (P4), lineage_ablation (P5), summarization_laundering (P6)
 scripts/        setup.sh, reproduce_amu.sh, run_meme_*.sh, run_lineage_ablation.sh
 results/        machine-readable outputs per phase
 tests/          pytest
@@ -60,11 +66,26 @@ Requirements: git, [uv](https://docs.astral.sh/uv/) (it fetches Python 3.12), an
 "Expected" values are the authors' **committed result files**. The paper PDF could not be
 fetched programmatically, so it has not been cross-checked yet (see `docs/reproduction_log.md`).
 
-### Phases 2+
+### Phases 3–5 (deterministic, no API key, about 10 s)
+
+```bash
+./scripts/run_meme_lineage.sh       # Phase 3 ground truth -> results/meme_lineage/, Phase 4 oracle
+./scripts/run_lineage_ablation.sh   # Phase 5 -> results/lineage_ablation/, plots/
+```
+
+### Phases 2 and 6 (need `OPENAI_API_KEY`)
 
 Copy `.env.example` to `.env` and set `OPENAI_API_KEY`. Never commit `.env`.
-`scripts/run_meme_*.sh` and `scripts/run_lineage_ablation.sh` currently exit with an
-explicit "not implemented" error on purpose.
+
+```bash
+./scripts/run_meme_clean.sh --validate-only   # no-API checks
+./scripts/run_meme_clean.sh                   # official MEME BM25 + judge, 20 episodes -> results/meme_clean/
+.venv/bin/python -m src.experiments.summarization_laundering --dry-run   # plan + call count
+.venv/bin/python -m src.experiments.summarization_laundering            # -> results/summarization_laundering/
+```
+
+Without a key, both record `BLOCKED_NO_API_KEY` and exit 3. Nothing is synthesized. LLM calls are cached on
+disk, so reruns are free, and failures are logged to `llm_failures.jsonl`.
 
 ## Determinism
 

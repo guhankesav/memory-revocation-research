@@ -45,4 +45,9 @@ def test_configs_parse():
     from src.utils.run_metadata import REPO_ROOT
     load_config(REPO_ROOT / "configs/baseline.yaml",
                 required=["amu_repo.pinned_commit", "experiments", "tolerance"])
-    load_config(REPO_ROOT / "configs/meme_pilot.yaml", required=["dataset.file", "agent.type"])
+    load_config(REPO_ROOT / "configs/meme_pilot.yaml",
+                required=["dataset.path", "dataset.sha256", "agent.type", "agent.answer_model", "judge.model"])
+    from src.experiments.common import load_lineage_config
+    load_lineage_config("configs/meme_lineage.yaml")
+    load_config(REPO_ROOT / "configs/summarization.yaml",
+                required=["summarizer.model", "summarizer.prompt", "answer.model", "judge.model", "conditions"])

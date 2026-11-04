@@ -1,6 +1,6 @@
 # Phases 3-5: controlled fact-level store, complete-lineage oracle, incomplete-lineage ablation.
 # Deterministic (no LLM calls). Label: AMU-inspired fact-level lineage-gating adaptation
-# (OUR MEME ADAPTATION) — not a system implemented or evaluated by the AMU authors.
+# (ours) — not a system implemented or evaluated by the AMU authors.
 
 dataset:
   path: data/meme_raw/meme_nofiller.json

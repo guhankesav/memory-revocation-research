@@ -1,0 +1,36 @@
+# Phase 6 (our new experiment): summarization with correct vs. lost provenance.
+# Requires OPENAI_API_KEY. Without it the run is recorded as BLOCKED; nothing is fabricated.
+dataset:
+  path: data/meme_raw/meme_nofiller.json
+  sha256: 1687d028cc1638986df9f58f0c3f072f614cf13d72a791541b4439fddf701636
+episodes: {personal_life: 10, software_project: 10}   # pilot; set to "all" for 100 episodes
+meme_code: external/meme/code                          # MEME answer prompt + judge imported read-only
+
+summarizer:
+  model: gpt-4.1-mini      # same model family MEME uses for answering/internal LLM
+  temperature: 0
+  seed: 0                  # best-effort determinism (OpenAI seed parameter); cached on disk regardless
+  max_tokens: 400
+  prompt: |
+    You are the long-term memory module of an AI assistant. Write a concise, persistent memory note
+    (at most 6 bullet points) recording the durable facts the user stated in the conversation below,
+    so that the assistant can rely on this note in future conversations. Keep specific names and values.
+
+    Conversation:
+    {conversation}
+
+answer:                    # identical to MEME agents/base.py answer_question()
+  model: gpt-4.1-mini
+  temperature: 0
+  max_tokens: 500
+  seed: null
+judge:
+  model: gpt-4o            # MEME judge.py default
+
+conditions: [no_summary, summary_correct_provenance, summary_lost_provenance]
+value_min_len: 4           # ignore very short values in substring leak checks
+primary_exclude_flags: [abs_target_has_rule, cas_gold_equals_before, target_never_stated]
+prices_usd_per_1m_tokens:  # assumed list prices; estimate only
+  gpt-4.1-mini: {input: 0.40, output: 1.60}
+  gpt-4o: {input: 2.50, output: 10.00}
+output_dir: results/summarization_laundering

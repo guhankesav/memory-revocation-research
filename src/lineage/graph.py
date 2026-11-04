@@ -1,6 +1,6 @@
 """Generic lineage (provenance) graph: a DAG of node ids with parent -> child edges.
 
-This is a plain data structure used by OUR MEME ADAPTATION. It is not code from
+This is a plain data structure used by the AMU-inspired fact-level lineage-gating adaptation. It is not code from
 the AMU authors.
 """
 

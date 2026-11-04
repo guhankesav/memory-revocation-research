@@ -1,5 +1,5 @@
 {
-  "label": "AMU-inspired fact-level lineage-gating adaptation (OUR MEME ADAPTATION; not implemented or evaluated by the AMU authors)",
+  "label": "AMU-inspired fact-level lineage-gating adaptation (ours; not implemented or evaluated by the AMU authors)",
   "completeness_definition": "fraction of ground-truth semantic fact-dependency edges (entity X -> entity Y) that are recorded. This is DIFFERENT from the published AMU degradation experiment, which defines completeness as the fraction of columns recorded in each derivation step.",
   "llm_calls": 0,
   "model": null,
@@ -13,15 +13,15 @@
   "episodes": "all",
   "n_episodes": 100,
   "meme_repo_commit": "a4f10db14ca14edd698374fa79ad6e1cfd1caf28",
-  "runtime_sec": 0.084,
+  "runtime_sec": 0.092,
   "environment": {
-    "timestamp_utc": "2026-11-04T01:32:30.116232+00:00",
+    "timestamp_utc": "2026-11-04T01:40:32.428795+00:00",
     "platform": "macOS-27.0.1-arm64-arm-64bit",
     "machine": "arm64",
     "python": "3.12.14",
     "python_executable": "/Users/guhankesavasamy/Documents/3rd-sem-CMU/Independent Research/memory-revocation-research/.venv/bin/python",
     "packages": {},
-    "research_repo_commit": "54259e4c26ef977c651cfe8ed31bcd76e30458a4"
+    "research_repo_commit": "479cc359c0e2f725ec88d9870b9b474a80598f44"
   },
   "primary_exclude_flags": [
     "abs_target_has_rule",
@@ -69,9 +69,9 @@
         },
         "Del": {
           "accuracy_clean": 1.0,
-          "n_clean": 200,
+          "n_clean": 100,
           "accuracy_all_tasks": 1.0,
-          "n_all": 200
+          "n_all": 100
         }
       },
       "descendant_nodes_updated_or_blocked": 342,
@@ -126,9 +126,9 @@
         },
         "Del": {
           "accuracy_clean": 0.98,
-          "n_clean": 200,
+          "n_clean": 100,
           "accuracy_all_tasks": 0.98,
-          "n_all": 200
+          "n_all": 100
         }
       },
       "descendant_nodes_updated_or_blocked": 0,
@@ -183,9 +183,9 @@
         },
         "Del": {
           "accuracy_clean": 1.0,
-          "n_clean": 200,
+          "n_clean": 100,
           "accuracy_all_tasks": 1.0,
-          "n_all": 200
+          "n_all": 100
         }
       },
       "descendant_nodes_updated_or_blocked": 342,
@@ -240,9 +240,9 @@
         },
         "Del": {
           "accuracy_clean": 0.99,
-          "n_clean": 200,
+          "n_clean": 100,
           "accuracy_all_tasks": 0.99,
-          "n_all": 200
+          "n_all": 100
         }
       },
       "descendant_nodes_updated_or_blocked": 212,

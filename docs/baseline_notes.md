@@ -1,4 +1,4 @@
-# Baseline notes — the AMU system (ORIGINAL PAPER CODE)
+# Baseline notes — the published AMU system (authors' code; Published AMU baseline reproduction)
 
 Source: `sangaraju1988/Lineage-Aware-Memory` @ `8c03e1648c4373850062460adce5148ec4ea2e4b`
 (files `model.py`, `systems.py`, `simulate.py`, `degradation_experiment.py`,

@@ -1,8 +1,11 @@
 # Reproduction log
 
 Chronological log of what we ran, what happened, and how it compares to the source.
-Labels: **ORIGINAL PAPER CODE** = authors' scripts, unmodified. **OUR REPRODUCTION** =
-our execution of them.
+Labels: **Published AMU baseline reproduction** = our unmodified execution of the AMU authors' scripts
+(Phase 1; its frozen `summary.json` uses the older wording "OUR REPRODUCTION of ORIGINAL PAPER CODE").
+**AMU-inspired fact-level lineage-gating adaptation** = our MEME experiments (Phases 3–6). That is not a
+feature implemented or evaluated by the AMU authors, whose system is lineage-gated read-time authorization,
+not revocation.
 
 ---
 
@@ -115,3 +118,40 @@ we ran exactly. The only exception is one diagnostic counter, and running the au
 historical code reproduces that file exactly too. This is a successful reproduction of
 the **repository's** published results. Whether these match the **paper PDF** is still
 unverified (see the to-do above).
+
+---
+
+## 2026-11-03 — Phase 2: official MEME BM25 baseline (nofiller pilot) — BLOCKED
+
+* Command: `./scripts/run_meme_clean.sh` (→ `src/meme_adapter/run_official.py`, config `configs/meme_pilot.yaml`).
+* Configuration = pinned MEME defaults, no substitutions: `--agent-type bm25` (top-k 5), answer model
+  `gpt-4.1-mini` (temperature 0, from MEME `agents/base.py`), judge `gpt-4o` (temperature 0), no seed
+  (the main-table script passes none). MEME @ `a4f10db`.
+* Succeeded (no API needed): the official `dataset_tools/unpack_dataset.py`; deterministic subset of the first
+  10 PL + first 10 SW episodes (`data/meme_subsets/nofiller_10pl_10sw/`); validation that every selected
+  episode has Del and Cas after-questions with gold answers and matching before-questions (20 Del, 32 Cas,
+  27 Abs; 0 problems) → `results/meme_clean/dataset_validation.json`. `eval.run_agent --help` and
+  `eval.judge --help` start in `.venvs/meme`.
+* Blocked: `OPENAI_API_KEY` is not set in the environment or in `.env`. The run is recorded as
+  `BLOCKED_NO_API_KEY` in `results/meme_clean/run_status.json`. No predictions or judge outputs exist yet.
+  Estimated pilot cost is roughly US$1 (assumed list prices in the config; verify).
+
+## 2026-11-03 — Phases 3–5: controlled store, complete-lineage oracle, edge ablation (deterministic)
+
+* Commands: `./scripts/run_meme_lineage.sh` (Phases 3+4), `./scripts/run_lineage_ablation.sh` (Phase 5).
+  Config `configs/meme_lineage.yaml`. No LLM calls. Runtime about 10 s in total.
+* Dataset audit findings (all documented in `experimental_design.md`, none patched):
+  11 fact-declared edges are missing from `dependency_edges_used`; 10 Absence items contradict a declared
+  replacement rule; pl_030 has one Cascade with gold equal to the old value and one Absence target never stated.
+  All 100 deletion requests contain the deleted value (redacted in the store).
+* Bug found and fixed during the run: Phase 4's summary double-counted Deletion tasks (n=200 instead of 100;
+  accuracy unaffected). Regression test added. A stale-state definition was also refined so that a
+  rule recomputing a value to the same string is not counted as stale.
+* Results: see `baseline_findings.md`.
+
+## 2026-11-03 — Phase 6: summarization provenance loss — BLOCKED
+
+* Command: `.venv/bin/python -m src.experiments.summarization_laundering --config configs/summarization.yaml`.
+* Dry run planned 80 summaries, 474 answer calls and about 474 judge calls for the 20-episode pilot.
+* Blocked on `OPENAI_API_KEY` (`results/summarization_laundering/run_status.json`). Logic is unit-tested with a
+  test double only; no results exist.

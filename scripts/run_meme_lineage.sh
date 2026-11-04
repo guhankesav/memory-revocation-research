@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# Placeholder: Phase 4 is not implemented yet. Fails loudly on purpose so no
-# one mistakes an empty results/ folder for a completed run.
-echo "ERROR: scripts/run_meme_lineage.sh belongs to Phase 4, which has not been implemented yet." >&2
-exit 2
+# Phases 3-4: export ground-truth lineage + run the complete-lineage oracle (deterministic, no API).
+set -euo pipefail
+cd "$(dirname "$0")/.."
+.venv/bin/python -m src.meme_adapter.export_ground_truth --config "${CONFIG:-configs/meme_lineage.yaml}"
+.venv/bin/python -m src.experiments.complete_lineage --config "${CONFIG:-configs/meme_lineage.yaml}"

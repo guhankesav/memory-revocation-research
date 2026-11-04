@@ -1,4 +1,4 @@
-"""AMU-inspired fact-level lineage-gating adaptation (OUR MEME ADAPTATION).
+"""AMU-inspired fact-level lineage-gating adaptation (ours).
 
 This is NOT code from, or a feature evaluated by, the AMU authors (Sangaraju & Vissa).
 The published AMU system is a lineage-gated *read-time authorization* system. We

@@ -1,4 +1,4 @@
-"""Phase 5 (OUR NEW EXPERIMENT): incomplete semantic lineage in the controlled fact-level store.
+"""Phase 5 (our new experiment): incomplete semantic lineage in the controlled fact-level store.
 
 For every episode: take the complete ground-truth dependency graph, enumerate EVERY subset
 of removed edges (|E| <= enumeration.max_exhaustive_edges; stratified sampling otherwise),
@@ -298,7 +298,7 @@ def main(argv: list[str] | None = None) -> int:
             ("Revocation/update recall", "recall"), ("Revocation precision", "precision"),
             ("Residual stale-state rate", "residual_stale_rate"), ("Benign preservation", "benign_preservation")]
     notes = [
-        "AMU-inspired fact-level lineage-gating adaptation (OUR MEME ADAPTATION / OUR NEW EXPERIMENT). "
+        "AMU-inspired fact-level lineage-gating adaptation (our experiment on MEME). "
         "Not a system implemented or evaluated by the AMU authors.",
         "Lineage completeness = retained ground-truth semantic fact-dependency edges / all such edges in the "
         "episode (realized per edge mask). This differs from the published AMU experiment, which degrades the "

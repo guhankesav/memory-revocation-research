@@ -1,6 +1,7 @@
 """Phase 3 — controlled fact-level experimental store built from MEME ground truth.
 
-OUR MEME ADAPTATION (experimental substrate, not a new baseline and not AMU code).
+Part of the AMU-inspired fact-level lineage-gating adaptation (experimental substrate,
+not a new baseline and not AMU code).
 
 Each MEME episode becomes an `EpisodeSpec`:
 

@@ -122,3 +122,12 @@ def test_real_dataset_oracle_failures_are_all_flagged():
         o = maintain(s, ALL(s))
         for t in evaluate(s, o, o)["tasks"]:
             assert t["correct"] or t["flags"], (s.episode_id, t)
+
+
+def test_complete_lineage_summary_counts_each_task_once(mini_episode):
+    """Regression: Del has no hop, so its per-hop key equals its type key; it must be counted once."""
+    from src.experiments.complete_lineage import summarize
+    s = build_episode(mini_episode)
+    rows = [evaluate_mask(s, [], False, {})]
+    acc = summarize(rows, set())["task_accuracy"]
+    assert acc["Del"]["n_all"] == 1 and acc["Cas"]["n_all"] == 2 and acc["Cas_hop1"]["n_all"] == 1

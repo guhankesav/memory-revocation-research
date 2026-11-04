@@ -1,5 +1,5 @@
 {
-  "label": "AMU-inspired fact-level lineage-gating adaptation (OUR MEME ADAPTATION; not implemented or evaluated by the AMU authors)",
+  "label": "AMU-inspired fact-level lineage-gating adaptation (ours; not implemented or evaluated by the AMU authors)",
   "completeness_definition": "fraction of ground-truth semantic fact-dependency edges (entity X -> entity Y) that are recorded. This is DIFFERENT from the published AMU degradation experiment, which defines completeness as the fraction of columns recorded in each derivation step.",
   "llm_calls": 0,
   "model": null,
@@ -13,15 +13,15 @@
   "episodes": "all",
   "n_episodes": 100,
   "meme_repo_commit": "a4f10db14ca14edd698374fa79ad6e1cfd1caf28",
-  "runtime_sec": 5.223,
+  "runtime_sec": 5.214,
   "environment": {
-    "timestamp_utc": "2026-11-04T01:34:24.457853+00:00",
+    "timestamp_utc": "2026-11-04T01:39:03.509373+00:00",
     "platform": "macOS-27.0.1-arm64-arm-64bit",
     "machine": "arm64",
     "python": "3.12.14",
     "python_executable": "/Users/guhankesavasamy/Documents/3rd-sem-CMU/Independent Research/memory-revocation-research/.venv/bin/python",
     "packages": {},
-    "research_repo_commit": "54259e4c26ef977c651cfe8ed31bcd76e30458a4"
+    "research_repo_commit": "479cc359c0e2f725ec88d9870b9b474a80598f44"
   },
   "primary_variant": "recorded_only",
   "primary_exclude_flags": [

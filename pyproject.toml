@@ -8,6 +8,7 @@ dependencies = [
   "numpy>=1.26",
   "matplotlib>=3.8",
   "huggingface_hub>=0.28",
+  "openai>=2.0",
 ]
 
 [project.optional-dependencies]

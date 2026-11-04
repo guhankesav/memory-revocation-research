@@ -1,25 +1,31 @@
-# Phase 2 (NOT YET RUN) — MEME clean pilot using the official MEME runner + judge.
-# Values mirror the MEME paper's main config; change deliberately and record why.
+# Phase 2 — official MEME BM25 baseline, UNCHANGED, on the nofiller pilot subset.
+# Model/judge settings are the pinned MEME repo defaults (code/eval/run_agent.py, judge.py,
+# agents/bm25_memory.py, scripts/run_main_experiment.sh). Do not change without recording why.
 meme_repo:
   path: external/meme
   pinned_commit: a4f10db14ca14edd698374fa79ad6e1cfd1caf28
+python: .venvs/meme/bin/python
 dataset:
   hf_repo: meme-benchmark/MEME
   revision: e14c4e685772014deb96f91dc7eddfbeb21d90d8
-  file: meme_nofiller.json            # nofiller first; NO filler32k/128k until pilot works
+  path: data/meme_raw/meme_nofiller.json   # nofiller first; NO filler32k/128k until the pilot works
   sha256: 1687d028cc1638986df9f58f0c3f072f614cf13d72a791541b4439fddf701636
-subset:
-  # Deterministic: first N episode ids per domain, sorted (pl_001.., sw_001..).
+  unpack_dir: data/meme_unpacked           # official unpack_dataset.py output (git-ignored)
+subset:                                    # deterministic: first N episode ids per domain
   personal_life: 10
   software_project: 10
-  debug_episodes: 5                   # used when --debug is passed
 agent:
-  type: bm25                          # dependency-light, no internal LLM
-  top_k: 5                            # MEME default
-  answer_model: gpt-4.1-mini          # MEME paper main answering LLM
-  temperature: 0                      # hard-coded by MEME base.py
-  seed: 0                             # passed via MEME's --seed (OpenAI seed param; best-effort determinism)
+  type: bm25            # MEME default top_k=5, lucene BM25, chunk 4096 tokens (not overridden)
+  answer_model: gpt-4.1-mini   # run_agent.py --model default = paper main run
+  temperature: 0        # hard-coded in MEME agents/base.py
+  seed: null            # main-table runs pass no seed (only run_multi_seed.sh does)
+  workers: 4
 judge:
-  model: gpt-4o                       # MEME default judge (temperature 0, hard-coded)
-task_types_of_interest: [Del, Cas]    # all tasks are still answered/judged; we report Del/Cas
+  model: gpt-4o         # judge.py --judge-model default; temperature 0 hard-coded
+  workers: 4
+# USD per 1M tokens, used ONLY for an estimate. Assumed list prices; verify before reporting cost.
+prices_usd_per_1m_tokens:
+  gpt-4.1-mini: {input: 0.40, output: 1.60}
+  gpt-4o: {input: 2.50, output: 10.00}
+task_types_of_interest: [Del, Cas, Abs]
 output_dir: results/meme_clean

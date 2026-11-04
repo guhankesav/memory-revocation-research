@@ -1,0 +1,42 @@
+{
+  "what_this_is": "Official MEME BM25 baseline run UNCHANGED (sanity/reproduction check)",
+  "meme_commit": "a4f10db14ca14edd698374fa79ad6e1cfd1caf28",
+  "dataset": {
+    "hf_repo": "meme-benchmark/MEME",
+    "revision": "e14c4e685772014deb96f91dc7eddfbeb21d90d8",
+    "path": "data/meme_raw/meme_nofiller.json",
+    "sha256": "1687d028cc1638986df9f58f0c3f072f614cf13d72a791541b4439fddf701636",
+    "unpack_dir": "data/meme_unpacked"
+  },
+  "subset": {
+    "personal_life": 10,
+    "software_project": 10
+  },
+  "agent": {
+    "type": "bm25",
+    "answer_model": "gpt-4.1-mini",
+    "temperature": 0,
+    "seed": null,
+    "workers": 4
+  },
+  "judge": {
+    "model": "gpt-4o",
+    "workers": 4
+  },
+  "environment": {
+    "timestamp_utc": "2026-11-04T01:36:04.349614+00:00",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "python": "3.12.14",
+    "python_executable": "/Users/guhankesavasamy/Documents/3rd-sem-CMU/Independent Research/memory-revocation-research/.venvs/meme/bin/python",
+    "packages": {
+      "openai": "3.44.0",
+      "bm25s": "0.3.16",
+      "tiktoken": "0.14.0"
+    },
+    "research_repo_commit": "479cc359c0e2f725ec88d9870b9b474a80598f44"
+  },
+  "status": "BLOCKED_NO_API_KEY",
+  "error": "OPENAI_API_KEY is not set. Copy .env.example to .env and set it; no results will be fabricated.",
+  "runtime_sec": 0.2
+}
