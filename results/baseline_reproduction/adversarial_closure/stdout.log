@@ -1,0 +1,9 @@
+=== Single seed=42 run ===
+stock (no closure)            leak_rate= 35.0%  block_rate=  0.0%  true_leaks_possible=11
+with transitive closure       leak_rate=  0.0%  block_rate= 35.0%  true_leaks_possible=8
+
+=== 30-seed sweep ===
+Stock gate    — leak: 32.7 ± 9.3%   block: 0.0%
+Closure gate  — leak: 0.0 ± 0.0%   block: 32.7%
+
+Wrote adversarial_lineage_results.json

@@ -1,0 +1,16 @@
+Total events simulated: 120
+True metric-definition conflicts (ground truth): 26
+
+System                                Leak %   Reuse %   ConflictRecall %  Blocked
+no_memory                                0.0       0.0                n/a        0
+naive                                   15.8      95.8                0.0        0
+lineage_aware                            0.0      83.3              100.0       15
+
+Wrote results.csv (single seed=42 run)
+
+=== Sweep over 30 random seeds (mean +/- stdev) ===
+System                                      Leak %        Reuse %   ConflictRecall %
+no_memory                              0.0 +/- 0.0     0.0 +/- 0.0                 n/a
+naive                                 18.8 +/- 3.7    95.8 +/- 0.0         0.0 +/- 0.0
+lineage_aware                          0.0 +/- 0.0    82.6 +/- 2.3       100.0 +/- 0.0
+Wrote sweep_summary.csv (30-seed robustness check)
