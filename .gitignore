@@ -19,3 +19,4 @@ data/
 # Scratch
 results/**/_work/
 .DS_Store
+*.egg-info/
