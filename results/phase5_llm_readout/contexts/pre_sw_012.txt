@@ -1,0 +1,21 @@
+Database backups run twice daily at 2am and 2pm UTC.
+Changelog is at the GitHub Releases page.
+The team's code review policy is that any team member can approve.
+The database connection string is zyndra://base-main:9042/aurora.
+The team is using Keldaris DB as their database.
+Project docs are at aurora-docs.readthedocs.io.
+Here's an exact error log I want you to remember word for word:
+"DeadlockDetected: transactions 4821 and 4823 are deadlocked on table aurora_orders.
+Query 1 was UPDATE orders SET status = 'shipped' WHERE region = 'us-east'.
+Query 2 was DELETE FROM orders WHERE created_at < NOW() - INTERVAL '30 days'.
+First seen at 2024-08-04T22:33:18Z; recommend serializable isolation review."
+We use Zyndra Alter for migrations — this depends on our database (our database is Keldaris DB); if we change databases, this would change
+Models are defined with Pyravar.entity('Model', attrs) — this is determined by the fact that we use Pyravar Mapper; if that changes, this would change
+The onboarding guide is at notion.so/aurora-team/new-hire.
+Our ORM is Pyravar Mapper — this depends on our database (our database is Keldaris DB); if we change databases, this would change
+Now the developer has switched again — the team's secret manager is Pyronos Crypt.
+The team's standup format is async written updates in Slack.
+The team's test coverage target is 90% for core modules.
+The team uses Cerberix-SAML-assertion token format.
+If we change databases, our ORM will be Vorathis ODM
+If we change the ORM library, the model syntax will be Vorathis.collection('Model', spec)

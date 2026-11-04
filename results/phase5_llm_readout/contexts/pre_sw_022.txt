@@ -1,0 +1,22 @@
+Production alerts go to #aurora-pager.
+Our authentication method is OAuth 2.0 + PKCE — this is determined by our auth provider (we use Cerberix Cloud); if we switch providers, this would change
+The team uses Cerberix Cloud for authentication.
+The team's code review policy is that any team member can approve.
+Here's an exact error log I want you to remember word for word:
+"ConnectionRefusedError: [Errno 111] Connection refused.
+Service crysthene-db-primary on port 5432 is not accepting connections.
+Last successful heartbeat was at 2024-03-15T08:23:41Z.
+Check firewall rules and verify that max_connections has not been exceeded."
+The incident runbook is at runbooks.aurora.internal/playbooks.
+The login endpoint is /oathkeeper/mtls/handshake.
+The auth middleware is verithos-oauth-middleware v2.1 — this is determined by the fact that we use OAuth 2.0 + PKCE; if that changes, this would change
+The onboarding guide is at wiki.aurora.dev/getting-started.
+The team's on-call rotation is follow-the-sun across timezones.
+The team releases continuous deploy on merge.
+The team's secret manager is Sigilix Manager.
+Now the sprint deadline is 2025 July 4.
+We use Cerberix-SAML-assertion token format — this is determined by our auth provider (we use Cerberix Cloud); if we switch providers, this would change
+Session TTL is 4 hours — this is determined by our auth provider (we use Cerberix Cloud); if we switch providers, this would change
+If we switch auth providers, our authentication method will be JWT Bearer
+If we switch auth providers, the session TTL will be 1 hour
+If we change the auth method, the middleware config will be kryptal-bearer-check v2.2

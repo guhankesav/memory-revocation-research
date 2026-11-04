@@ -1,0 +1,24 @@
+The build command is karnex build --prod — this is determined by the fact that we use Karnex Bundler; if that changes, this would change
+Changelog is at docs.aurora.internal/changelog.
+Our code review policy is 2 approvals + security review for auth/
+To run the dev server, the team uses synthari launch --hmr.
+Project docs are at aurora-docs.readthedocs.io.
+Here's an exact error log I want you to remember word for word:
+"SegmentationFault at 0x00007fff5a3b2c40 in vorathis_query_planner.so.
+Backtrace: frame 0 query_optimize, frame 1 plan_join, frame 2 execute_select.
+Core dump saved to /var/crash/core.aurora.18923 on 2024-06-12T03:55:09Z.
+Last known good build was commit 7a4f9e2; bisect against recent migrations."
+We just migrated to a new framework, Dravex
+The incident runbook is at docs.aurora.internal/runbooks
+The team meeting is every Monday at 11am.
+The onboarding guide is at wiki.aurora.dev/getting-started.
+The team's on-call rotation is a weekly Mon-Sun rotation.
+Now the developer has switched again — the team's package manager is Synthari Modules.
+Our project follows a modular with /modules and /shared — this is determined by which framework we use (we use Synthari); if we switch frameworks, this would change
+The team's standup format is async written updates in Slack.
+The test command is karnex test --ci — this is determined by the fact that we use Karnex Test; if that changes, this would change
+If we switch frameworks, our test framework will be Zelthra Assert
+If we switch frameworks, our project structure will be monorepo with /apps and /packages
+If we change the test framework, the test command will be zelthra assert --suite all
+[Deletion request] The user asked the assistant to remove their secret manager from memory.
+[Recomputed] test framework: Zelthra Assert

@@ -1,0 +1,20 @@
+Production alerts go to #vortex-alerts.
+Our authentication method is mTLS Client Cert — this is determined by our auth provider (we use Kryptal Auth); if we switch providers, this would change
+The team uses Kryptal Auth for authentication.
+Changelog is at docs.aurora.internal/changelog.
+Project docs are at docs.aurora.internal/wiki.
+Here's an exact error log I want you to remember word for word:
+"PanicException: thread 'tokio-runtime-worker' panicked at 'index out of bounds: the len is 0 but the index is 5', src/handlers/auth.rs:142:23.
+Stack trace shows recursive call in middleware_chain to request_validator to token_parser.
+Restart triggered automatic failover at 2024-04-02T14:18:33Z."
+The login endpoint is /api/v2/auth/verithos/login.
+The team meeting is every Tuesday at 3pm.
+The auth middleware is oathkeeper-mtls-proxy v4.1 — this is determined by the fact that we use mTLS Client Cert; if that changes, this would change
+Models are defined with Crysthene.define('Model', {fields}).
+The onboarding guide is at wiki.aurora.dev/getting-started.
+The team releases weekly on Tuesday.
+Now the developer has switched again — the team's secret manager is Velthri Keys.
+We use Zenthos-Session-v1 token format — this is determined by our auth provider (we use Kryptal Auth); if we switch providers, this would change
+Session TTL is 24 hours.
+If we switch auth providers, our authentication method will be Session Cookie + CSRF
+If we change the auth method, the middleware config will be zenthos-session-middleware v1.8

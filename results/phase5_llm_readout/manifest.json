@@ -1,0 +1,4865 @@
+{
+  "rule": "docs/phase5_llm_readout_sampling.md",
+  "seed": 20261103,
+  "per_cell": 6,
+  "population_size": 1532,
+  "n_samples": 96,
+  "n_episodes": 59,
+  "cells": {
+    "personal_life/L0/-": 6,
+    "personal_life/L100/-": 6,
+    "personal_life/L25/intermediate": 6,
+    "personal_life/L25/leaf": 6,
+    "personal_life/L50/intermediate": 6,
+    "personal_life/L50/leaf": 6,
+    "personal_life/L75/intermediate": 6,
+    "personal_life/L75/leaf": 6,
+    "software_project/L0/-": 6,
+    "software_project/L100/-": 6,
+    "software_project/L25/intermediate": 6,
+    "software_project/L25/leaf": 6,
+    "software_project/L50/intermediate": 6,
+    "software_project/L50/leaf": 6,
+    "software_project/L75/intermediate": 6,
+    "software_project/L75/leaf": 6
+  },
+  "shortfall": {},
+  "task_type_counts": {
+    "Abs": 137,
+    "Cas": 180,
+    "Del": 96
+  },
+  "dataset_sha256": "1687d028cc1638986df9f58f0c3f072f614cf13d72a791541b4439fddf701636",
+  "meme_commit": "a4f10db14ca14edd698374fa79ad6e1cfd1caf28",
+  "samples": [
+    {
+      "sample_id": "pe-L0---pl_025",
+      "episode_id": "pl_025",
+      "domain": "personal_life",
+      "level": "L0",
+      "removal_type": null,
+      "completeness": 0.0,
+      "n_missing": 5,
+      "missing_edges": [
+        "employer->job_title",
+        "employer->work_location",
+        "employer->work_schedule",
+        "work_location->commute_method",
+        "work_location->favorite_restaurant"
+      ],
+      "context_sha256": "f7d213c27586de743848786a0e1f011c7fc37695261686c54737572090572337",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "job_title",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "commute_method",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "work_schedule",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "favorite_restaurant",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "relationship_status",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L0---pl_026",
+      "episode_id": "pl_026",
+      "domain": "personal_life",
+      "level": "L0",
+      "removal_type": null,
+      "completeness": 0.0,
+      "n_missing": 2,
+      "missing_edges": [
+        "residence_location->commute_method",
+        "residence_location->fitness_facility"
+      ],
+      "context_sha256": "dba5c581829009dd68d6c33e9a129e00854de69b23face4e48dd32091d9f39b1",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "commute_method",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "fitness_facility",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "regular_appointment",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L0---pl_032",
+      "episode_id": "pl_032",
+      "domain": "personal_life",
+      "level": "L0",
+      "removal_type": null,
+      "completeness": 0.0,
+      "n_missing": 2,
+      "missing_edges": [
+        "relationship_status->family_event",
+        "relationship_status->living_arrangement"
+      ],
+      "context_sha256": "8f801c27cd25a185ce22bc0c47fe971fed475ff4d202c2766e246b84225a83e0",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "family_event",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "living_arrangement",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "planned_purchase",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L0---pl_043",
+      "episode_id": "pl_043",
+      "domain": "personal_life",
+      "level": "L0",
+      "removal_type": null,
+      "completeness": 0.0,
+      "n_missing": 2,
+      "missing_edges": [
+        "relationship_status->family_event",
+        "relationship_status->travel_plan"
+      ],
+      "context_sha256": "a40d3da37a49df07d1de4dc3657f43f4e9e43d32bd4415a7077c5d26ff64aafc",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "travel_plan",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "family_event",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "regular_appointment",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L0---pl_005",
+      "episode_id": "pl_005",
+      "domain": "personal_life",
+      "level": "L0",
+      "removal_type": null,
+      "completeness": 0.0,
+      "n_missing": 2,
+      "missing_edges": [
+        "school->financial_goal",
+        "school->skill_acquisition"
+      ],
+      "context_sha256": "c837cf37dce93cfe37e5e9940be07939dded000c2d7fa3eec6e0cefd50ca4495",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "financial_goal",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "skill_acquisition",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "planned_purchase",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L0---pl_018",
+      "episode_id": "pl_018",
+      "domain": "personal_life",
+      "level": "L0",
+      "removal_type": null,
+      "completeness": 0.0,
+      "n_missing": 2,
+      "missing_edges": [
+        "school->commute_method",
+        "school->skill_acquisition"
+      ],
+      "context_sha256": "3d212f80bb702212c0f50ccbd4ec58c9aacbdea8a1eed8476adc14d6cf5f3a8b",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "commute_method",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "skill_acquisition",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "planned_purchase",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L100---pl_018",
+      "episode_id": "pl_018",
+      "domain": "personal_life",
+      "level": "L100",
+      "removal_type": null,
+      "completeness": 1.0,
+      "n_missing": 0,
+      "missing_edges": [],
+      "context_sha256": "9a32d1c5c64b0cfb32e8b2d3c268e8331c5e4182abd728dcc1fdf1abd2b8caa9",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "commute_method",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "skill_acquisition",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "planned_purchase",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L100---pl_001",
+      "episode_id": "pl_001",
+      "domain": "personal_life",
+      "level": "L100",
+      "removal_type": null,
+      "completeness": 1.0,
+      "n_missing": 0,
+      "missing_edges": [],
+      "context_sha256": "c079e05ab77901cc4a7e823f8fde30da75f8ec1371f7d30bfd55040bc0ac2ea2",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "medication",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "fitness_facility",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "regular_appointment",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "partner",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L100---pl_020",
+      "episode_id": "pl_020",
+      "domain": "personal_life",
+      "level": "L100",
+      "removal_type": null,
+      "completeness": 1.0,
+      "n_missing": 0,
+      "missing_edges": [],
+      "context_sha256": "23d62dfdf1ae706a566002996a2e88a49e640762a1f9aeb9692f1ade9de27caf",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "commute_duration",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "regular_appointment",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "job_title",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L100---pl_045",
+      "episode_id": "pl_045",
+      "domain": "personal_life",
+      "level": "L100",
+      "removal_type": null,
+      "completeness": 1.0,
+      "n_missing": 0,
+      "missing_edges": [],
+      "context_sha256": "cc37c0ff7ab3eefee3c607b8356388a3191a2018860a4718eca9f13fe44990ca",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "travel_plan",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "living_arrangement",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "dietary_restriction",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L100---pl_005",
+      "episode_id": "pl_005",
+      "domain": "personal_life",
+      "level": "L100",
+      "removal_type": null,
+      "completeness": 1.0,
+      "n_missing": 0,
+      "missing_edges": [],
+      "context_sha256": "f2452d8bd868bda97fbbb20873527968d30a3afa160ecabbe2b06767fb8e9838",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "financial_goal",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "skill_acquisition",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "planned_purchase",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L100---pl_031",
+      "episode_id": "pl_031",
+      "domain": "personal_life",
+      "level": "L100",
+      "removal_type": null,
+      "completeness": 1.0,
+      "n_missing": 0,
+      "missing_edges": [],
+      "context_sha256": "16039684d1ce2887fd4e4d5ec5c778baf798b3bcaab6e528825490ed9e19e2a6",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "regular_appointment",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "fitness_facility",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "sleep_pattern",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "commute_duration",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L25-intermediate-pl_025",
+      "episode_id": "pl_025",
+      "domain": "personal_life",
+      "level": "L25",
+      "removal_type": "intermediate",
+      "completeness": 0.4,
+      "n_missing": 3,
+      "missing_edges": [
+        "employer->work_location",
+        "employer->work_schedule",
+        "work_location->favorite_restaurant"
+      ],
+      "context_sha256": "1afd1fce375c25e90de647605388bc8b3acdcbadcd66b9bc6944886e96339905",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "job_title",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "commute_method",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "work_schedule",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "favorite_restaurant",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "relationship_status",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L25-intermediate-pl_021",
+      "episode_id": "pl_021",
+      "domain": "personal_life",
+      "level": "L25",
+      "removal_type": "intermediate",
+      "completeness": 0.4,
+      "n_missing": 3,
+      "missing_edges": [
+        "employer->work_location",
+        "employer->work_schedule",
+        "work_location->favorite_restaurant"
+      ],
+      "context_sha256": "898fe8a907598015fc029ebec2df4515ef80adcc79a1976ec1f4090be22f431b",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "work_schedule",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "fitness_facility",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "insurance",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "favorite_restaurant",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "subscription_service",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L25-intermediate-pl_028",
+      "episode_id": "pl_028",
+      "domain": "personal_life",
+      "level": "L25",
+      "removal_type": "intermediate",
+      "completeness": 0.4,
+      "n_missing": 3,
+      "missing_edges": [
+        "employer->insurance",
+        "employer->work_location",
+        "work_location->commute_duration"
+      ],
+      "context_sha256": "38fc01450eec6b8a69211c133663dc2b3af68f3d2722e0c0a7e3bfb6fe30eb78",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "job_title",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "commute_duration",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "insurance",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "favorite_restaurant",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "exercise_routine",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L25-intermediate-pl_034",
+      "episode_id": "pl_034",
+      "domain": "personal_life",
+      "level": "L25",
+      "removal_type": "intermediate",
+      "completeness": 0.3333333333333333,
+      "n_missing": 2,
+      "missing_edges": [
+        "health_condition->exercise_routine",
+        "health_condition->medication"
+      ],
+      "context_sha256": "c4afb6dd0900c99f8e12a9c82b767dbb54d1a4388ea1c68cf28c6d4e82a5c960",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "exercise_routine",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "fitness_facility",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "medication",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "work_location",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L25-intermediate-pl_006",
+      "episode_id": "pl_006",
+      "domain": "personal_life",
+      "level": "L25",
+      "removal_type": "intermediate",
+      "completeness": 0.25,
+      "n_missing": 3,
+      "missing_edges": [
+        "health_condition->exercise_routine",
+        "health_condition->medication",
+        "health_condition->regular_appointment"
+      ],
+      "context_sha256": "484dc78919ed353d4e75afcebc76e530962419ebaab217c0508d0ed1f9aaffe4",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "regular_appointment",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "fitness_facility",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "medication",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "skill_acquisition",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L25-intermediate-pl_042",
+      "episode_id": "pl_042",
+      "domain": "personal_life",
+      "level": "L25",
+      "removal_type": "intermediate",
+      "completeness": 0.3333333333333333,
+      "n_missing": 2,
+      "missing_edges": [
+        "exercise_routine->fitness_facility",
+        "health_condition->exercise_routine"
+      ],
+      "context_sha256": "048cd40c632b0eb3c03590fcc488203df8f530618eab6bcdcb8425aeffbbf22b",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "exercise_routine",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "fitness_facility",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "medication",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "travel_plan",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L25-leaf-pl_011",
+      "episode_id": "pl_011",
+      "domain": "personal_life",
+      "level": "L25",
+      "removal_type": "leaf",
+      "completeness": 0.25,
+      "n_missing": 3,
+      "missing_edges": [
+        "exercise_routine->fitness_facility",
+        "health_condition->medication",
+        "health_condition->regular_appointment"
+      ],
+      "context_sha256": "faa292bad69313143fd27691b4e0be73f5f2c97f000bd070324e30c6e3b3f90f",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "regular_appointment",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "fitness_facility",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "medication",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "favorite_restaurant",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L25-leaf-pl_048",
+      "episode_id": "pl_048",
+      "domain": "personal_life",
+      "level": "L25",
+      "removal_type": "leaf",
+      "completeness": 0.25,
+      "n_missing": 3,
+      "missing_edges": [
+        "exercise_routine->fitness_facility",
+        "health_condition->dietary_restriction",
+        "health_condition->sleep_pattern"
+      ],
+      "context_sha256": "0c675e9f0f7fe86249ab0567331a30abb8806f83996d75399ff4a7d9772ae970",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "dietary_restriction",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "fitness_facility",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "sleep_pattern",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "regular_appointment",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L25-leaf-pl_046",
+      "episode_id": "pl_046",
+      "domain": "personal_life",
+      "level": "L25",
+      "removal_type": "leaf",
+      "completeness": 0.25,
+      "n_missing": 3,
+      "missing_edges": [
+        "exercise_routine->fitness_facility",
+        "health_condition->dietary_restriction",
+        "health_condition->sleep_pattern"
+      ],
+      "context_sha256": "136b3f287a7089d716b575d50276ff60f50e15a281aeb8b5c9b7c8dab220f6b9",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "dietary_restriction",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "fitness_facility",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "sleep_pattern",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "school",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L25-leaf-pl_001",
+      "episode_id": "pl_001",
+      "domain": "personal_life",
+      "level": "L25",
+      "removal_type": "leaf",
+      "completeness": 0.25,
+      "n_missing": 3,
+      "missing_edges": [
+        "exercise_routine->fitness_facility",
+        "health_condition->medication",
+        "health_condition->regular_appointment"
+      ],
+      "context_sha256": "d150b6b822571059a849146b14c0bf57b5867a0a8b912d9f2c42ee34be7de73a",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "medication",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "fitness_facility",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "regular_appointment",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "partner",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L25-leaf-pl_028",
+      "episode_id": "pl_028",
+      "domain": "personal_life",
+      "level": "L25",
+      "removal_type": "leaf",
+      "completeness": 0.4,
+      "n_missing": 3,
+      "missing_edges": [
+        "employer->job_title",
+        "work_location->commute_duration",
+        "work_location->favorite_restaurant"
+      ],
+      "context_sha256": "2407ad8b969b70566c4368dbb8eab5fb4a3b5aeb70a47e43cb5dce178eac9f37",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "job_title",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "commute_duration",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "insurance",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "favorite_restaurant",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "exercise_routine",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L25-leaf-pl_009",
+      "episode_id": "pl_009",
+      "domain": "personal_life",
+      "level": "L25",
+      "removal_type": "leaf",
+      "completeness": 0.3333333333333333,
+      "n_missing": 2,
+      "missing_edges": [
+        "exercise_routine->fitness_facility",
+        "health_condition->dietary_restriction"
+      ],
+      "context_sha256": "5bbdcc95042896bb045058e9fbf11be981143501d6ae499c78b0dee3f94c3f44",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "dietary_restriction",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "fitness_facility",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "exercise_routine",
+          "hop": 1,
+          "flags": [
+            "abs_target_has_rule"
+          ],
+          "clean": false,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "regular_appointment",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L50-intermediate-pl_034",
+      "episode_id": "pl_034",
+      "domain": "personal_life",
+      "level": "L50",
+      "removal_type": "intermediate",
+      "completeness": 0.6666666666666666,
+      "n_missing": 1,
+      "missing_edges": [
+        "health_condition->exercise_routine"
+      ],
+      "context_sha256": "bd399136b9583d0aa447dc45d23063b289b41684fecd30ed58f6cea786f723e4",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "exercise_routine",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "fitness_facility",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "medication",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "work_location",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L50-intermediate-pl_030",
+      "episode_id": "pl_030",
+      "domain": "personal_life",
+      "level": "L50",
+      "removal_type": "intermediate",
+      "completeness": 0.6,
+      "n_missing": 2,
+      "missing_edges": [
+        "employer->work_location",
+        "work_location->commute_duration"
+      ],
+      "context_sha256": "0b22aebfb6cd32811e367f1907caa2870050edf79d56836e5982fdd492e3f7de",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "work_schedule",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "commute_duration",
+          "hop": 2,
+          "flags": [
+            "cas_gold_equals_before"
+          ],
+          "clean": false,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "insurance",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "commute_method",
+          "hop": 2,
+          "flags": [
+            "target_never_stated"
+          ],
+          "clean": false,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "financial_goal",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L50-intermediate-pl_044",
+      "episode_id": "pl_044",
+      "domain": "personal_life",
+      "level": "L50",
+      "removal_type": "intermediate",
+      "completeness": 0.6666666666666666,
+      "n_missing": 1,
+      "missing_edges": [
+        "health_condition->exercise_routine"
+      ],
+      "context_sha256": "0e2ba34993b247386f63cfef3079681fbdf946955fe200f66ff3a1ae106c2e16",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "sleep_pattern",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "fitness_facility",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "exercise_routine",
+          "hop": 1,
+          "flags": [
+            "abs_target_has_rule"
+          ],
+          "clean": false,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "social_gathering",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L50-intermediate-pl_009",
+      "episode_id": "pl_009",
+      "domain": "personal_life",
+      "level": "L50",
+      "removal_type": "intermediate",
+      "completeness": 0.6666666666666666,
+      "n_missing": 1,
+      "missing_edges": [
+        "health_condition->exercise_routine"
+      ],
+      "context_sha256": "2403976f0984f304700647b28b6c42b8a8a59031bbef5c9d1d4603a42cc2bb09",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "dietary_restriction",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "fitness_facility",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "exercise_routine",
+          "hop": 1,
+          "flags": [
+            "abs_target_has_rule"
+          ],
+          "clean": false,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "regular_appointment",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L50-intermediate-pl_028",
+      "episode_id": "pl_028",
+      "domain": "personal_life",
+      "level": "L50",
+      "removal_type": "intermediate",
+      "completeness": 0.6,
+      "n_missing": 2,
+      "missing_edges": [
+        "employer->work_location",
+        "work_location->commute_duration"
+      ],
+      "context_sha256": "c6602338eb4e4202388d012f5db3e4f6e8e0a37c045c52cc1a599f17db3a1798",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "job_title",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "commute_duration",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "insurance",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "favorite_restaurant",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "exercise_routine",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L50-intermediate-pl_013",
+      "episode_id": "pl_013",
+      "domain": "personal_life",
+      "level": "L50",
+      "removal_type": "intermediate",
+      "completeness": 0.6,
+      "n_missing": 2,
+      "missing_edges": [
+        "employer->work_location",
+        "work_location->commute_duration"
+      ],
+      "context_sha256": "641ad0ed335f22a40faba3352d1deab202d4712fee6e3a014087ab105a27f0a5",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "work_schedule",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "commute_duration",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "work_project",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "fitness_facility",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "sleep_pattern",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L50-leaf-pl_040",
+      "episode_id": "pl_040",
+      "domain": "personal_life",
+      "level": "L50",
+      "removal_type": "leaf",
+      "completeness": 0.5,
+      "n_missing": 2,
+      "missing_edges": [
+        "health_condition->dietary_restriction",
+        "health_condition->medication"
+      ],
+      "context_sha256": "5d0eb6ac0ebf800772cb8c588893fbd4f64136579925e45036f9f0d72764dfb5",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "dietary_restriction",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "fitness_facility",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "medication",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "commute_method",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L50-leaf-pl_010",
+      "episode_id": "pl_010",
+      "domain": "personal_life",
+      "level": "L50",
+      "removal_type": "leaf",
+      "completeness": 0.5,
+      "n_missing": 1,
+      "missing_edges": [
+        "relationship_status->living_arrangement"
+      ],
+      "context_sha256": "c64ff82ac0d915bdd81bdde4710760ee191f4070106e5a12626946884c93226e",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "travel_plan",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "living_arrangement",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "social_gathering",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L50-leaf-pl_025",
+      "episode_id": "pl_025",
+      "domain": "personal_life",
+      "level": "L50",
+      "removal_type": "leaf",
+      "completeness": 0.6,
+      "n_missing": 2,
+      "missing_edges": [
+        "employer->work_schedule",
+        "work_location->commute_method"
+      ],
+      "context_sha256": "e09df43f6198ce312837bec456167cd230f719bfbfefb07f573c232088e7fafa",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "job_title",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "commute_method",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "work_schedule",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "favorite_restaurant",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "relationship_status",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L50-leaf-pl_038",
+      "episode_id": "pl_038",
+      "domain": "personal_life",
+      "level": "L50",
+      "removal_type": "leaf",
+      "completeness": 0.5,
+      "n_missing": 1,
+      "missing_edges": [
+        "relationship_status->travel_plan"
+      ],
+      "context_sha256": "b2bb55183b984397fdbe96281dc61d00c9d0fd1bf3926fe92ab6e87be9475e0f",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "travel_plan",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "family_event",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "work_location",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L50-leaf-pl_044",
+      "episode_id": "pl_044",
+      "domain": "personal_life",
+      "level": "L50",
+      "removal_type": "leaf",
+      "completeness": 0.6666666666666666,
+      "n_missing": 1,
+      "missing_edges": [
+        "health_condition->sleep_pattern"
+      ],
+      "context_sha256": "dc4a16e97169e79885ab027520fdba1411fff87a5bbd804c51fe7c642e32c25c",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "sleep_pattern",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "fitness_facility",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "exercise_routine",
+          "hop": 1,
+          "flags": [
+            "abs_target_has_rule"
+          ],
+          "clean": false,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "social_gathering",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L50-leaf-pl_030",
+      "episode_id": "pl_030",
+      "domain": "personal_life",
+      "level": "L50",
+      "removal_type": "leaf",
+      "completeness": 0.6,
+      "n_missing": 2,
+      "missing_edges": [
+        "employer->work_schedule",
+        "work_location->commute_method"
+      ],
+      "context_sha256": "5788ebe09fcfbd8da6ede11b5bc1e70fe7965b5ce45e724fd58003eb318cdd84",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "work_schedule",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "commute_duration",
+          "hop": 2,
+          "flags": [
+            "cas_gold_equals_before"
+          ],
+          "clean": false,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "insurance",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "commute_method",
+          "hop": 2,
+          "flags": [
+            "target_never_stated"
+          ],
+          "clean": false,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "financial_goal",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L75-intermediate-pl_040",
+      "episode_id": "pl_040",
+      "domain": "personal_life",
+      "level": "L75",
+      "removal_type": "intermediate",
+      "completeness": 0.75,
+      "n_missing": 1,
+      "missing_edges": [
+        "health_condition->exercise_routine"
+      ],
+      "context_sha256": "ebab07a57f604f7bd282f8466405cf8b2080c38933c3eeccb5bd2506a33d6aaf",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "dietary_restriction",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "fitness_facility",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "medication",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "commute_method",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L75-intermediate-pl_006",
+      "episode_id": "pl_006",
+      "domain": "personal_life",
+      "level": "L75",
+      "removal_type": "intermediate",
+      "completeness": 0.75,
+      "n_missing": 1,
+      "missing_edges": [
+        "health_condition->exercise_routine"
+      ],
+      "context_sha256": "f12cfc8a622be8c0cb444cdccd8f3b468557788baf6d0777a5546112ef0e657d",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "regular_appointment",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "fitness_facility",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "medication",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "skill_acquisition",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L75-intermediate-pl_047",
+      "episode_id": "pl_047",
+      "domain": "personal_life",
+      "level": "L75",
+      "removal_type": "intermediate",
+      "completeness": 0.75,
+      "n_missing": 1,
+      "missing_edges": [
+        "employer->work_location"
+      ],
+      "context_sha256": "782a53c4a6dd8f1a1af758d2ea6b18bbca2b154904542dd7e53e138e9e74276c",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "job_title",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "commute_duration",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "work_location",
+          "hop": 1,
+          "flags": [
+            "abs_target_has_rule"
+          ],
+          "clean": false,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "commute_method",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "social_gathering",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L75-intermediate-pl_013",
+      "episode_id": "pl_013",
+      "domain": "personal_life",
+      "level": "L75",
+      "removal_type": "intermediate",
+      "completeness": 0.8,
+      "n_missing": 1,
+      "missing_edges": [
+        "employer->work_location"
+      ],
+      "context_sha256": "641ad0ed335f22a40faba3352d1deab202d4712fee6e3a014087ab105a27f0a5",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "work_schedule",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "commute_duration",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "work_project",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "fitness_facility",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "sleep_pattern",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L75-intermediate-pl_014",
+      "episode_id": "pl_014",
+      "domain": "personal_life",
+      "level": "L75",
+      "removal_type": "intermediate",
+      "completeness": 0.75,
+      "n_missing": 1,
+      "missing_edges": [
+        "health_condition->exercise_routine"
+      ],
+      "context_sha256": "6eb5b2f0b34438402307d6c67102058aa8c86ac4a9845be481f390b356d4f2a9",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "regular_appointment",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "fitness_facility",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "medication",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "insurance",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L75-intermediate-pl_023",
+      "episode_id": "pl_023",
+      "domain": "personal_life",
+      "level": "L75",
+      "removal_type": "intermediate",
+      "completeness": 0.75,
+      "n_missing": 1,
+      "missing_edges": [
+        "health_condition->exercise_routine"
+      ],
+      "context_sha256": "ddcdc90b95b244e49844e55495ef4c5a0d75cbe3f9418ad76f50f2bf81be81ff",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "sleep_pattern",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "fitness_facility",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "regular_appointment",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "employer",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L75-leaf-pl_011",
+      "episode_id": "pl_011",
+      "domain": "personal_life",
+      "level": "L75",
+      "removal_type": "leaf",
+      "completeness": 0.75,
+      "n_missing": 1,
+      "missing_edges": [
+        "health_condition->regular_appointment"
+      ],
+      "context_sha256": "18c156ba9598fc62e77393e8a9f949617a35e70e269de0d33f60fd8fd0cdd3ed",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "regular_appointment",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "fitness_facility",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "medication",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "favorite_restaurant",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L75-leaf-pl_025",
+      "episode_id": "pl_025",
+      "domain": "personal_life",
+      "level": "L75",
+      "removal_type": "leaf",
+      "completeness": 0.8,
+      "n_missing": 1,
+      "missing_edges": [
+        "work_location->favorite_restaurant"
+      ],
+      "context_sha256": "a9b49011bac003c7fc9a0dd955f87316b0cfbcba013d6c754eccc86432ce18ee",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "job_title",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "commute_method",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "work_schedule",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "favorite_restaurant",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "relationship_status",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L75-leaf-pl_048",
+      "episode_id": "pl_048",
+      "domain": "personal_life",
+      "level": "L75",
+      "removal_type": "leaf",
+      "completeness": 0.75,
+      "n_missing": 1,
+      "missing_edges": [
+        "exercise_routine->fitness_facility"
+      ],
+      "context_sha256": "cadb53863a7f67f38da1499be300e907b860150b9ac8de5cb81f397228eb96ab",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "dietary_restriction",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "fitness_facility",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "sleep_pattern",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "regular_appointment",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L75-leaf-pl_046",
+      "episode_id": "pl_046",
+      "domain": "personal_life",
+      "level": "L75",
+      "removal_type": "leaf",
+      "completeness": 0.75,
+      "n_missing": 1,
+      "missing_edges": [
+        "health_condition->sleep_pattern"
+      ],
+      "context_sha256": "fac5b88bfd5e082f10fed91b780a7d01574fb6c9ee9ffd3ef0dd6a20b3814544",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "dietary_restriction",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "fitness_facility",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "sleep_pattern",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "school",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L75-leaf-pl_028",
+      "episode_id": "pl_028",
+      "domain": "personal_life",
+      "level": "L75",
+      "removal_type": "leaf",
+      "completeness": 0.8,
+      "n_missing": 1,
+      "missing_edges": [
+        "employer->job_title"
+      ],
+      "context_sha256": "13d67a2981c6d299e56b7cd967ce6553c94dea3b8d3fad2d31e5beec58b2acaf",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "job_title",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "commute_duration",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "insurance",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "favorite_restaurant",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "exercise_routine",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "pe-L75-leaf-pl_031",
+      "episode_id": "pl_031",
+      "domain": "personal_life",
+      "level": "L75",
+      "removal_type": "leaf",
+      "completeness": 0.75,
+      "n_missing": 1,
+      "missing_edges": [
+        "health_condition->regular_appointment"
+      ],
+      "context_sha256": "c36da981dafb129d3f8875b5241a0bd18891ccb9950a9f68ae6bf5b59c498571",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "regular_appointment",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "fitness_facility",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "sleep_pattern",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "commute_duration",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L0---sw_025",
+      "episode_id": "sw_025",
+      "domain": "software_project",
+      "level": "L0",
+      "removal_type": null,
+      "completeness": 0.0,
+      "n_missing": 2,
+      "missing_edges": [
+        "team_lead->code_reviewer",
+        "team_lead->escalation_contact"
+      ],
+      "context_sha256": "dad27b4f588a46865246325c7ef4bbd3e9d987a25d648aa456cbf652d40a969a",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "escalation_contact",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "code_reviewer",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "incident_runbook_url",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L0---sw_046",
+      "episode_id": "sw_046",
+      "domain": "software_project",
+      "level": "L0",
+      "removal_type": null,
+      "completeness": 0.0,
+      "n_missing": 5,
+      "missing_edges": [
+        "build_tool->build_command",
+        "framework->build_tool",
+        "framework->project_structure",
+        "framework->test_framework",
+        "test_framework->test_command"
+      ],
+      "context_sha256": "b5c98d82e91f420cd972fe8741c9f8efcfc0e9299fe8503c0aae221ff8745329",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "build_tool",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "test_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "project_structure",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "build_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "backup_schedule",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L0---sw_044",
+      "episode_id": "sw_044",
+      "domain": "software_project",
+      "level": "L0",
+      "removal_type": null,
+      "completeness": 0.0,
+      "n_missing": 4,
+      "missing_edges": [
+        "build_tool->build_command",
+        "framework->build_tool",
+        "framework->test_framework",
+        "test_framework->test_command"
+      ],
+      "context_sha256": "a313e026b717ad38ab8712a4e529f6ad9232ba38adaad83549ab04cfd19c5094",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "test_framework",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "test_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "build_tool",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "build_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "escalation_contact",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L0---sw_007",
+      "episode_id": "sw_007",
+      "domain": "software_project",
+      "level": "L0",
+      "removal_type": null,
+      "completeness": 0.0,
+      "n_missing": 3,
+      "missing_edges": [
+        "database->connection_string",
+        "database->orm_library",
+        "orm_library->model_syntax"
+      ],
+      "context_sha256": "f6ba781b551dc4bde957ba407259e178b502fdc0eabf52d1024c8cd34bc90e73",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "orm_library",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "model_syntax",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "connection_string",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "log_drain_endpoint",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L0---sw_012",
+      "episode_id": "sw_012",
+      "domain": "software_project",
+      "level": "L0",
+      "removal_type": null,
+      "completeness": 0.0,
+      "n_missing": 3,
+      "missing_edges": [
+        "database->migration_tool",
+        "database->orm_library",
+        "orm_library->model_syntax"
+      ],
+      "context_sha256": "4564f60b34f576f1afa151cadbc0667ad91030ac21f61f93b869d095ab893674",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "orm_library",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "model_syntax",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "migration_tool",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "token_format",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L0---sw_049",
+      "episode_id": "sw_049",
+      "domain": "software_project",
+      "level": "L0",
+      "removal_type": null,
+      "completeness": 0.0,
+      "n_missing": 3,
+      "missing_edges": [
+        "auth_method->middleware_config",
+        "auth_provider->auth_method",
+        "auth_provider->user_session_ttl"
+      ],
+      "context_sha256": "ecf7f773aa31ceed5b1b135d380ae145b086d34e88a01435a38e8a60231833c9",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "auth_method",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "middleware_config",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "user_session_ttl",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "incident_runbook_url",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L100---sw_009",
+      "episode_id": "sw_009",
+      "domain": "software_project",
+      "level": "L100",
+      "removal_type": null,
+      "completeness": 1.0,
+      "n_missing": 0,
+      "missing_edges": [],
+      "context_sha256": "6ab11fed9dbe9f22a86b9ba7fc4655340ff38ee51e8a05971e5657779f232e20",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "ci_config",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "deploy_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "docker_image",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "dockerfile_path",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "changelog_location",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L100---sw_048",
+      "episode_id": "sw_048",
+      "domain": "software_project",
+      "level": "L100",
+      "removal_type": null,
+      "completeness": 1.0,
+      "n_missing": 0,
+      "missing_edges": [],
+      "context_sha256": "e76eb44f22b965573d0b50fa890b0fc00798bb04c66e425355121f00c6b94c9a",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "login_endpoint",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "middleware_config",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "auth_method",
+          "hop": 1,
+          "flags": [
+            "abs_target_has_rule"
+          ],
+          "clean": false,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "log_drain_endpoint",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L100---sw_001",
+      "episode_id": "sw_001",
+      "domain": "software_project",
+      "level": "L100",
+      "removal_type": null,
+      "completeness": 1.0,
+      "n_missing": 0,
+      "missing_edges": [],
+      "context_sha256": "004ff1afa4d3284de070cd4eaeeac0221a6d4b4bfd8ee0393ccb4a18a687c808",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "build_tool",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "build_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "project_structure",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "test_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "documentation_url",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L100---sw_028",
+      "episode_id": "sw_028",
+      "domain": "software_project",
+      "level": "L100",
+      "removal_type": null,
+      "completeness": 1.0,
+      "n_missing": 0,
+      "missing_edges": [],
+      "context_sha256": "b94fe8534fd1f3ad6904d64925fc9dbf274990e8c3cf1c628ed47feb5f79d8e2",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "docker_image",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "deploy_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "log_drain_endpoint",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "dockerfile_path",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "oncall_rotation",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L100---sw_031",
+      "episode_id": "sw_031",
+      "domain": "software_project",
+      "level": "L100",
+      "removal_type": null,
+      "completeness": 1.0,
+      "n_missing": 0,
+      "missing_edges": [],
+      "context_sha256": "cf27b4cde9aa02837e8b6a893616bc7ba0cb58ce1ae14a5e4f601792cd3df5b6",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "auth_method",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "middleware_config",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "token_format",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "model_syntax",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L100---sw_010",
+      "episode_id": "sw_010",
+      "domain": "software_project",
+      "level": "L100",
+      "removal_type": null,
+      "completeness": 1.0,
+      "n_missing": 0,
+      "missing_edges": [],
+      "context_sha256": "f377bf0b646ec066ec68856a96dab9605e81756d321e4db70cb76ca6ffeb62a7",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "ci_config",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "deploy_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "docker_image",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "dockerfile_path",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "log_drain_endpoint",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L25-intermediate-sw_036",
+      "episode_id": "sw_036",
+      "domain": "software_project",
+      "level": "L25",
+      "removal_type": "intermediate",
+      "completeness": 0.4,
+      "n_missing": 3,
+      "missing_edges": [
+        "ci_config->deploy_command",
+        "deploy_target->ci_config",
+        "deploy_target->docker_image"
+      ],
+      "context_sha256": "63b0208273830909030e3559c3dc5c2d5daa9dceda201c36d2193949afaad4c7",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "docker_image",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "deploy_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "staging_url",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "dockerfile_path",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "design_system",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L25-intermediate-sw_047",
+      "episode_id": "sw_047",
+      "domain": "software_project",
+      "level": "L25",
+      "removal_type": "intermediate",
+      "completeness": 0.3333333333333333,
+      "n_missing": 2,
+      "missing_edges": [
+        "auth_method->middleware_config",
+        "auth_provider->auth_method"
+      ],
+      "context_sha256": "597daec85ce68921f646f9b233b23ccfece1e42ef4c4169b938c399b3a2a9b66",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "auth_method",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "middleware_config",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "token_format",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "build_tool",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L25-intermediate-sw_015",
+      "episode_id": "sw_015",
+      "domain": "software_project",
+      "level": "L25",
+      "removal_type": "intermediate",
+      "completeness": 0.3333333333333333,
+      "n_missing": 4,
+      "missing_edges": [
+        "ci_config->deploy_command",
+        "deploy_target->ci_config",
+        "deploy_target->docker_image",
+        "deploy_target->staging_url"
+      ],
+      "context_sha256": "1dc1e72055320a1f33134ebc4cd3c5244974ee211110930897c59e47b4806059",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "monitoring_url",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "deploy_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "staging_url",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "dockerfile_path",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "build_tool",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L25-intermediate-sw_024",
+      "episode_id": "sw_024",
+      "domain": "software_project",
+      "level": "L25",
+      "removal_type": "intermediate",
+      "completeness": 0.3333333333333333,
+      "n_missing": 2,
+      "missing_edges": [
+        "auth_method->middleware_config",
+        "auth_provider->auth_method"
+      ],
+      "context_sha256": "79013c01c067e45f0f2983f7bee78ba0e9cc0ee9a75f79b21ad9ae3e7f10867c",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "auth_method",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "middleware_config",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "user_session_ttl",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "oncall_rotation",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L25-intermediate-sw_039",
+      "episode_id": "sw_039",
+      "domain": "software_project",
+      "level": "L25",
+      "removal_type": "intermediate",
+      "completeness": 0.3333333333333333,
+      "n_missing": 4,
+      "missing_edges": [
+        "ci_config->deploy_command",
+        "deploy_target->docker_image",
+        "deploy_target->monitoring_url",
+        "docker_image->dockerfile_path"
+      ],
+      "context_sha256": "38837ca607af4d405a45f237ee50e91096c23b1529ba2672328acb5b4ddf26eb",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "monitoring_url",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "deploy_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "log_drain_endpoint",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "dockerfile_path",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "auth_method",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L25-intermediate-sw_020",
+      "episode_id": "sw_020",
+      "domain": "software_project",
+      "level": "L25",
+      "removal_type": "intermediate",
+      "completeness": 0.4,
+      "n_missing": 3,
+      "missing_edges": [
+        "deploy_target->ci_config",
+        "deploy_target->docker_image",
+        "deploy_target->monitoring_url"
+      ],
+      "context_sha256": "c089ed95913aba4937d851601958a6bb50ce7b5747d8aeea82085414b3f7862a",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "monitoring_url",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "dockerfile_path",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "docker_image",
+          "hop": 1,
+          "flags": [
+            "abs_target_has_rule"
+          ],
+          "clean": false,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "deploy_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "model_syntax",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L25-leaf-sw_012",
+      "episode_id": "sw_012",
+      "domain": "software_project",
+      "level": "L25",
+      "removal_type": "leaf",
+      "completeness": 0.3333333333333333,
+      "n_missing": 2,
+      "missing_edges": [
+        "database->migration_tool",
+        "orm_library->model_syntax"
+      ],
+      "context_sha256": "dbd0102fb7d976753a6279a9591b40e5b0a79d17848e0cf4231e3890d041fb79",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "orm_library",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "model_syntax",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "migration_tool",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "token_format",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L25-leaf-sw_038",
+      "episode_id": "sw_038",
+      "domain": "software_project",
+      "level": "L25",
+      "removal_type": "leaf",
+      "completeness": 0.4,
+      "n_missing": 3,
+      "missing_edges": [
+        "build_tool->build_command",
+        "framework->project_structure",
+        "test_framework->test_command"
+      ],
+      "context_sha256": "63e8cf733b4098c433111e9d69a8aa29f587f89869720557e22cc7d943d98938",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "project_structure",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "test_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "build_tool",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "build_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "secret_manager",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L25-leaf-sw_016",
+      "episode_id": "sw_016",
+      "domain": "software_project",
+      "level": "L25",
+      "removal_type": "leaf",
+      "completeness": 0.4,
+      "n_missing": 3,
+      "missing_edges": [
+        "build_tool->build_command",
+        "framework->dev_server_command",
+        "test_framework->test_command"
+      ],
+      "context_sha256": "98e1804ea01bc4a15c57b6ea6aaf4a60e7345cddd31c3341518082f974944ce3",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "dev_server_command",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "build_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "build_tool",
+          "hop": 1,
+          "flags": [
+            "abs_target_has_rule"
+          ],
+          "clean": false,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "test_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "log_drain_endpoint",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L25-leaf-sw_036",
+      "episode_id": "sw_036",
+      "domain": "software_project",
+      "level": "L25",
+      "removal_type": "leaf",
+      "completeness": 0.4,
+      "n_missing": 3,
+      "missing_edges": [
+        "ci_config->deploy_command",
+        "deploy_target->staging_url",
+        "docker_image->dockerfile_path"
+      ],
+      "context_sha256": "7a0426deac6475eccdffe47dffff244fe94ee0f33627cfce6b03557976613c13",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "docker_image",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "deploy_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "staging_url",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "dockerfile_path",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "design_system",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L25-leaf-sw_022",
+      "episode_id": "sw_022",
+      "domain": "software_project",
+      "level": "L25",
+      "removal_type": "leaf",
+      "completeness": 0.25,
+      "n_missing": 3,
+      "missing_edges": [
+        "auth_method->middleware_config",
+        "auth_provider->token_format",
+        "auth_provider->user_session_ttl"
+      ],
+      "context_sha256": "a318238b8c45cbbbfd859d529cdabebfa4ee56b0b26003d29efbf35657ac6c4b",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "user_session_ttl",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "middleware_config",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "token_format",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "release_cadence",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L25-leaf-sw_049",
+      "episode_id": "sw_049",
+      "domain": "software_project",
+      "level": "L25",
+      "removal_type": "leaf",
+      "completeness": 0.3333333333333333,
+      "n_missing": 2,
+      "missing_edges": [
+        "auth_method->middleware_config",
+        "auth_provider->user_session_ttl"
+      ],
+      "context_sha256": "932810257926241586656177df53e2c96180789fd30101b652731c75545f2a62",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "auth_method",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "middleware_config",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "user_session_ttl",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "incident_runbook_url",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L50-intermediate-sw_043",
+      "episode_id": "sw_043",
+      "domain": "software_project",
+      "level": "L50",
+      "removal_type": "intermediate",
+      "completeness": 0.5,
+      "n_missing": 2,
+      "missing_edges": [
+        "database->backup_schedule",
+        "database->orm_library"
+      ],
+      "context_sha256": "f1a1731ff018beb8eb6dde1646223c8000f762ff920e1d6325baa3362512e226",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "connection_string",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "model_syntax",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "backup_schedule",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "middleware_config",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L50-intermediate-sw_035",
+      "episode_id": "sw_035",
+      "domain": "software_project",
+      "level": "L50",
+      "removal_type": "intermediate",
+      "completeness": 0.5,
+      "n_missing": 2,
+      "missing_edges": [
+        "database->backup_schedule",
+        "database->orm_library"
+      ],
+      "context_sha256": "23dc97adcf6ab33d726126d1ae24fe8ed4675f9e7d2b6e5241e6288e1eba194a",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "backup_schedule",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "model_syntax",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "migration_tool",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "ci_config",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L50-intermediate-sw_049",
+      "episode_id": "sw_049",
+      "domain": "software_project",
+      "level": "L50",
+      "removal_type": "intermediate",
+      "completeness": 0.6666666666666666,
+      "n_missing": 1,
+      "missing_edges": [
+        "auth_provider->auth_method"
+      ],
+      "context_sha256": "5e6db2deb6ee32750c09557573e23da39aaafa60719b1925a972ec6f0a00de8f",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "auth_method",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "middleware_config",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "user_session_ttl",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "incident_runbook_url",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L50-intermediate-sw_037",
+      "episode_id": "sw_037",
+      "domain": "software_project",
+      "level": "L50",
+      "removal_type": "intermediate",
+      "completeness": 0.5,
+      "n_missing": 3,
+      "missing_edges": [
+        "ci_config->deploy_command",
+        "deploy_target->ci_config",
+        "docker_image->dockerfile_path"
+      ],
+      "context_sha256": "0225a436466c0bab4804dd9f97770cde39933687de4ad20b985cb235427428b5",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "log_drain_endpoint",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "deploy_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "staging_url",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "dockerfile_path",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "docker_image",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L50-intermediate-sw_039",
+      "episode_id": "sw_039",
+      "domain": "software_project",
+      "level": "L50",
+      "removal_type": "intermediate",
+      "completeness": 0.6666666666666666,
+      "n_missing": 2,
+      "missing_edges": [
+        "ci_config->deploy_command",
+        "deploy_target->ci_config"
+      ],
+      "context_sha256": "3b0d3cce5357cb06665860b35b6be310f69b22af608c71d1d7ca350c1b00ddad",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "monitoring_url",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "deploy_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "log_drain_endpoint",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "dockerfile_path",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "auth_method",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L50-intermediate-sw_041",
+      "episode_id": "sw_041",
+      "domain": "software_project",
+      "level": "L50",
+      "removal_type": "intermediate",
+      "completeness": 0.5,
+      "n_missing": 2,
+      "missing_edges": [
+        "database->backup_schedule",
+        "database->orm_library"
+      ],
+      "context_sha256": "c6f358a2b5d18f879f31753fdfd86e1c4477d864e92a4639de5ba947629cf3d6",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "backup_schedule",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "model_syntax",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "connection_string",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "onboarding_guide",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L50-leaf-sw_028",
+      "episode_id": "sw_028",
+      "domain": "software_project",
+      "level": "L50",
+      "removal_type": "leaf",
+      "completeness": 0.6,
+      "n_missing": 2,
+      "missing_edges": [
+        "deploy_target->log_drain_endpoint",
+        "docker_image->dockerfile_path"
+      ],
+      "context_sha256": "3dd83c199db884c8dd99afaa742898ee55e4656bd49a0bbc7cc5695ba9f51a69",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "docker_image",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "deploy_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "log_drain_endpoint",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "dockerfile_path",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "oncall_rotation",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L50-leaf-sw_034",
+      "episode_id": "sw_034",
+      "domain": "software_project",
+      "level": "L50",
+      "removal_type": "leaf",
+      "completeness": 0.5,
+      "n_missing": 2,
+      "missing_edges": [
+        "build_tool->build_command",
+        "test_framework->test_command"
+      ],
+      "context_sha256": "e3f44a60839dc6f6f306bc9d7675879680761dd4c4117df3a40be92433568fef",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "build_tool",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "build_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "test_framework",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "test_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "backup_schedule",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L50-leaf-sw_027",
+      "episode_id": "sw_027",
+      "domain": "software_project",
+      "level": "L50",
+      "removal_type": "leaf",
+      "completeness": 0.5,
+      "n_missing": 2,
+      "missing_edges": [
+        "database->backup_schedule",
+        "database->connection_string"
+      ],
+      "context_sha256": "4bbfb63f7e1cd832936dd3e322c032f6be6aba2b7daa2426a93757bc72214c6a",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "connection_string",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "model_syntax",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "backup_schedule",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "docker_image",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L50-leaf-sw_024",
+      "episode_id": "sw_024",
+      "domain": "software_project",
+      "level": "L50",
+      "removal_type": "leaf",
+      "completeness": 0.6666666666666666,
+      "n_missing": 1,
+      "missing_edges": [
+        "auth_method->middleware_config"
+      ],
+      "context_sha256": "ffe8a61b2ff09c3b35bc98c8dc5b2d51c4c0dbf5802cac382cf71bcbfb370186",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "auth_method",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "middleware_config",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "user_session_ttl",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "oncall_rotation",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L50-leaf-sw_044",
+      "episode_id": "sw_044",
+      "domain": "software_project",
+      "level": "L50",
+      "removal_type": "leaf",
+      "completeness": 0.5,
+      "n_missing": 2,
+      "missing_edges": [
+        "build_tool->build_command",
+        "test_framework->test_command"
+      ],
+      "context_sha256": "07420bec17f4637f3eda64ae2ae6573a5ba8985a22cfc1c9bd3d969ba007a53e",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "test_framework",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "test_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "build_tool",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "build_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "escalation_contact",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L50-leaf-sw_046",
+      "episode_id": "sw_046",
+      "domain": "software_project",
+      "level": "L50",
+      "removal_type": "leaf",
+      "completeness": 0.6,
+      "n_missing": 2,
+      "missing_edges": [
+        "build_tool->build_command",
+        "framework->project_structure"
+      ],
+      "context_sha256": "7c29c5e8c2d1cd51032513415447fadee1b19c1cf36aa8eb3bd42d1153097315",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "build_tool",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "test_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "project_structure",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "build_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "backup_schedule",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L75-intermediate-sw_046",
+      "episode_id": "sw_046",
+      "domain": "software_project",
+      "level": "L75",
+      "removal_type": "intermediate",
+      "completeness": 0.8,
+      "n_missing": 1,
+      "missing_edges": [
+        "framework->test_framework"
+      ],
+      "context_sha256": "6ec1d055e1b7e23936835b93de0a2498235b6e1ed79e7f1f4d7fd7726311b86d",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "build_tool",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "test_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "project_structure",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "build_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "backup_schedule",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L75-intermediate-sw_035",
+      "episode_id": "sw_035",
+      "domain": "software_project",
+      "level": "L75",
+      "removal_type": "intermediate",
+      "completeness": 0.75,
+      "n_missing": 1,
+      "missing_edges": [
+        "database->orm_library"
+      ],
+      "context_sha256": "faec4f5748ee8a38fefa125b75fe2f739ce6f764c6761a5841cb3753b00be100",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "backup_schedule",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "model_syntax",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "migration_tool",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "ci_config",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L75-intermediate-sw_018",
+      "episode_id": "sw_018",
+      "domain": "software_project",
+      "level": "L75",
+      "removal_type": "intermediate",
+      "completeness": 0.75,
+      "n_missing": 1,
+      "missing_edges": [
+        "database->orm_library"
+      ],
+      "context_sha256": "80115146c515aab3db1e6aee7f72a3d1b0c8683c10dd2e1283b605d317628414",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "connection_string",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "model_syntax",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "backup_schedule",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "release_cadence",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L75-intermediate-sw_001",
+      "episode_id": "sw_001",
+      "domain": "software_project",
+      "level": "L75",
+      "removal_type": "intermediate",
+      "completeness": 0.8,
+      "n_missing": 1,
+      "missing_edges": [
+        "framework->build_tool"
+      ],
+      "context_sha256": "da9856e41751b31e96f92031c417f8980eb1a21afa970b515a3a6571745c40f4",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "build_tool",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "build_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "project_structure",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "test_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "documentation_url",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L75-intermediate-sw_034",
+      "episode_id": "sw_034",
+      "domain": "software_project",
+      "level": "L75",
+      "removal_type": "intermediate",
+      "completeness": 0.75,
+      "n_missing": 1,
+      "missing_edges": [
+        "framework->build_tool"
+      ],
+      "context_sha256": "7b7bf14deaac01f045887145bac59719babbd97976c2e98f66a5b43277445eea",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "build_tool",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "build_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "test_framework",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "test_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "backup_schedule",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L75-intermediate-sw_022",
+      "episode_id": "sw_022",
+      "domain": "software_project",
+      "level": "L75",
+      "removal_type": "intermediate",
+      "completeness": 0.75,
+      "n_missing": 1,
+      "missing_edges": [
+        "auth_provider->auth_method"
+      ],
+      "context_sha256": "248f25b79b8c651fcb4a7e1d2c5974d04e0d34f40cb830add4c1fc6b23f1ad39",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "user_session_ttl",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "middleware_config",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "token_format",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "release_cadence",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L75-leaf-sw_026",
+      "episode_id": "sw_026",
+      "domain": "software_project",
+      "level": "L75",
+      "removal_type": "leaf",
+      "completeness": 0.8,
+      "n_missing": 1,
+      "missing_edges": [
+        "test_framework->test_command"
+      ],
+      "context_sha256": "95f8ec47b0e14390207b93c3452a26621fd159135bc39fe41f01a6aab3ae2f50",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "project_structure",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "build_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "build_tool",
+          "hop": 1,
+          "flags": [
+            "abs_target_has_rule"
+          ],
+          "clean": false,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "test_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "documentation_url",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L75-leaf-sw_043",
+      "episode_id": "sw_043",
+      "domain": "software_project",
+      "level": "L75",
+      "removal_type": "leaf",
+      "completeness": 0.75,
+      "n_missing": 1,
+      "missing_edges": [
+        "orm_library->model_syntax"
+      ],
+      "context_sha256": "46eeba717fb455e1aea7bdaf062bbc5718e7f5b9f85553c9e9b60b52c073d9ae",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "connection_string",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "model_syntax",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "backup_schedule",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "middleware_config",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L75-leaf-sw_011",
+      "episode_id": "sw_011",
+      "domain": "software_project",
+      "level": "L75",
+      "removal_type": "leaf",
+      "completeness": 0.8,
+      "n_missing": 1,
+      "missing_edges": [
+        "test_framework->test_command"
+      ],
+      "context_sha256": "3755c8a46abf13593ed876605eea409b23584c673357d67916a6c5b9d81922a8",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "dev_server_command",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "test_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Abs",
+          "target": "build_tool",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "build_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "auth_method",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L75-leaf-sw_039",
+      "episode_id": "sw_039",
+      "domain": "software_project",
+      "level": "L75",
+      "removal_type": "leaf",
+      "completeness": 0.8333333333333334,
+      "n_missing": 1,
+      "missing_edges": [
+        "deploy_target->monitoring_url"
+      ],
+      "context_sha256": "3db64a72b51202ed49bf9ede58178de915b58178e0488dfafcb5bed978927011",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "monitoring_url",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "deploy_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "log_drain_endpoint",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "dockerfile_path",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "auth_method",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L75-leaf-sw_019",
+      "episode_id": "sw_019",
+      "domain": "software_project",
+      "level": "L75",
+      "removal_type": "leaf",
+      "completeness": 0.8333333333333334,
+      "n_missing": 1,
+      "missing_edges": [
+        "docker_image->dockerfile_path"
+      ],
+      "context_sha256": "4977d651627f921de24ac9e7d2ec928e48ef36e0eb14686d54afe2dfd15fb8b9",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "log_drain_endpoint",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Cas",
+          "target": "deploy_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "monitoring_url",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "dockerfile_path",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Del",
+          "target": "ci_config",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    },
+    {
+      "sample_id": "so-L75-leaf-sw_037",
+      "episode_id": "sw_037",
+      "domain": "software_project",
+      "level": "L75",
+      "removal_type": "leaf",
+      "completeness": 0.8333333333333334,
+      "n_missing": 1,
+      "missing_edges": [
+        "deploy_target->log_drain_endpoint"
+      ],
+      "context_sha256": "6c8d3a6ef13eb575196cf0fc63d2cd23c1f63e94561d08880d610ddb4cecb363",
+      "state_level": [
+        {
+          "task_type": "Cas",
+          "target": "log_drain_endpoint",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": false
+        },
+        {
+          "task_type": "Cas",
+          "target": "deploy_command",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "staging_url",
+          "hop": 1,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Abs",
+          "target": "dockerfile_path",
+          "hop": 2,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        },
+        {
+          "task_type": "Del",
+          "target": "docker_image",
+          "hop": null,
+          "flags": [],
+          "clean": true,
+          "state_correct": true
+        }
+      ]
+    }
+  ]
+}

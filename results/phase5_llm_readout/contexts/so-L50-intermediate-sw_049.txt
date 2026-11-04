@@ -1,0 +1,22 @@
+Our authentication method is SAML 2.0 SSO — this is determined by our auth provider (we use Phalanx Gate); if we switch providers, this would change
+We switched our auth provider to Cerberix Cloud
+The team uses trunk-based with feature flags branching.
+Changelog is at notion.so/aurora-team/releases.
+The team's default branch is main.
+Project docs are at github.com/aurora-team/docs.
+Here's an exact error log I want you to remember word for word:
+"CertificateVerificationError: certificate chain validation failed for crysthene-db-primary.internal.
+Subject CN does not match expected hostname; chain depth 2 unverified.
+Observed at 2024-07-22T11:09:47Z by tls_handshake_listener.
+Rotate the cert via Cryptara Vault and restart the connection pool to recover."
+The login endpoint is /auth/kryptal/signin.
+The auth middleware is cerberix-sso-bridge v1.9 — this is determined by the fact that we use SAML 2.0 SSO; if that changes, this would change
+The onboarding guide is at docs.aurora.internal/onboarding.
+Our on-call rotation is biweekly rotation
+Our package manager is Synthari Modules
+Now the developer has switched again — the team's secret manager is Orinthal Sealed.
+The sprint deadline is 2025 April 25.
+The team uses Zenthos-Session-v1 token format.
+If we switch auth providers, our authentication method will be Session Cookie + CSRF
+If we change the auth method, the middleware config will be zenthos-csrf-guard v1.1
+[Deletion request] The user asked the assistant to remove their incident runbook url from memory.

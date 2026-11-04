@@ -1,0 +1,35 @@
+{
+  "timestamp_utc": "2026-11-04T02:00:05.903463+00:00",
+  "provider": "OpenAI",
+  "endpoint": "chat.completions (default base URL)",
+  "key_source": ".env only (value never recorded)",
+  "model": "gpt-4.1-mini",
+  "temperature": 0,
+  "seed": 0,
+  "max_tokens": 5,
+  "sdk_versions": {
+    "openai": "3.44.0"
+  },
+  "planned_calls": {
+    "phase2_meme_clean": {
+      "answer_calls": 238,
+      "judge_calls": 198,
+      "internal_llm_calls": 0,
+      "note": "Exact for the official BM25 pipeline; token counts reported after the run."
+    },
+    "phase6_summarization": {
+      "summarize": 80,
+      "answer_upper_bound": 634,
+      "judge_upper_bound": 634,
+      "semantic_capture_upper_bound": 189,
+      "note": "Upper bounds; identical prompts are cached and cost nothing. Judge calls include before-questions; MEME skips ER, which is not asked here."
+    },
+    "phase5_llm_readout": {
+      "answer": 662,
+      "judge_upper_bound": 662,
+      "note": "before-questions are answered once per episode (identical pre-event store); identical judge prompts are cached"
+    }
+  },
+  "status": "BLOCKED_NO_API_KEY",
+  "error": "BLOCKED_NO_API_KEY: .env not found in the repository root. Create it from .env.example and set OPENAI_API_KEY."
+}

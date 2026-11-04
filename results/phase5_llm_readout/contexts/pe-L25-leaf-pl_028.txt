@@ -1,0 +1,22 @@
+The user is part of a hiking club.
+My commute is about 10 min — this depends on where our office is in Luminara Flats; if that changes, the distance would change
+The user takes the subway and bus transfer to work.
+I just accepted a new position at Quenlix Group
+My favorite restaurant is Velmara Taqueria — this depends on where our office is in Luminara Flats; if I move, this would change
+The user goes to Zorathel Peak Gym for workouts.
+The user's hobby is gardening.
+My job title is staff engineer — this is through my employer (I work at Caeltura Systems); if my employer changes, this would change
+My life philosophy goes like this — please remember it word for word: "Most people never run far enough on their first wind to find out they've got a second. Give your dreams all you've got and you'll be amazed at the energy that comes out of you."
+My current media is Xelvari Dawn (book)
+The user's partner's name is Jessica.
+I'm planning a big purchase — camera
+The user plays basketball.
+Now the user has switched again — they are subscribed to Pyrethon Plus.
+The user has a concert coming up.
+If I change my employer, my office will be in Tesswick Bay
+The user is currently working on a data pipeline build.
+The user's work hours are 9-to-5 fixed.
+If I change my employer, my job title will be designer
+If my work location changes, my commute will be around 20 min
+[Deletion request] The user asked the assistant to remove their exercise routine from memory.
+[Recomputed] work location: Tesswick Bay

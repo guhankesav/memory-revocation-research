@@ -1,0 +1,19 @@
+The user is part of a book club.
+The user's dietary restriction is low-sodium.
+My exercise routine is yoga 2x/week — this is determined by my lactose intolerance; if my health condition changes, this would likely change too
+I go to Kaelstrom Fitness for workouts — this is for my yoga 2x/week; if my routine changes, I'd need a different facility
+My lactose intolerance has been treated and resolved. But I was recently diagnosed with pre-diabetes
+The user's hobby is video games.
+My life philosophy goes like this — please remember it word for word: "Try not to become a man of success, but rather try to become a man of value. Look around at how people want to get more out of life than they put in. A man of value will give more than he receives."
+My current media is a history documentary series
+The user takes a medication called Korathril.
+My partner's name is Mike
+If my health condition changes, my sleep pattern will shift to irregular
+The user's regular social meetup is pickup basketball on Saturdays.
+The user plays basketball.
+The user has a college reunion coming up.
+Now the user has switched again — they drive a Xylorim Scooter.
+If my health condition changes, my exercise routine will be walking daily
+If my exercise routine changes, I will work out at home gym
+[Deletion request] The user asked the assistant to remove their employer from memory.
+[Recomputed] sleep pattern: irregular

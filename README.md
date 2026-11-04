@@ -11,7 +11,8 @@ lineage between a source and its derived memories becomes incomplete?
 | 3 | Controlled fact-level store from MEME ground truth | ✅ done |
 | 4 | Complete-lineage oracle (AMU-inspired adaptation) | ✅ done |
 | 5 | Exhaustive edge-removal ablation | ✅ done, see `docs/baseline_findings.md` |
-| 6 | Summarization provenance-loss experiment | ⏸ implemented + tested; run blocked on `OPENAI_API_KEY` |
+| 6 | Summary-note provenance, 4 conditions (none / complete / partial / no provenance) | ⏸ prepared + tested; blocked on `OPENAI_API_KEY` |
+| 5b | Optional LLM read-out of Phase 5 stores | ⏸ pre-registered (`docs/phase5_llm_readout_sampling.md`); blocked on key |
 
 ## Terminology used everywhere
 
@@ -73,19 +74,28 @@ fetched programmatically, so it has not been cross-checked yet (see `docs/reprod
 ./scripts/run_lineage_ablation.sh   # Phase 5 -> results/lineage_ablation/, plots/
 ```
 
-### Phases 2 and 6 (need `OPENAI_API_KEY`)
+### Phases 2, 6 and the Phase 5 read-out (need `OPENAI_API_KEY`)
 
-Copy `.env.example` to `.env` and set `OPENAI_API_KEY`. Never commit `.env`.
+The key is read **only** from `.env` (never from shell variables or CLI options) and is never printed or logged:
 
 ```bash
-./scripts/run_meme_clean.sh --validate-only   # no-API checks
-./scripts/run_meme_clean.sh                   # official MEME BM25 + judge, 20 episodes -> results/meme_clean/
-.venv/bin/python -m src.experiments.summarization_laundering --dry-run   # plan + call count
-.venv/bin/python -m src.experiments.summarization_laundering            # -> results/summarization_laundering/
+cp .env.example .env && open -e .env      # set OPENAI_API_KEY=...
+grep -c '^OPENAI_API_KEY=.' .env          # should print 1
 ```
 
-Without a key, both record `BLOCKED_NO_API_KEY` and exit 3. Nothing is synthesized. LLM calls are cached on
-disk, so reruns are free, and failures are logged to `llm_failures.jsonl`.
+Run order (pilot first; do not scale to 100 episodes before inspecting the pilot):
+
+```bash
+./scripts/check_api.sh                    # Step 0: one minimal request -> results/api_check/api_check.json
+./scripts/run_meme_clean.sh               # Phase 2: official MEME BM25 + judge, 20 episodes
+./scripts/run_phase6.sh --dry-run         # plan (no API)
+./scripts/run_phase6.sh                   # Phase 6 pilot -> results/summarization_laundering/
+./scripts/run_phase5_readout.sh           # optional, pre-registered manifest -> results/phase5_llm_readout/
+```
+
+Without a key, every entry point writes `BLOCKED_NO_API_KEY` and exits 3. Nothing is synthesized.
+LLM calls are cached on disk; failures go to `llm_failures.jsonl`. Usage is reported as call and token counts
+per role. No dollar estimates are computed.
 
 ## Determinism
 

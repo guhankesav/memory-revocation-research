@@ -1,0 +1,9 @@
+{
+  "status": "BLOCKED_NO_API_KEY",
+  "error": "BLOCKED_NO_API_KEY: .env not found in the repository root. Create it from .env.example and set OPENAI_API_KEY.",
+  "planned_calls": {
+    "answer": 662,
+    "judge_upper_bound": 662,
+    "note": "before-questions are answered once per episode (identical pre-event store); identical judge prompts are cached"
+  }
+}

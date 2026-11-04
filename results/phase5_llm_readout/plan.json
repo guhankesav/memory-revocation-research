@@ -1,0 +1,7 @@
+{
+  "planned_calls": {
+    "answer": 662,
+    "judge_upper_bound": 662,
+    "note": "before-questions are answered once per episode (identical pre-event store); identical judge prompts are cached"
+  }
+}

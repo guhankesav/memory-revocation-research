@@ -1,0 +1,19 @@
+The user is part of a running club.
+The user's dietary restriction is low-sodium.
+My exercise routine is walking daily — this is determined by my high blood pressure; if my health condition changes, this would likely change too
+I go to Velthari Studio for workouts — this is for my walking daily; if my routine changes, I'd need a different facility
+My high blood pressure has been treated and resolved. But I was recently diagnosed with herniated disc
+The user's hobby is knitting.
+My life philosophy goes like this — please remember it word for word: "The only way to do great work is to love what you do. If you haven't found it yet, keep looking. Don't settle. As with all matters of the heart, you'll know when you find it."
+My current media is Xelvari Dawn (book)
+The user takes a medication called Thrynexol.
+The user's partner's name is Taylor.
+The user's regular appointment is with a dermatologist monthly.
+If my health condition changes, my sleep pattern will shift to 1am-9am
+The user plays basketball.
+Now the user has switched again — they are subscribed to a meal kit (Kelvimeal).
+I have company offsite coming up
+If my health condition changes, my exercise routine will be yoga 2x/week
+If my exercise routine changes, I will work out at Thandrel YMCA
+[Deletion request] The user asked the assistant to remove their social gathering from memory.
+[Recomputed] sleep pattern: 1am-9am

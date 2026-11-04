@@ -1,0 +1,24 @@
+The build command is zelthra pack --minify — this is determined by the fact that we use Zelthra Pack; if that changes, this would change
+Our build tool is Zelthra Pack — this is determined by which framework we use (we use Dravex); if we switch frameworks, this would change
+Changelog is at docs.aurora.internal/changelog.
+The team's code review policy is 2 approvals required.
+The team's default branch is production.
+The team's design system is Quenthar Design v1.
+To run the dev server, use quenthar start --watch.
+Here's an exact error log I want you to remember word for word:
+"CertificateVerificationError: certificate chain validation failed for crysthene-db-primary.internal.
+Subject CN does not match expected hostname; chain depth 2 unverified.
+Observed at 2024-07-22T11:09:47Z by tls_handshake_listener.
+Rotate the cert via Cryptara Vault and restart the connection pool to recover."
+We just migrated to a new framework, Korvel
+Now the developer has switched again — the team's package manager is Synthari Modules.
+The project follows a workspace with /services and /common.
+The team's secret manager is Sigilix Manager.
+Our team channel is #aurora-core
+Our standup format is Monday/Thursday sync, async rest
+The test command is quorix spec --run all — this is determined by the fact that we use Quorix Spec; if that changes, this would change
+The team's test coverage target is 80% minimum overall.
+We use Quorix Spec for testing — this is determined by which framework we use (we use Dravex); if we switch frameworks, this would change
+If we switch frameworks, our test framework will be Pyronis Check
+If we change the test framework, the test command will be pyronis check --snapshot
+[Deletion request] The user asked the assistant to remove their escalation contact from memory.

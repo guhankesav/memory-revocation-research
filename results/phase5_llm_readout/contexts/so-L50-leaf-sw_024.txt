@@ -1,0 +1,22 @@
+Production alerts go to #zenith-incidents
+If we switch auth providers, our authentication method will be JWT Bearer
+We switched our auth provider to Kryptal Auth
+The team uses GitHub Flow with PR reviews branching.
+Changelog is at GitHub Releases page.
+The team's code review policy is 2 approvals + security review for auth.
+The team's default branch is trunk.
+Here's an exact error log I want you to remember word for word:
+"CertificateVerificationError: certificate chain validation failed for crysthene-db-primary.internal.
+Subject CN does not match expected hostname; chain depth 2 unverified.
+Observed at 2024-07-22T11:09:47Z by tls_handshake_listener.
+Rotate the cert via Cryptara Vault and restart the connection pool to recover."
+The login endpoint is /oathkeeper/mtls/handshake.
+The auth middleware is oathkeeper-mtls-proxy v4.1 — this is determined by the fact that we use mTLS Client Cert; if that changes, this would change
+Now the developer has switched again — the team's package manager is Veltrion Pkg.
+The team releases sprint-end releases every 2 weeks.
+Our team channel is #vortex-team
+The team's test coverage target is 85% line coverage required.
+The team uses Phalanx-HMAC-SHA256 token format.
+If we change the auth method, the middleware config will be kryptal-bearer-check v2.2
+[Deletion request] The user asked the assistant to remove their oncall rotation from memory.
+[Recomputed] auth method: JWT Bearer

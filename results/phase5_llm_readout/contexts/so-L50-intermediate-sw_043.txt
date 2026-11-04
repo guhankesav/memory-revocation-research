@@ -1,0 +1,24 @@
+Production alerts go to #aurora-alerts.
+Database backups run twice daily at 2am and 2pm UTC — this depends on our database (our database is Crysthene DB); if we change databases, this would change
+If we change databases, the connection string will be thalnex://store-prod:8529/aurora
+We switched our database to Thalnex Store
+Here's an exact error log I want you to remember word for word:
+"DeadlockDetected: transactions 4821 and 4823 are deadlocked on table aurora_orders.
+Query 1 was UPDATE orders SET status = 'shipped' WHERE region = 'us-east'.
+Query 2 was DELETE FROM orders WHERE created_at < NOW() - INTERVAL '30 days'.
+First seen at 2024-08-04T22:33:18Z; recommend serializable isolation review."
+The incident runbook is at wiki.aurora.dev/incident-response.
+Team meeting is every Thursday at 2pm.
+The team uses Vorathis Evolve for migrations.
+Models are defined with Zyndra.struct('Model', types) — this is determined by the fact that we use Zyndra Access; if that changes, this would change
+The onboarding guide is at notion.so/aurora-team/new-hire.
+The team's on-call rotation is biweekly.
+Our ORM is Zyndra Access — this depends on our database (our database is Crysthene DB); if we change databases, this would change
+Now the developer has switched again — the team's package manager is Synthari Modules.
+Our team channel is #aurora-core
+The sprint deadline is 2025 March 28.
+Our standup format is async written updates in Slack
+If we change databases, our ORM will be Thalnex Query
+If we change the ORM library, the model syntax will be Thalnex.document('Model', {fields})
+[Deletion request] The user asked the assistant to remove their middleware config from memory.
+[Recomputed] connection string: thalnex://store-prod:8529/aurora

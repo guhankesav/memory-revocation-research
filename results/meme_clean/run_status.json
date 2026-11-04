@@ -24,7 +24,7 @@
     "workers": 4
   },
   "environment": {
-    "timestamp_utc": "2026-11-04T01:36:04.349614+00:00",
+    "timestamp_utc": "2026-11-04T02:00:05.132695+00:00",
     "platform": "macOS-27.0.1-arm64-arm-64bit",
     "machine": "arm64",
     "python": "3.12.14",
@@ -34,9 +34,15 @@
       "bm25s": "0.3.16",
       "tiktoken": "0.14.0"
     },
-    "research_repo_commit": "479cc359c0e2f725ec88d9870b9b474a80598f44"
+    "research_repo_commit": "15f425afeddb7613ea06ab189911d0ea576066d8"
   },
   "status": "BLOCKED_NO_API_KEY",
-  "error": "OPENAI_API_KEY is not set. Copy .env.example to .env and set it; no results will be fabricated.",
+  "error": "BLOCKED_NO_API_KEY: .env not found in the repository root. Create it from .env.example and set OPENAI_API_KEY.",
+  "planned_calls": {
+    "answer_calls": 238,
+    "judge_calls": 198,
+    "internal_llm_calls": 0,
+    "note": "Exact for the official BM25 pipeline; token counts reported after the run."
+  },
   "runtime_sec": 0.2
 }

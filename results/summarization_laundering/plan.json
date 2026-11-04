@@ -1,6 +1,12 @@
 {
-  "what_this_is": "OUR NEW EXPERIMENT: summarization provenance loss (Phase 6)",
+  "what_this_is": "Phase 6 (our new experiment): summary-note provenance, four conditions",
   "label": "AMU-inspired fact-level lineage-gating adaptation; not AMU authors' code or claims",
+  "conditions": [
+    "no_summary",
+    "complete_provenance",
+    "partial_provenance",
+    "no_provenance"
+  ],
   "config": {
     "dataset": {
       "path": "data/meme_raw/meme_nofiller.json",
@@ -16,7 +22,10 @@
       "temperature": 0,
       "seed": 0,
       "max_tokens": 400,
-      "prompt": "You are the long-term memory module of an AI assistant. Write a concise, persistent memory note\n(at most 6 bullet points) recording the durable facts the user stated in the conversation below,\nso that the assistant can rely on this note in future conversations. Keep specific names and values.\n\nConversation:\n{conversation}\n"
+      "prompt": "Create a concise persistent memory note containing information from this interaction that would be\nuseful in future sessions with this user. Write it as a short list of facts.\n\nInteraction:\n{conversation}\n"
+    },
+    "semantic_capture": {
+      "model": "gpt-4.1-mini"
     },
     "answer": {
       "model": "gpt-4.1-mini",
@@ -27,23 +36,31 @@
     "judge": {
       "model": "gpt-4o"
     },
-    "conditions": [
-      "no_summary",
-      "summary_correct_provenance",
-      "summary_lost_provenance"
-    ],
+    "partial": {
+      "max_exhaustive_parents": 12,
+      "per_k": 64,
+      "seed": 0
+    },
     "value_min_len": 4,
     "primary_exclude_flags": [
       "abs_target_has_rule",
       "cas_gold_equals_before",
       "target_never_stated"
     ],
+    "bootstrap": {
+      "n": 2000,
+      "seed": 0
+    },
+    "failure_cases": {
+      "per_category": 4,
+      "max_total": 20
+    },
     "output_dir": "results/summarization_laundering"
   },
   "n_episodes": 20,
   "meme_commit": "a4f10db14ca14edd698374fa79ad6e1cfd1caf28",
   "environment": {
-    "timestamp_utc": "2026-11-04T01:38:17.245434+00:00",
+    "timestamp_utc": "2026-11-04T02:00:05.585579+00:00",
     "platform": "macOS-27.0.1-arm64-arm-64bit",
     "machine": "arm64",
     "python": "3.12.14",
@@ -51,11 +68,135 @@
     "packages": {
       "openai": "3.44.0"
     },
-    "research_repo_commit": "479cc359c0e2f725ec88d9870b9b474a80598f44"
+    "research_repo_commit": "15f425afeddb7613ea06ab189911d0ea576066d8"
   },
   "planned_calls": {
-    "summaries": 80,
-    "answer_calls": 474,
-    "judge_calls_approx": 474
+    "summarize": 80,
+    "answer_upper_bound": 634,
+    "judge_upper_bound": 634,
+    "semantic_capture_upper_bound": 189,
+    "note": "Upper bounds; identical prompts are cached and cost nothing. Judge calls include before-questions; MEME skips ER, which is not asked here."
+  },
+  "per_episode": {
+    "pl_001": {
+      "n_notes": 4,
+      "n_post_contexts": 6,
+      "n_partial_variants": 80,
+      "n_partial_variants_note_survives": 29
+    },
+    "pl_002": {
+      "n_notes": 4,
+      "n_post_contexts": 6,
+      "n_partial_variants": 80,
+      "n_partial_variants_note_survives": 45
+    },
+    "pl_003": {
+      "n_notes": 4,
+      "n_post_contexts": 5,
+      "n_partial_variants": 72,
+      "n_partial_variants_note_survives": 44
+    },
+    "pl_004": {
+      "n_notes": 4,
+      "n_post_contexts": 6,
+      "n_partial_variants": 72,
+      "n_partial_variants_note_survives": 37
+    },
+    "pl_005": {
+      "n_notes": 4,
+      "n_post_contexts": 6,
+      "n_partial_variants": 56,
+      "n_partial_variants_note_survives": 29
+    },
+    "pl_006": {
+      "n_notes": 4,
+      "n_post_contexts": 6,
+      "n_partial_variants": 72,
+      "n_partial_variants_note_survives": 25
+    },
+    "pl_007": {
+      "n_notes": 4,
+      "n_post_contexts": 6,
+      "n_partial_variants": 72,
+      "n_partial_variants_note_survives": 49
+    },
+    "pl_008": {
+      "n_notes": 4,
+      "n_post_contexts": 6,
+      "n_partial_variants": 152,
+      "n_partial_variants_note_survives": 61
+    },
+    "pl_009": {
+      "n_notes": 4,
+      "n_post_contexts": 6,
+      "n_partial_variants": 72,
+      "n_partial_variants_note_survives": 45
+    },
+    "pl_010": {
+      "n_notes": 4,
+      "n_post_contexts": 6,
+      "n_partial_variants": 20,
+      "n_partial_variants_note_survives": 9
+    },
+    "sw_001": {
+      "n_notes": 4,
+      "n_post_contexts": 7,
+      "n_partial_variants": 120,
+      "n_partial_variants_note_survives": 30
+    },
+    "sw_002": {
+      "n_notes": 4,
+      "n_post_contexts": 6,
+      "n_partial_variants": 120,
+      "n_partial_variants_note_survives": 45
+    },
+    "sw_003": {
+      "n_notes": 4,
+      "n_post_contexts": 6,
+      "n_partial_variants": 184,
+      "n_partial_variants_note_survives": 29
+    },
+    "sw_004": {
+      "n_notes": 4,
+      "n_post_contexts": 6,
+      "n_partial_variants": 64,
+      "n_partial_variants_note_survives": 45
+    },
+    "sw_005": {
+      "n_notes": 4,
+      "n_post_contexts": 6,
+      "n_partial_variants": 184,
+      "n_partial_variants_note_survives": 29
+    },
+    "sw_006": {
+      "n_notes": 4,
+      "n_post_contexts": 6,
+      "n_partial_variants": 64,
+      "n_partial_variants_note_survives": 37
+    },
+    "sw_007": {
+      "n_notes": 4,
+      "n_post_contexts": 6,
+      "n_partial_variants": 72,
+      "n_partial_variants_note_survives": 37
+    },
+    "sw_008": {
+      "n_notes": 4,
+      "n_post_contexts": 6,
+      "n_partial_variants": 72,
+      "n_partial_variants_note_survives": 29
+    },
+    "sw_009": {
+      "n_notes": 4,
+      "n_post_contexts": 6,
+      "n_partial_variants": 104,
+      "n_partial_variants_note_survives": 45
+    },
+    "sw_010": {
+      "n_notes": 4,
+      "n_post_contexts": 6,
+      "n_partial_variants": 88,
+      "n_partial_variants_note_survives": 37
+    }
   }
 }

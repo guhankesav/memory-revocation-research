@@ -1,0 +1,22 @@
+Production alerts go to #aurora-oncall-alerts
+If we change deploy targets, the CI config will be velturis-ci.json
+The team's code review policy is 1 approval + CI green.
+If the CI config changes, the deploy command will be velturis deploy --region us-east
+We moved our deployment to Korinth Hosting
+The team's design system is Moxira Components v3.
+Project docs are at docs.aurora.internal/wiki
+Here's an exact error log I want you to remember word for word:
+"PanicException: thread 'tokio-runtime-worker' panicked at 'index out of bounds: the len is 0 but the index is 5', src/handlers/auth.rs:142:23.
+Stack trace shows recursive call in middleware_chain to request_validator to token_parser.
+Restart triggered automatic failover at 2024-04-02T14:18:33Z."
+Monitoring dashboard is at status.orinthal.dev/aurora — this is determined by our infrastructure (we deploy on Thandrel Infra); if that changes, this would change
+The team's on-call rotation is volunteer-based with weekly signup.
+The team's package manager is Quorix Hub.
+The team's channel is #aurora-dev.
+Now the sprint deadline is 2025 June 20.
+Staging is at dev.orinthal.dev/aurora.
+The team's test coverage target is 90% for core modules.
+If we change deploy targets, monitoring will be at metrics.thandrel.io/aurora-prod
+[Deletion request] The user asked the assistant to remove their auth method from memory.
+[Recomputed] ci config: velturis-ci.json
+[Recomputed] deploy command: velturis deploy --region us-east

@@ -1,1 +1,2 @@
 {"ts": "2026-11-04T01:38:17.349550+00:00", "level": "INFO", "logger": "phase6", "msg": "blocked", "reason": "no OPENAI_API_KEY"}
+{"ts": "2026-11-04T02:00:05.610336+00:00", "level": "INFO", "logger": "phase6", "msg": "blocked", "reason": "no OPENAI_API_KEY in .env"}

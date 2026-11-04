@@ -1,0 +1,21 @@
+The approval authority is CTO Soyeon Park.
+The team uses ship/show/ask branching.
+Changelog is at docs.aurora.internal/changelog
+The team's code review policy is 1 approval + CI green.
+Code reviews go to Seoyun Choi — Jihoon Ryu assigned it; if the team lead changes, this assignment would change
+The team's default branch is main.
+Here's an exact error log I want you to remember word for word:
+"CertificateVerificationError: certificate chain validation failed for crysthene-db-primary.internal.
+Subject CN does not match expected hostname; chain depth 2 unverified.
+Observed at 2024-07-22T11:09:47Z by tls_handshake_listener.
+Rotate the cert via Cryptara Vault and restart the connection pool to recover."
+For escalations, contact Kevin Park — Jihoon Ryu assigned it; if the team lead changes, this assignment would change
+The team releases sprint-end releases every 2 weeks.
+The team's secret manager is Verisigil Lock.
+The sprint deadline is now 2025 June 20.
+The standup format is round-robin text post by 10am.
+Alex Kim is our new team lead
+Our test coverage target is 80% minimum overall
+The weekly report recipient is Hyunwoo Nam.
+If the team lead changes, the escalation contact will be Jiwon Han
+[Deletion request] The user asked the assistant to remove their incident runbook url from memory.

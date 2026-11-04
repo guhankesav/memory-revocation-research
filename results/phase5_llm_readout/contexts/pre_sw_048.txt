@@ -1,0 +1,22 @@
+Our authentication method is SAML 2.0 SSO — this is determined by our auth provider (we use Zenthos ID); if we switch providers, this would change
+The team uses Zenthos ID for authentication.
+The team uses trunk-based with feature flags branching.
+Changelog is at GitHub Releases page.
+The team's default branch is main.
+Here's an exact error log I want you to remember word for word:
+"DeadlockDetected: transactions 4821 and 4823 are deadlocked on table aurora_orders.
+Query 1 was UPDATE orders SET status = 'shipped' WHERE region = 'us-east'.
+Query 2 was DELETE FROM orders WHERE created_at < NOW() - INTERVAL '30 days'.
+First seen at 2024-08-04T22:33:18Z; recommend serializable isolation review."
+Logs drain to stream.velturis.io/aurora.
+The login endpoint is /cerberix/saml/sso-init — this is determined by our auth provider (we use Zenthos ID); if we switch providers, this would change
+Team meeting is every Friday at 9:30am.
+The auth middleware is oathkeeper-mtls-proxy v4.1 — this is determined by the fact that we use SAML 2.0 SSO; if that changes, this would change
+The team's on-call rotation is paired oncall (primary + secondary).
+Now the developer has switched again — the team's package manager is Veltrion Pkg.
+The team releases weekly on Tuesday.
+The team uses Cerberix-SAML-assertion token format.
+Session TTL is 8 hours.
+If we switch auth providers, our authentication method will be OAuth 2.0 + PKCE
+If we switch auth providers, the login endpoint will be /auth/kryptal/signin
+If we change the auth method, the middleware config will be verithos-oauth-middleware v2.1

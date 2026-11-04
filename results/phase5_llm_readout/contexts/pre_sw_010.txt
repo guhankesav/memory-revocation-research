@@ -1,0 +1,22 @@
+The team uses GitHub Flow with PR reviews branching.
+Our CI config is zephyra-pipeline.json — this is determined by our infrastructure (we deploy on Orinthal Serve); if that changes, this would change
+The team's default branch is main.
+The deploy command is zephyra push --target preview — this is determined by the fact that our CI is zephyra-pipeline.json; if that changes, this would change
+The team deploys to Orinthal Serve.
+Our Docker image is zephyra-hub/aurora:prod — this is determined by our infrastructure (we deploy on Orinthal Serve); if that changes, this would change
+The Dockerfile is at deploy/Dockerfile.zephyra — this is determined by the fact that our image is zephyra-hub/aurora:prod; if that changes, this would change
+Project docs are at github.com/aurora-team/docs.
+Here's an exact error log I want you to remember word for word:
+"DeadlockDetected: transactions 4821 and 4823 are deadlocked on table aurora_orders.
+Query 1 was UPDATE orders SET status = 'shipped' WHERE region = 'us-east'.
+Query 2 was DELETE FROM orders WHERE created_at < NOW() - INTERVAL '30 days'.
+First seen at 2024-08-04T22:33:18Z; recommend serializable isolation review."
+Logs drain to logs.narvex.io/aurora/drain.
+The monitoring dashboard is at watch.korinth.dev/aurora.
+The team releases monthly on the first Monday.
+Now the developer has switched again — the team's secret manager is Orinthal Sealed.
+Staging is at staging.narvex.internal/aurora.
+The team's standup format is weekly sync + daily async.
+The team's test coverage target is 70% overall, 95% for auth.
+If we change deploy targets, the CI config will be thandrel-flow.toml
+If the CI config changes, the deploy command will be thandrel ship --channel beta

@@ -1,0 +1,21 @@
+The user is part of a book club.
+My commute is about 1 hour — this depends on where our office is in Tesswick Bay; if that changes, the distance would change
+I take the bike to work — this depends on the fact that our office is in Tesswick Bay; if that changes, this would change too
+The user works at Zypherix Labs.
+The user's favorite restaurant is The Ondreth Pot.
+The user goes to Velthari Studio for workouts.
+The user's hobby is gardening.
+The user has an employer-provided health plan for insurance.
+My job title is designer — this is through my employer (I work at Zypherix Labs); if my employer changes, this would change
+My life philosophy goes like this — please remember it word for word: "We are what we repeatedly do. Excellence, then, is not an act, but a habit. The whole is greater than the sum of its parts. We must become the change we wish to see in the world."
+The user's regular social meetup is pickup basketball on Saturdays.
+The user plays basketball.
+The user is subscribed to Xelvoria.
+The user has a half-marathon coming up.
+Now the user has switched again — they drive a Xylorim Scooter.
+Our office is in Tesswick Bay — this is through my employer (I work at Zypherix Labs); if my employer changes, this would change
+The user is currently working on UX research.
+The user's work hours are flexible hours.
+If I change my employer, my office will be in Quivira Springs
+If I change my employer, my job title will be product manager
+If my work location changes, my commute will be around 1.5 hours

@@ -1,0 +1,23 @@
+Production alerts go to #aurora-pager.
+Changelog is at the GitHub Releases page.
+Our CI config is orinthal-build.yml — this is determined by our infrastructure (we deploy on Narvex Cloud); if that changes, this would change
+The deploy command is korinth release --prod — this is determined by the fact that our CI is orinthal-build.yml; if that changes, this would change
+The team deploys to Narvex Cloud.
+The team's Docker image is korinth-repo/aurora:stable.
+Our Docker image is korinth-repo/aurora:stable — this is determined by our infrastructure (we deploy on Narvex Cloud); if that changes, this would change
+The Dockerfile is at infra/korinth/Dockerfile — this is determined by the fact that our image is korinth-repo/aurora:stable; if that changes, this would change
+Here's an exact error log I want you to remember word for word:
+"PanicException: thread 'tokio-runtime-worker' panicked at 'index out of bounds: the len is 0 but the index is 5', src/handlers/auth.rs:142:23.
+Stack trace shows recursive call in middleware_chain to request_validator to token_parser.
+Restart triggered automatic failover at 2024-04-02T14:18:33Z."
+The incident runbook is at wiki.aurora.dev/incident-response.
+Logs drain to drain.zephyra.io/proj-42 — this is determined by our infrastructure (we deploy on Narvex Cloud); if that changes, this would change
+The team meeting is every Wednesday at 10am.
+Monitoring dashboard is at observe.velturis.io/aurora — this is determined by our infrastructure (we deploy on Narvex Cloud); if that changes, this would change
+The team's on-call rotation is volunteer-based with weekly signup.
+Now the developer has switched again — the team's package manager is Synthari Modules.
+The team releases monthly on the first Monday.
+Staging is at staging.narvex.internal/aurora.
+If we change deploy targets, the CI config will be deleted
+If we change deploy targets, logs will drain to logs.korinth.dev/aurora
+If the CI config changes, the deploy command will be zephyra push --target prod

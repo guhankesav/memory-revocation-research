@@ -1,0 +1,25 @@
+The build command is tarvex compile --debug — this is determined by the fact that we use Tarvex CLI; if that changes, this would change
+If we switch frameworks, our build tool will be Karnex Bundler
+The changelog is at the GitHub Releases page.
+The team's default branch is trunk.
+To run the dev server, use synthari launch --hmr.
+Here's an exact error log I want you to remember word for word:
+"DeadlockDetected: transactions 4821 and 4823 are deadlocked on table aurora_orders.
+Query 1 was UPDATE orders SET status = 'shipped' WHERE region = 'us-east'.
+Query 2 was DELETE FROM orders WHERE created_at < NOW() - INTERVAL '30 days'.
+First seen at 2024-08-04T22:33:18Z; recommend serializable isolation review."
+We just migrated to a new framework, Dravex
+The team meeting is every Wednesday at 10am.
+Our on-call rotation is follow-the-sun across timezones
+The team's package manager is Pyronis Bundle.
+Our project follows a workspace with /services and /common — this is determined by which framework we use (we use Quenthar); if we switch frameworks, this would change
+Now the developer has switched again — the team's secret manager is Orinthal Sealed.
+The team's channel is #vortex-team.
+The team's standup format is weekly sync + daily async.
+If we change the test framework, the test command will be zelthra assert --suite all
+Our test coverage target is 70% overall, 95% for auth
+If we switch frameworks, our test framework will be Zelthra Assert
+[Deletion request] The user asked the assistant to remove their backup schedule from memory.
+[Recomputed] build tool: Karnex Bundler
+[Recomputed] test command: zelthra assert --suite all
+[Recomputed] test framework: Zelthra Assert

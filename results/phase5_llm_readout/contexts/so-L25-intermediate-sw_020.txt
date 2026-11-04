@@ -1,0 +1,27 @@
+Changelog is at CHANGELOG.md in repo root.
+The team's CI config is thandrel-flow.toml.
+Our CI config is thandrel-flow.toml — this is determined by our infrastructure (we deploy on Velturis Edge); if that changes, this would change
+The deploy command is thandrel ship --channel stable — this is determined by the fact that our CI is thandrel-flow.toml; if that changes, this would change
+We moved our deployment to Orinthal Serve
+Our design system is Moxira Components v3
+Our Docker image is zephyra-hub/aurora:prod — this is determined by our infrastructure (we deploy on Velturis Edge); if that changes, this would change
+The Dockerfile is at deploy/Dockerfile.thandrel — this is determined by the fact that our image is zephyra-hub/aurora:prod; if that changes, this would change
+Project docs are at notion.so/aurora-team/docs.
+Here's an exact error log I want you to remember word for word:
+"DeadlockDetected: transactions 4821 and 4823 are deadlocked on table aurora_orders.
+Query 1 was UPDATE orders SET status = 'shipped' WHERE region = 'us-east'.
+Query 2 was DELETE FROM orders WHERE created_at < NOW() - INTERVAL '30 days'.
+First seen at 2024-08-04T22:33:18Z; recommend serializable isolation review."
+Logs drain to pipe.thandrel.io/aurora-logs.
+Monitoring dashboard is at watch.korinth.dev/aurora — this is determined by our infrastructure (we deploy on Velturis Edge); if that changes, this would change
+The onboarding guide is at ONBOARDING.md in repo root.
+Our package manager is Karnex Pack
+The team releases continuous deploy on merge.
+Now the developer has switched again — The sprint deadline is 2025 July 4.
+Staging is at preview.zephyra.io/aurora.
+The team's standup format is round-robin text post by 10am.
+The team's test coverage target is no strict target, PR-reviewed.
+If we change deploy targets, the Docker image will be korinth-repo/aurora:stable
+If we change deploy targets, monitoring will be at observe.velturis.io/aurora
+If we change the Docker image, the Dockerfile will be at deploy/Dockerfile.korinth
+[Deletion request] The user asked the assistant to remove their model syntax from memory.

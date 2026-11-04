@@ -1,0 +1,30 @@
+{
+  "planned_calls": {
+    "answer_calls": 238,
+    "judge_calls": 198,
+    "internal_llm_calls": 0,
+    "note": "Exact for the official BM25 pipeline; token counts reported after the run."
+  },
+  "episode_ids": [
+    "pl_001",
+    "pl_002",
+    "pl_003",
+    "pl_004",
+    "pl_005",
+    "pl_006",
+    "pl_007",
+    "pl_008",
+    "pl_009",
+    "pl_010",
+    "sw_001",
+    "sw_002",
+    "sw_003",
+    "sw_004",
+    "sw_005",
+    "sw_006",
+    "sw_007",
+    "sw_008",
+    "sw_009",
+    "sw_010"
+  ]
+}

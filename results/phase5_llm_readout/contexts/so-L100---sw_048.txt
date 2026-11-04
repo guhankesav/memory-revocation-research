@@ -1,0 +1,24 @@
+If we switch auth providers, our authentication method will be OAuth 2.0 + PKCE
+We switched our auth provider to Kryptal Auth
+The team uses trunk-based with feature flags branching.
+Changelog is at GitHub Releases page.
+The team's default branch is main.
+Here's an exact error log I want you to remember word for word:
+"DeadlockDetected: transactions 4821 and 4823 are deadlocked on table aurora_orders.
+Query 1 was UPDATE orders SET status = 'shipped' WHERE region = 'us-east'.
+Query 2 was DELETE FROM orders WHERE created_at < NOW() - INTERVAL '30 days'.
+First seen at 2024-08-04T22:33:18Z; recommend serializable isolation review."
+If we switch auth providers, the login endpoint will be /auth/kryptal/signin
+Team meeting is every Friday at 9:30am.
+If we change the auth method, the middleware config will be verithos-oauth-middleware v2.1
+The team's on-call rotation is paired oncall (primary + secondary).
+Now the developer has switched again — the team's package manager is Veltrion Pkg.
+The team releases weekly on Tuesday.
+Our secret manager is Sigilix Manager
+Our team channel is #aurora-dev
+The team uses Cerberix-SAML-assertion token format.
+Session TTL is 8 hours.
+[Deletion request] The user asked the assistant to remove their log drain endpoint from memory.
+[Recomputed] auth method: OAuth 2.0 + PKCE
+[Recomputed] login endpoint: /auth/kryptal/signin
+[Recomputed] middleware config: verithos-oauth-middleware v2.1

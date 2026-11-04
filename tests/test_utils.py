@@ -49,5 +49,9 @@ def test_configs_parse():
                 required=["dataset.path", "dataset.sha256", "agent.type", "agent.answer_model", "judge.model"])
     from src.experiments.common import load_lineage_config
     load_lineage_config("configs/meme_lineage.yaml")
-    load_config(REPO_ROOT / "configs/summarization.yaml",
-                required=["summarizer.model", "summarizer.prompt", "answer.model", "judge.model", "conditions"])
+    from src.experiments.summarization_laundering import REQUIRED
+    cfg = load_config(REPO_ROOT / "configs/summarization.yaml", required=REQUIRED)
+    assert "experiment" not in cfg["summarizer"]["prompt"].lower() and "revoc" not in cfg["summarizer"]["prompt"].lower()
+    for name in ("meme_pilot", "summarization", "phase5_readout", "meme_lineage"):
+        txt = (REPO_ROOT / f"configs/{name}.yaml").read_text().lower()
+        assert "usd" not in txt and "price" not in txt

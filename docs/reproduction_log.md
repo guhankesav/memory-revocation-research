@@ -134,7 +134,7 @@ unverified (see the to-do above).
   `eval.judge --help` start in `.venvs/meme`.
 * Blocked: `OPENAI_API_KEY` is not set in the environment or in `.env`. The run is recorded as
   `BLOCKED_NO_API_KEY` in `results/meme_clean/run_status.json`. No predictions or judge outputs exist yet.
-  Estimated pilot cost is roughly US$1 (assumed list prices in the config; verify).
+  Planned calls (exact, from `plan.json`): 238 answer + 198 judge; no dollar estimate is made.
 
 ## 2026-11-03 — Phases 3–5: controlled store, complete-lineage oracle, edge ablation (deterministic)
 
@@ -155,3 +155,16 @@ unverified (see the to-do above).
 * Dry run planned 80 summaries, 474 answer calls and about 474 judge calls for the 20-episode pilot.
 * Blocked on `OPENAI_API_KEY` (`results/summarization_laundering/run_status.json`). Logic is unit-tested with a
   test double only; no results exist.
+
+## 2026-11-03 — Preparation without API (Phase 6 four conditions, Step 0, Phase 5 read-out)
+
+* No API calls were made. Phase 1 and the Phase 3–5 outputs were not modified (verified with `git status`).
+* Key handling hardened: `.env` only; exit `BLOCKED_NO_API_KEY` (code 3) when missing. Confirmed for
+  `scripts/check_api.sh`, `scripts/run_meme_clean.sh`, `scripts/run_phase6.sh`, `scripts/run_phase5_readout.sh`.
+* Dollar estimates and price tables were removed from code, configs, and docs; usage is now call and token counts per role.
+* Phase 6 was extended to four conditions with exhaustive partial-provenance enumeration, write-once summaries,
+  exact and semantic capture, contexts saved before answering, and the failure-case generator.
+* Phase 5 read-out pre-registered; manifest generated with `--make-manifest` (no API call).
+* Commands run: `./scripts/run_meme_clean.sh --validate-only`, `./scripts/run_phase6.sh --dry-run`,
+  `./scripts/run_phase5_readout.sh --dry-run`, `.venv/bin/python -m src.experiments.phase5_readout --make-manifest`,
+  plus the blocked runs of each entry point; `.venv/bin/python -m pytest` → 48 passed.

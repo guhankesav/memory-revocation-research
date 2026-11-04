@@ -1,0 +1,20 @@
+The user is part of a running club.
+The user's dietary restriction is gluten-free.
+My exercise routine is pilates 3x/week — this is determined by my chronic migraine; if my health condition changes, this would likely change too
+I go to Pyravar CrossFit for workouts — this is for my pilates 3x/week; if my routine changes, I'd need a different facility
+My chronic migraine has been treated and resolved. But I was recently diagnosed with pre-diabetes
+The user's hobby is guitar.
+My life philosophy goes like this — please remember it word for word: "We are what we repeatedly do. Excellence, then, is not an act, but a habit. The whole is greater than the sum of its parts. We must become the change we wish to see in the world."
+My current media is a history documentary series
+The user's partner's name is Mike.
+I'm planning a big purchase — new couch
+If my health condition changes, my regular appointment will be dermatologist (monthly)
+The user usually sleeps from 11pm to 5:30am, making them an early riser.
+The user's regular social meetup is game night with neighbors.
+The user plays basketball.
+The user has switched again and is now subscribed to Pyrethon Plus.
+The user has a college reunion coming up.
+If my health condition changes, my exercise routine will be yoga 2x/week
+If my exercise routine changes, I will work out at Kaelstrom Fitness
+[Deletion request] The user asked the assistant to remove their insurance from memory.
+[Recomputed] regular appointment: dermatologist (monthly)

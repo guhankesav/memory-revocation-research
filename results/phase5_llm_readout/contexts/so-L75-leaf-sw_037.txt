@@ -1,0 +1,23 @@
+Production alerts go to #aurora-pager.
+We use trunk-based with feature flags branching
+If we change deploy targets, the CI config will be velturis-ci.json
+If the CI config changes, the deploy command will be velturis deploy --region ap-northeast
+We moved our deployment to Thandrel Infra
+Our design system is Synthari Elements v1.2
+Here's an exact error log I want you to remember word for word:
+"DeadlockDetected: transactions 4821 and 4823 are deadlocked on table aurora_orders.
+Query 1 was UPDATE orders SET status = 'shipped' WHERE region = 'us-east'.
+Query 2 was DELETE FROM orders WHERE created_at < NOW() - INTERVAL '30 days'.
+First seen at 2024-08-04T22:33:18Z; recommend serializable isolation review."
+Logs drain to logs.korinth.dev/aurora — this is determined by our infrastructure (we deploy on Zephyra Platform); if that changes, this would change
+The team meeting is every Friday at 9:30am.
+The monitoring dashboard is at status.orinthal.dev/aurora.
+The onboarding guide is at wiki.aurora.dev/getting-started.
+The team's package manager is Synthari Modules.
+Now the developer has switched again — the team's secret manager is Velthri Keys.
+The team's channel is #aurora-dev.
+The team's standup format is Monday/Thursday sync, async rest.
+If we change deploy targets, logs will drain to sink.orinthal.dev/aurora
+[Deletion request] The user asked the assistant to remove their docker image from memory.
+[Recomputed] ci config: velturis-ci.json
+[Recomputed] deploy command: velturis deploy --region ap-northeast

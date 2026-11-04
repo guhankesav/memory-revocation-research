@@ -1,0 +1,23 @@
+Production alerts go to #zenith-incidents.
+The build command is pyronis pack --quick — this is determined by the fact that we use Pyronis Build; if that changes, this would change
+If we switch frameworks, our build tool will be Dranith Compiler
+Changelog is at GitHub Releases page
+The team's code review policy is 2 approvals + security review for auth/.
+The team's design system is Veltrion UI Kit v2.
+To run the dev server, the team uses korvel dev --open.
+Project docs are at github.com/aurora-team/docs.
+Here's an exact error log I want you to remember word for word:
+"DeadlockDetected: transactions 4821 and 4823 are deadlocked on table aurora_orders.
+Query 1 was UPDATE orders SET status = 'shipped' WHERE region = 'us-east'.
+Query 2 was DELETE FROM orders WHERE created_at < NOW() - INTERVAL '30 days'.
+First seen at 2024-08-04T22:33:18Z; recommend serializable isolation review."
+We just migrated to a new framework, Synthari
+The onboarding guide is at github.com/aurora-team/onboarding.
+Our on-call rotation is paired oncall (primary + secondary)
+The team’s project follows a workspace with /services and /common.
+Now the developer has switched again — the team's secret manager is Velthri Keys.
+The test command is tarvex verify --all — this is determined by the fact that we use Tarvex Verify; if that changes, this would change
+The team's test coverage target is 80% minimum overall.
+If we change the build tool, the build command will be dranith compile --emit bundle
+[Deletion request] The user asked the assistant to remove their backup schedule from memory.
+[Recomputed] build tool: Dranith Compiler

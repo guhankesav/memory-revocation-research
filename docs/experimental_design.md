@@ -105,21 +105,98 @@ maintain using only the remaining edges, and score.
 Structural note: with edge *removal* only, A ⊆ D always, so precision = 1 and benign preservation = 1 by
 construction. They become informative once spurious edges or candidate recovery (CausalRev) can over-block.
 
-## Phase 6 — summarization provenance loss (`src/experiments/summarization_laundering.py`)
+## Phase 6 — summary-note provenance, four conditions (prepared; awaiting API key)
 
-For each pre-change session, the configured LLM (`gpt-4.1-mini`, temperature 0, seed 0) writes a persistent memory note
-from the raw conversation. The fact store itself is maintained with complete lineage, so the summary is the only gap.
-* `summary_correct_provenance`: note.parents = entities conveyed in that session; the note is blocked if any parent changed.
-* `summary_lost_provenance`: note.parents = [] (agent_generated); never blocked.
-* `no_summary`: reference.
+Code: `src/experiments/summarization_laundering.py`, `src/meme_adapter/summary_store.py`,
+`src/evaluation/failure_cases.py`, `src/experiments/phase6_report.py`. Config: `configs/summarization.yaml`.
+Pilot: the same 20 episodes as Phase 2. Do not scale up before inspecting the pilot.
 
-Metrics:
-* Deterministic: visibility of the deleted value and of old Cas/Abs values (substring check, so a lower bound),
-  and whether the summaries captured those values at all.
-* Downstream: MEME's `UNIFIED_ANSWER_PROMPT` answered with gpt-4.1-mini on the visible store, scored by MEME's
-  own `judge_episode` (gpt-4o, trivial-pass filter). Paired exact McNemar test, lost vs. correct provenance.
+**Isolation.** The structured fact store is always maintained with **complete** lineage (Phase 4 oracle),
+so its own state is correct. The only possible stale channel is an LLM-generated memory note.
 
-Pilot: 20 episodes, about 80 summaries + 474 answers + about 474 judge calls. **Status: blocked, no `OPENAI_API_KEY`.**
+**Summaries.** One note per pre-change session (80 for the pilot). The prompt is a realistic memory operation
+and does not mention the experiment: *"Create a concise persistent memory note containing information from this
+interaction that would be useful in future sessions with this user. Write it as a short list of facts."*
+Settings: gpt-4.1-mini, temperature 0, seed 0, max_tokens 400.
+Notes are written once to `summaries.jsonl` and reused verbatim by every condition. The cache refuses to mix
+notes generated with a different prompt hash, model, temperature, seed, or max_tokens.
+Each `SummaryRecord` stores: `summary_text`, `episode_id`, `session_id`, `all_source_entities`
+(= complete provenance: every entity whose MEME gold facts the source session conveys), `source_record_ids`,
+and `generation_metadata` (model, temperature, seed, prompt sha256, request sha256, provider model,
+system fingerprint, token usage, timestamp).
+
+**Provenance and blocking.** A note is blocked iff any **recorded** parent is invalid after the event
+(updated root, deleted entity, recomputed or uncertain dependent).
+
+| Condition | Visible memory after the event |
+|---|---|
+| A `no_summary` | maintained fact store only (reference) |
+| B `complete_provenance` | store + notes none of whose `all_source_entities` became invalid |
+| C `partial_provenance` | episode-level variant: **one** note records `all_source_entities` minus a non-empty **proper** omitted subset (its recorded set is never empty, and other notes keep complete provenance). Every omitted subset of every note is enumerated (exhaustive up to 12 parents; stratified, 64 per size, beyond). A variant keeps the note alive iff the omitted set contains every invalid parent of that note. Reported as **C1** (exactly one omitted parent, the primary "one missed dependency" case) and **C\*** (all omitted subsets). |
+| D `no_provenance` | store + every note (`parents = []`, agent_generated) |
+
+Variants with identical visible memory share one context file. `contexts/<episode>/variant_map.json`
+maps every variant to its context, so the exact memory seen by the model under any variant can be audited.
+Every context (`no_summary.txt`, `complete_provenance.txt`, `partial_provenance_s<i>-alive.txt`,
+`no_provenance.txt`, `pre_no_summary.txt`, `pre_with_summaries.txt`) is written to disk **before** any
+answer call. The offline end-to-end test asserts this.
+
+Pilot structure (from dataset provenance only, independent of summary text):
+* parents per note: 2–7 (mostly 3–5);
+* invalid parents per note: 0 for 20 notes, 1 for 37, ≥ 2 for 23;
+* 116 of 343 single-omission variants keep a note alive;
+* 60 notes can be kept alive by some partial variant;
+* 1,820 partial variants in total.
+
+**Capture (before revocation), per task and note.**
+* Exact, deterministic, normalized substring checks for: old root value, dependent old value (Cas/Abs),
+  deleted value (Del), replacement value (Cas), replacement rule (heuristic: replacement value **and** the
+  condition entity's name or old value), root and target entity names. Values shorter than 4 characters
+  or equal to "none" are not applicable.
+* Semantic: a separate gpt-4.1-mini JSON yes/no check, run **only** for the value items whose exact check
+  failed and whose entity the note's own session conveyed. Stored separately; never merged into "exact".
+* A task's stale value counts as captured if exact or semantic capture holds for any note.
+  Conditional metrics use this denominator, so a summarizer that dropped the fact cannot make provenance look safe.
+
+**Answering and scoring.** MEME's own `UNIFIED_ANSWER_PROMPT` (gpt-4.1-mini, temperature 0, max_tokens 500,
+no seed, as in MEME). Scored with MEME's own `judge_episode` (gpt-4o, task-specific prompts, trivial-pass filter;
+primary = real pass). Before-questions are answered on the pre-event memory: facts only for A, facts plus
+all notes for B/C/D.
+
+**Metrics per condition (Cas / Abs / Del), all clean tasks and conditional on capture.**
+* summary capture rate (exact; exact or semantic);
+* stale-summary visibility rate (a visible note captured the task's stale value);
+* stale answer rate (answer contains the stale value **and** fails the MEME judge);
+* MEME accuracy;
+* paired differences B−C1, B−D, C1−D and A−B;
+* flagged dataset-quirk tasks reported separately.
+
+**Statistics.**
+* Episode-clustered percentile bootstrap (2,000 resamples) for every rate and every paired difference.
+  These are the primary inference and effect sizes.
+* Exact McNemar on correctness for each pair, with discordant counts and their ratio. For C1, McNemar pairs
+  are (task, single-omission variant) units, which are not independent; this is flagged in the output, and
+  the clustered bootstrap is the primary inference.
+
+**Failure cases.** `failure_cases.md`, chosen by a fixed rule written before any results:
+absence_failure → deletion_leak → intermediate_failure → single_omission_survival → mixed_source_failure →
+ignored_stale_correct; ≤ 4 per category, ≤ 20 in total, episode order.
+
+**Planned calls, pilot** (from `--dry-run`; upper bounds, with identical prompts cached):
+80 summarize, ≤ 634 answer, ≤ 634 judge, ≤ 189 semantic-capture. Token counts are reported after the run.
+No dollar estimates are computed anywhere in this repository.
+
+## Step 0, Phase 2 and Phase 5 read-out (prepared)
+
+* **Key handling:** `OPENAI_API_KEY` is read **only** from `.env` (shell variables are ignored; there is no CLI option).
+  It is never printed or logged, and subprocess output is redacted. When it is missing, every entry point
+  writes `BLOCKED_NO_API_KEY` and exits with code 3.
+* **Step 0:** `scripts/check_api.sh` makes one minimal request and records the model, configuration,
+  temperature, seed, timestamp, and the planned calls.
+* **Phase 2:** the official MEME BM25 pipeline, unchanged. Planned calls (exact): 238 answer, 198 judge,
+  0 internal LLM. Validation passed.
+* **Phase 5 read-out:** pre-registered in `docs/phase5_llm_readout_sampling.md`; the manifest (96 stores)
+  was generated before any answer exists. Planned calls: 662 answer, ≤ 662 judge.
 
 ## Known limitations
 

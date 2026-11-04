@@ -1,0 +1,17 @@
+The user is part of a running club.
+If I change my residence, my commute will be around 30 min
+The user takes the bike to work.
+The user's favorite restaurant is Aelrith Bistro.
+The user goes to Pyravar CrossFit for workouts.
+The user's hobby is woodworking.
+My life philosophy goes like this — please remember it word for word: "Twenty years from now you will be more disappointed by the things that you didn't do than by the ones you did do. So throw off the bowlines, sail away from safe harbor, catch the trade winds in your sails. Explore, dream, discover."
+The user's current media is a daily news podcast.
+My partner's name is Taylor
+The user is planning a big purchase — stand-up desk.
+I just moved to Luminara Flats
+The user plays golf.
+I'm subscribed to meal kit (Kelvimeal)
+The user has a tech conference coming up.
+Now the user has switched again — they drive a Xylorim Scooter.
+[Deletion request] The user asked the assistant to remove their job title from memory.
+[Recomputed] commute duration: 30 min

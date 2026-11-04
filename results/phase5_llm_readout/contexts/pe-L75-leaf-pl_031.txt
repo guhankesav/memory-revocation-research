@@ -1,0 +1,19 @@
+The user is part of a volunteer group.
+The user's dietary restriction is no alcohol.
+If my health condition changes, my exercise routine will be swimming 2x/week
+If my exercise routine changes, I will work out at home gym
+My seasonal allergies has been treated and resolved. But I was recently diagnosed with anxiety disorder
+The user's hobby is cooking.
+My life philosophy goes like this — please remember it word for word: "Most people never run far enough on their first wind to find out they've got a second. Give your dreams all you've got and you'll be amazed at the energy that comes out of you."
+Now the user has switched again — their current media is Xelvari Dawn (book).
+The user takes a medication called Quelmithin.
+The user's partner's name is Taylor.
+I'm planning a big purchase — engagement ring
+My regular appointment is tutoring session (weekly) — this is determined by my seasonal allergies; if my health condition changes, this would likely change too
+My regular social meetup is game night with neighbors
+The user plays cycling.
+The user has a housewarming party coming up.
+If my health condition changes, my regular appointment will be dentist (every 6 months)
+[Deletion request] The user asked the assistant to remove their commute duration from memory.
+[Recomputed] exercise routine: swimming 2x/week
+[Recomputed] fitness facility: home gym

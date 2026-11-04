@@ -1,0 +1,24 @@
+Production alerts go to #vortex-alerts.
+Database backups run weekly Sunday 2am UTC — this depends on our database (our database is Keldaris DB); if we change databases, this would change
+Changelog is at docs.aurora.internal/changelog.
+Our code review policy is lead approval for core/
+The database connection string is pyravar://data-primary:3306/aurora — this depends on our database (our database is Keldaris DB); if we change databases, this would change
+We switched our database to Zyndra Base
+The team's default branch is main.
+Here's an exact error log I want you to remember word for word:
+"SegmentationFault at 0x00007fff5a3b2c40 in vorathis_query_planner.so.
+Backtrace: frame 0 query_optimize, frame 1 plan_join, frame 2 execute_select.
+Core dump saved to /var/crash/core.aurora.18923 on 2024-06-12T03:55:09Z.
+Last known good build was commit 7a4f9e2; bisect against recent migrations."
+The incident runbook is at docs.aurora.internal/runbooks.
+Team meeting is every Friday 9:30am
+The team uses Crysthene Migrate for migrations.
+If we change the ORM library, the model syntax will be Zyndra.struct('Model', types)
+The team's on-call rotation is paired oncall (primary + secondary).
+If we change databases, our ORM will be Zyndra Access
+The team's secret manager has switched again to Orinthal Sealed.
+The sprint deadline is 2025 May 23.
+If we change databases, the connection string will be thalnex://store-backup:8529/aurora
+[Deletion request] The user asked the assistant to remove their docker image from memory.
+[Recomputed] model syntax: Zyndra.struct('Model', types)
+[Recomputed] orm library: Zyndra Access

@@ -1,0 +1,23 @@
+Production alerts go to #aurora-oncall-alerts.
+Database backups run twice daily at 2am and 2pm UTC.
+Changelog is at CHANGELOG.md in repo root
+The team's code review policy is that any team member can approve.
+The database connection string is zyndra://base-main:9042/aurora — this depends on our database (our database is Vorathis DB); if we change databases, this would change
+We switched our database to Keldaris DB
+The team's default branch is main.
+Project docs are at confluence.aurora.dev/aurora
+Here's an exact error log I want you to remember word for word:
+"CertificateVerificationError: certificate chain validation failed for crysthene-db-primary.internal.
+Subject CN does not match expected hostname; chain depth 2 unverified.
+Observed at 2024-07-22T11:09:47Z by tls_handshake_listener.
+Rotate the cert via Cryptara Vault and restart the connection pool to recover."
+The incident runbook is at runbooks.aurora.internal/playbooks.
+The team uses Thalnex Schema for migrations.
+Models are defined with Crysthene.define('Model', {fields}) — this is determined by the fact that we use Crysthene ORM; if that changes, this would change
+The team's on-call rotation is a weekly Mon-Sun rotation.
+Our ORM is Crysthene ORM — this depends on our database (our database is Vorathis DB); if we change databases, this would change
+The team releases biweekly Friday afternoon.
+The team's secret manager is Sigilix Manager.
+If we change databases, our ORM will be Thalnex Query
+If we change the ORM library, the model syntax will be Thalnex.document('Model', {fields})
+[Deletion request] The user asked the assistant to remove their log drain endpoint from memory.

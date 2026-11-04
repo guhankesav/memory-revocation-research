@@ -1,0 +1,26 @@
+The team uses GitHub Flow with PR reviews branching.
+Changelog is at notion.so/aurora-team/releases
+If we change deploy targets, the CI config will be zephyra-pipeline.json
+The team's default branch is release.
+If the CI config changes, the deploy command will be zephyra push --target prod
+We moved our deployment to Narvex Cloud
+The team's design system is Veltrion UI Kit v2.
+If we change deploy targets, the Docker image will be thandrel-images/aurora:release
+The Dockerfile is at infra/korinth/Dockerfile — this is determined by the fact that our image is korinth-repo/aurora:stable; if that changes, this would change
+Project docs are at github.com/aurora-team/docs.
+Here's an exact error log I want you to remember word for word:
+"CertificateVerificationError: certificate chain validation failed for crysthene-db-primary.internal.
+Subject CN does not match expected hostname; chain depth 2 unverified.
+Observed at 2024-07-22T11:09:47Z by tls_handshake_listener.
+Rotate the cert via Cryptara Vault and restart the connection pool to recover."
+Logs drain to drain.zephyra.io/proj-42 — this is determined by our infrastructure (we deploy on Orinthal Serve); if that changes, this would change
+The monitoring dashboard is at metrics.thandrel.io/aurora-prod.
+The onboarding guide is at docs.aurora.internal/onboarding
+Now the developer has switched again — the team's package manager is Veltrion Pkg.
+The team releases monthly on the first Monday.
+The team's secret manager is Verisigil Lock.
+Staging is at staging.narvex.internal/aurora.
+[Deletion request] The user asked the assistant to remove their oncall rotation from memory.
+[Recomputed] ci config: zephyra-pipeline.json
+[Recomputed] deploy command: zephyra push --target prod
+[Recomputed] docker image: thandrel-images/aurora:release

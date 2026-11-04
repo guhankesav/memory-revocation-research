@@ -23,9 +23,6 @@ agent:
 judge:
   model: gpt-4o         # judge.py --judge-model default; temperature 0 hard-coded
   workers: 4
-# USD per 1M tokens, used ONLY for an estimate. Assumed list prices; verify before reporting cost.
-prices_usd_per_1m_tokens:
-  gpt-4.1-mini: {input: 0.40, output: 1.60}
-  gpt-4o: {input: 2.50, output: 10.00}
+# Usage is reported as call and token counts only (no dollar estimates).
 task_types_of_interest: [Del, Cas, Abs]
 output_dir: results/meme_clean

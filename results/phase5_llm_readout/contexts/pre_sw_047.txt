@@ -1,0 +1,21 @@
+Production alerts go to #aurora-oncall-alerts.
+Our authentication method is API Key + HMAC — this is determined by our auth provider (we use Verithos Auth); if we switch providers, this would change
+The team uses Verithos Auth for authentication.
+The team uses GitFlow with release branches branching.
+The team's build tool is Dranith Compiler.
+The team's code review policy is 1 approval + CI green.
+The team's design system is Synthari Elements v1.2.
+Here's an exact error log I want you to remember word for word:
+"ConnectionRefusedError: [Errno 111] Connection refused.
+Service crysthene-db-primary on port 5432 is not accepting connections.
+Last successful heartbeat was at 2024-03-15T08:23:41Z.
+Check firewall rules and verify that max_connections has not been exceeded."
+The login endpoint is /cerberix/saml/sso-init.
+The auth middleware is phalanx-hmac-validator v2.0 — this is determined by the fact that we use API Key + HMAC; if that changes, this would change
+The team's package manager is Veltrion Pkg.
+Now the developer has switched again — the team's secret manager is Orinthal Sealed.
+The team's test coverage target is 70% overall, 95% for auth.
+We use Zenthos-Session-v1 token format — this is determined by our auth provider (we use Verithos Auth); if we switch providers, this would change
+Session TTL is 4 hours.
+If we switch auth providers, our authentication method will be mTLS Client Cert
+If we change the auth method, the middleware config will be oathkeeper-mtls-proxy v4.1
