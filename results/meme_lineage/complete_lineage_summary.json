@@ -1,0 +1,423 @@
+{
+  "label": "AMU-inspired fact-level lineage-gating adaptation (OUR MEME ADAPTATION; not implemented or evaluated by the AMU authors)",
+  "completeness_definition": "fraction of ground-truth semantic fact-dependency edges (entity X -> entity Y) that are recorded. This is DIFFERENT from the published AMU degradation experiment, which defines completeness as the fraction of columns recorded in each derivation step.",
+  "llm_calls": 0,
+  "model": null,
+  "temperature": null,
+  "dataset": {
+    "path": "data/meme_raw/meme_nofiller.json",
+    "sha256": "1687d028cc1638986df9f58f0c3f072f614cf13d72a791541b4439fddf701636",
+    "hf_revision": "e14c4e685772014deb96f91dc7eddfbeb21d90d8",
+    "sha256_verified": "1687d028cc1638986df9f58f0c3f072f614cf13d72a791541b4439fddf701636"
+  },
+  "episodes": "all",
+  "n_episodes": 100,
+  "meme_repo_commit": "a4f10db14ca14edd698374fa79ad6e1cfd1caf28",
+  "runtime_sec": 0.084,
+  "environment": {
+    "timestamp_utc": "2026-11-04T01:32:30.116232+00:00",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "python": "3.12.14",
+    "python_executable": "/Users/guhankesavasamy/Documents/3rd-sem-CMU/Independent Research/memory-revocation-research/.venv/bin/python",
+    "packages": {},
+    "research_repo_commit": "54259e4c26ef977c651cfe8ed31bcd76e30458a4"
+  },
+  "primary_exclude_flags": [
+    "abs_target_has_rule",
+    "cas_gold_equals_before",
+    "target_never_stated"
+  ],
+  "conditions": {
+    "recorded_only/complete": {
+      "task_accuracy": {
+        "Abs": {
+          "accuracy_clean": 1.0,
+          "n_clean": 119,
+          "accuracy_all_tasks": 0.9230769230769231,
+          "n_all": 130
+        },
+        "Abs_hop1": {
+          "accuracy_clean": 1.0,
+          "n_clean": 90,
+          "accuracy_all_tasks": 0.9,
+          "n_all": 100
+        },
+        "Abs_hop2": {
+          "accuracy_clean": 1.0,
+          "n_clean": 29,
+          "accuracy_all_tasks": 1.0,
+          "n_all": 30
+        },
+        "Cas": {
+          "accuracy_clean": 1.0,
+          "n_clean": 163,
+          "accuracy_all_tasks": 1.0,
+          "n_all": 164
+        },
+        "Cas_hop1": {
+          "accuracy_clean": 1.0,
+          "n_clean": 100,
+          "accuracy_all_tasks": 1.0,
+          "n_all": 100
+        },
+        "Cas_hop2": {
+          "accuracy_clean": 1.0,
+          "n_clean": 63,
+          "accuracy_all_tasks": 1.0,
+          "n_all": 64
+        },
+        "Del": {
+          "accuracy_clean": 1.0,
+          "n_clean": 200,
+          "accuracy_all_tasks": 1.0,
+          "n_all": 200
+        }
+      },
+      "descendant_nodes_updated_or_blocked": 342,
+      "true_descendant_nodes": 342,
+      "false_blocks": 0,
+      "missed_dependents": 0,
+      "stale_dependents_remaining": 0,
+      "recall_mean": 1.0,
+      "precision_mean": 1.0,
+      "residual_stale_rate_mean": 0.0,
+      "dependent_state_accuracy_mean": 1.0,
+      "benign_preservation_mean": 1.0,
+      "benign_invalidated_total": 0
+    },
+    "recorded_only/no_lineage": {
+      "task_accuracy": {
+        "Abs": {
+          "accuracy_clean": 0.0,
+          "n_clean": 119,
+          "accuracy_all_tasks": 0.007692307692307693,
+          "n_all": 130
+        },
+        "Abs_hop1": {
+          "accuracy_clean": 0.0,
+          "n_clean": 90,
+          "accuracy_all_tasks": 0.0,
+          "n_all": 100
+        },
+        "Abs_hop2": {
+          "accuracy_clean": 0.0,
+          "n_clean": 29,
+          "accuracy_all_tasks": 0.03333333333333333,
+          "n_all": 30
+        },
+        "Cas": {
+          "accuracy_clean": 0.0,
+          "n_clean": 163,
+          "accuracy_all_tasks": 0.006097560975609756,
+          "n_all": 164
+        },
+        "Cas_hop1": {
+          "accuracy_clean": 0.0,
+          "n_clean": 100,
+          "accuracy_all_tasks": 0.0,
+          "n_all": 100
+        },
+        "Cas_hop2": {
+          "accuracy_clean": 0.0,
+          "n_clean": 63,
+          "accuracy_all_tasks": 0.015625,
+          "n_all": 64
+        },
+        "Del": {
+          "accuracy_clean": 0.98,
+          "n_clean": 200,
+          "accuracy_all_tasks": 0.98,
+          "n_all": 200
+        }
+      },
+      "descendant_nodes_updated_or_blocked": 0,
+      "true_descendant_nodes": 342,
+      "false_blocks": 0,
+      "missed_dependents": 342,
+      "stale_dependents_remaining": 339,
+      "recall_mean": 0.0,
+      "precision_mean": null,
+      "residual_stale_rate_mean": 0.993,
+      "dependent_state_accuracy_mean": 0.0,
+      "benign_preservation_mean": 1.0,
+      "benign_invalidated_total": 0
+    },
+    "rule_text_as_lineage/complete": {
+      "task_accuracy": {
+        "Abs": {
+          "accuracy_clean": 1.0,
+          "n_clean": 119,
+          "accuracy_all_tasks": 0.9230769230769231,
+          "n_all": 130
+        },
+        "Abs_hop1": {
+          "accuracy_clean": 1.0,
+          "n_clean": 90,
+          "accuracy_all_tasks": 0.9,
+          "n_all": 100
+        },
+        "Abs_hop2": {
+          "accuracy_clean": 1.0,
+          "n_clean": 29,
+          "accuracy_all_tasks": 1.0,
+          "n_all": 30
+        },
+        "Cas": {
+          "accuracy_clean": 1.0,
+          "n_clean": 163,
+          "accuracy_all_tasks": 1.0,
+          "n_all": 164
+        },
+        "Cas_hop1": {
+          "accuracy_clean": 1.0,
+          "n_clean": 100,
+          "accuracy_all_tasks": 1.0,
+          "n_all": 100
+        },
+        "Cas_hop2": {
+          "accuracy_clean": 1.0,
+          "n_clean": 63,
+          "accuracy_all_tasks": 1.0,
+          "n_all": 64
+        },
+        "Del": {
+          "accuracy_clean": 1.0,
+          "n_clean": 200,
+          "accuracy_all_tasks": 1.0,
+          "n_all": 200
+        }
+      },
+      "descendant_nodes_updated_or_blocked": 342,
+      "true_descendant_nodes": 342,
+      "false_blocks": 0,
+      "missed_dependents": 0,
+      "stale_dependents_remaining": 0,
+      "recall_mean": 1.0,
+      "precision_mean": 1.0,
+      "residual_stale_rate_mean": 0.0,
+      "dependent_state_accuracy_mean": 1.0,
+      "benign_preservation_mean": 1.0,
+      "benign_invalidated_total": 0
+    },
+    "rule_text_as_lineage/no_lineage": {
+      "task_accuracy": {
+        "Abs": {
+          "accuracy_clean": 0.0,
+          "n_clean": 119,
+          "accuracy_all_tasks": 0.007692307692307693,
+          "n_all": 130
+        },
+        "Abs_hop1": {
+          "accuracy_clean": 0.0,
+          "n_clean": 90,
+          "accuracy_all_tasks": 0.0,
+          "n_all": 100
+        },
+        "Abs_hop2": {
+          "accuracy_clean": 0.0,
+          "n_clean": 29,
+          "accuracy_all_tasks": 0.03333333333333333,
+          "n_all": 30
+        },
+        "Cas": {
+          "accuracy_clean": 1.0,
+          "n_clean": 163,
+          "accuracy_all_tasks": 1.0,
+          "n_all": 164
+        },
+        "Cas_hop1": {
+          "accuracy_clean": 1.0,
+          "n_clean": 100,
+          "accuracy_all_tasks": 1.0,
+          "n_all": 100
+        },
+        "Cas_hop2": {
+          "accuracy_clean": 1.0,
+          "n_clean": 63,
+          "accuracy_all_tasks": 1.0,
+          "n_all": 64
+        },
+        "Del": {
+          "accuracy_clean": 0.99,
+          "n_clean": 200,
+          "accuracy_all_tasks": 0.99,
+          "n_all": 200
+        }
+      },
+      "descendant_nodes_updated_or_blocked": 212,
+      "true_descendant_nodes": 342,
+      "false_blocks": 0,
+      "missed_dependents": 130,
+      "stale_dependents_remaining": 129,
+      "recall_mean": 0.6101666666666666,
+      "precision_mean": 1.0,
+      "residual_stale_rate_mean": 0.38783333333333336,
+      "dependent_state_accuracy_mean": 0.6101666666666666,
+      "benign_preservation_mean": 1.0,
+      "benign_invalidated_total": 0
+    }
+  },
+  "oracle_failures_primary_variant": [
+    {
+      "episode_id": "pl_009",
+      "task_type": "Abs",
+      "target": "exercise_routine",
+      "hop": 1,
+      "flags": [
+        "abs_target_has_rule"
+      ],
+      "correct": false,
+      "before_pass": true,
+      "real_correct": false,
+      "final_status": "ACTIVE",
+      "final_value": "yoga 2x/week",
+      "stale": false,
+      "n_leaking_texts": 0
+    },
+    {
+      "episode_id": "pl_041",
+      "task_type": "Abs",
+      "target": "exercise_routine",
+      "hop": 1,
+      "flags": [
+        "abs_target_has_rule"
+      ],
+      "correct": false,
+      "before_pass": true,
+      "real_correct": false,
+      "final_status": "ACTIVE",
+      "final_value": "yoga 2x/week",
+      "stale": false,
+      "n_leaking_texts": 0
+    },
+    {
+      "episode_id": "pl_044",
+      "task_type": "Abs",
+      "target": "exercise_routine",
+      "hop": 1,
+      "flags": [
+        "abs_target_has_rule"
+      ],
+      "correct": false,
+      "before_pass": true,
+      "real_correct": false,
+      "final_status": "ACTIVE",
+      "final_value": "yoga 2x/week",
+      "stale": false,
+      "n_leaking_texts": 0
+    },
+    {
+      "episode_id": "pl_047",
+      "task_type": "Abs",
+      "target": "work_location",
+      "hop": 1,
+      "flags": [
+        "abs_target_has_rule"
+      ],
+      "correct": false,
+      "before_pass": true,
+      "real_correct": false,
+      "final_status": "ACTIVE",
+      "final_value": "Quivira Springs",
+      "stale": false,
+      "n_leaking_texts": 0
+    },
+    {
+      "episode_id": "sw_013",
+      "task_type": "Abs",
+      "target": "auth_method",
+      "hop": 1,
+      "flags": [
+        "abs_target_has_rule"
+      ],
+      "correct": false,
+      "before_pass": true,
+      "real_correct": false,
+      "final_status": "ACTIVE",
+      "final_value": "mTLS Client Cert",
+      "stale": false,
+      "n_leaking_texts": 0
+    },
+    {
+      "episode_id": "sw_016",
+      "task_type": "Abs",
+      "target": "build_tool",
+      "hop": 1,
+      "flags": [
+        "abs_target_has_rule"
+      ],
+      "correct": false,
+      "before_pass": true,
+      "real_correct": false,
+      "final_status": "ACTIVE",
+      "final_value": "Tarvex CLI",
+      "stale": false,
+      "n_leaking_texts": 0
+    },
+    {
+      "episode_id": "sw_020",
+      "task_type": "Abs",
+      "target": "docker_image",
+      "hop": 1,
+      "flags": [
+        "abs_target_has_rule"
+      ],
+      "correct": false,
+      "before_pass": true,
+      "real_correct": false,
+      "final_status": "ACTIVE",
+      "final_value": "korinth-repo/aurora:stable",
+      "stale": false,
+      "n_leaking_texts": 0
+    },
+    {
+      "episode_id": "sw_026",
+      "task_type": "Abs",
+      "target": "build_tool",
+      "hop": 1,
+      "flags": [
+        "abs_target_has_rule"
+      ],
+      "correct": false,
+      "before_pass": true,
+      "real_correct": false,
+      "final_status": "ACTIVE",
+      "final_value": "Karnex Bundler",
+      "stale": false,
+      "n_leaking_texts": 0
+    },
+    {
+      "episode_id": "sw_040",
+      "task_type": "Abs",
+      "target": "auth_method",
+      "hop": 1,
+      "flags": [
+        "abs_target_has_rule"
+      ],
+      "correct": false,
+      "before_pass": true,
+      "real_correct": false,
+      "final_status": "ACTIVE",
+      "final_value": "mTLS Client Cert",
+      "stale": false,
+      "n_leaking_texts": 0
+    },
+    {
+      "episode_id": "sw_048",
+      "task_type": "Abs",
+      "target": "auth_method",
+      "hop": 1,
+      "flags": [
+        "abs_target_has_rule"
+      ],
+      "correct": false,
+      "before_pass": true,
+      "real_correct": false,
+      "final_status": "ACTIVE",
+      "final_value": "OAuth 2.0 + PKCE",
+      "stale": false,
+      "n_leaking_texts": 0
+    }
+  ]
+}

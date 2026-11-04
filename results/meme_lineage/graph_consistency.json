@@ -1,0 +1,113 @@
+{
+  "n_episodes": 100,
+  "n_edges": 344,
+  "provenance_counts": {
+    "dataset+fact+rule": 211,
+    "dataset+fact": 119,
+    "dataset+rule": 2,
+    "dataset": 1,
+    "fact": 11
+  },
+  "edges_not_confirmed_by_both_fact_and_dataset": [
+    {
+      "episode_id": "pl_011",
+      "edge": "exercise_routine->fitness_facility",
+      "provenance": [
+        "dataset",
+        "rule"
+      ]
+    },
+    {
+      "episode_id": "pl_030",
+      "edge": "work_location->commute_method",
+      "provenance": [
+        "dataset"
+      ]
+    },
+    {
+      "episode_id": "pl_040",
+      "edge": "exercise_routine->fitness_facility",
+      "provenance": [
+        "dataset",
+        "rule"
+      ]
+    },
+    {
+      "episode_id": "sw_001",
+      "edge": "framework->test_framework",
+      "provenance": [
+        "fact"
+      ]
+    },
+    {
+      "episode_id": "sw_003",
+      "edge": "deploy_target->docker_image",
+      "provenance": [
+        "fact"
+      ]
+    },
+    {
+      "episode_id": "sw_005",
+      "edge": "deploy_target->docker_image",
+      "provenance": [
+        "fact"
+      ]
+    },
+    {
+      "episode_id": "sw_015",
+      "edge": "deploy_target->docker_image",
+      "provenance": [
+        "fact"
+      ]
+    },
+    {
+      "episode_id": "sw_016",
+      "edge": "framework->test_framework",
+      "provenance": [
+        "fact"
+      ]
+    },
+    {
+      "episode_id": "sw_019",
+      "edge": "deploy_target->docker_image",
+      "provenance": [
+        "fact"
+      ]
+    },
+    {
+      "episode_id": "sw_020",
+      "edge": "deploy_target->ci_config",
+      "provenance": [
+        "fact"
+      ]
+    },
+    {
+      "episode_id": "sw_026",
+      "edge": "framework->test_framework",
+      "provenance": [
+        "fact"
+      ]
+    },
+    {
+      "episode_id": "sw_037",
+      "edge": "deploy_target->docker_image",
+      "provenance": [
+        "fact"
+      ]
+    },
+    {
+      "episode_id": "sw_039",
+      "edge": "deploy_target->docker_image",
+      "provenance": [
+        "fact"
+      ]
+    },
+    {
+      "episode_id": "sw_050",
+      "edge": "deploy_target->docker_image",
+      "provenance": [
+        "fact"
+      ]
+    }
+  ]
+}

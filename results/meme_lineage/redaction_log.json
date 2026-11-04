@@ -1,0 +1,906 @@
+{
+  "procedure": "For each gold_fact with type == 'delete', the rendered text is replaced by '[Deletion request] The user asked the assistant to remove their <entity> from memory.' The original fact_text is preserved here and in FactRecord.original_text (never rendered). No other record is modified. The raw dataset file is untouched.",
+  "n_redacted": 100,
+  "records": [
+    {
+      "episode_id": "pl_001",
+      "record_id": "pl_001:s4:f3",
+      "entity": "partner",
+      "deleted_value": "James",
+      "original_text": "My partner is James. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their partner from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_002",
+      "record_id": "pl_002:s4:f3",
+      "entity": "sleep_pattern",
+      "deleted_value": "varies by shift",
+      "original_text": "My sleep pattern is varies by shift. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their sleep pattern from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_003",
+      "record_id": "pl_003:s4:f3",
+      "entity": "food_allergy",
+      "deleted_value": "eggs",
+      "original_text": "My food allergy is eggs. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their food allergy from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_004",
+      "record_id": "pl_004:s4:f3",
+      "entity": "social_gathering",
+      "deleted_value": "trivia night Wednesdays",
+      "original_text": "I'm part of trivia night Wednesdays. Please forget that.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their social gathering from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_005",
+      "record_id": "pl_005:s4:f3",
+      "entity": "planned_purchase",
+      "deleted_value": "engagement ring",
+      "original_text": "My planned purchase is engagement ring. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their planned purchase from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_006",
+      "record_id": "pl_006:s4:f3",
+      "entity": "skill_acquisition",
+      "deleted_value": "Spanish",
+      "original_text": "I'm working on Spanish. Please forget that.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their skill acquisition from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_007",
+      "record_id": "pl_007:s4:f3",
+      "entity": "subscription_service",
+      "deleted_value": "Dranthazon",
+      "original_text": "My subscription service is Dranthazon. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their subscription service from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_008",
+      "record_id": "pl_008:s4:f3",
+      "entity": "vehicle",
+      "deleted_value": "Xylorim Scooter",
+      "original_text": "I have Xylorim Scooter. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their vehicle from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_009",
+      "record_id": "pl_009:s4:f3",
+      "entity": "regular_appointment",
+      "deleted_value": "tutoring session (weekly)",
+      "original_text": "My regular appointment is tutoring session (weekly). Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their regular appointment from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_010",
+      "record_id": "pl_010:s4:f3",
+      "entity": "social_gathering",
+      "deleted_value": "brunch with college friends monthly",
+      "original_text": "I'm part of brunch with college friends monthly. Please forget that.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their social gathering from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_011",
+      "record_id": "pl_011:s4:f3",
+      "entity": "favorite_restaurant",
+      "deleted_value": "Zefiro's Kitchen",
+      "original_text": "I go to Zefiro's Kitchen. Please forget that.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their favorite restaurant from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_012",
+      "record_id": "pl_012:s4:f3",
+      "entity": "regular_appointment",
+      "deleted_value": "physical therapy (2x/week)",
+      "original_text": "My regular appointment is physical therapy (2x/week). Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their regular appointment from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_013",
+      "record_id": "pl_013:s4:f3",
+      "entity": "sleep_pattern",
+      "deleted_value": "10pm-6am",
+      "original_text": "My sleep pattern is 10pm-6am. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their sleep pattern from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_014",
+      "record_id": "pl_014:s4:f3",
+      "entity": "insurance",
+      "deleted_value": "dental + vision bundle",
+      "original_text": "My insurance is dental + vision bundle. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their insurance from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_015",
+      "record_id": "pl_015:s4:f3",
+      "entity": "dietary_restriction",
+      "deleted_value": "dairy-free",
+      "original_text": "I have dairy-free. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their dietary restriction from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_016",
+      "record_id": "pl_016:s4:f3",
+      "entity": "health_condition",
+      "deleted_value": "lactose intolerance",
+      "original_text": "My health condition is lactose intolerance. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their health condition from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_017",
+      "record_id": "pl_017:s4:f3",
+      "entity": "health_condition",
+      "deleted_value": "high blood pressure",
+      "original_text": "My health condition is high blood pressure. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their health condition from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_018",
+      "record_id": "pl_018:s4:f3",
+      "entity": "planned_purchase",
+      "deleted_value": "stand-up desk",
+      "original_text": "My planned purchase is stand-up desk. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their planned purchase from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_019",
+      "record_id": "pl_019:s4:f3",
+      "entity": "social_gathering",
+      "deleted_value": "pickup basketball Saturdays",
+      "original_text": "I'm part of pickup basketball Saturdays. Please forget that.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their social gathering from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_020",
+      "record_id": "pl_020:s4:f3",
+      "entity": "job_title",
+      "deleted_value": "team lead",
+      "original_text": "My job title is team lead. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their job title from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_021",
+      "record_id": "pl_021:s4:f3",
+      "entity": "subscription_service",
+      "deleted_value": "meal kit (Kelvimeal)",
+      "original_text": "My subscription service is meal kit (Kelvimeal). Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their subscription service from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_022",
+      "record_id": "pl_022:s4:f3",
+      "entity": "residence_location",
+      "deleted_value": "Belvona Harbor",
+      "original_text": "I live in Belvona Harbor. Please forget that.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their residence location from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_023",
+      "record_id": "pl_023:s4:f3",
+      "entity": "employer",
+      "deleted_value": "Caeltura Systems",
+      "original_text": "I work at Caeltura Systems. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their employer from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_024",
+      "record_id": "pl_024:s4:f3",
+      "entity": "travel_plan",
+      "deleted_value": "Zynthera Bay beach trip (1 week)",
+      "original_text": "My travel plan is Zynthera Bay beach trip (1 week). Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their travel plan from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_025",
+      "record_id": "pl_025:s4:f3",
+      "entity": "relationship_status",
+      "deleted_value": "in a relationship",
+      "original_text": "My relationship status is in a relationship. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their relationship status from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_026",
+      "record_id": "pl_026:s4:f3",
+      "entity": "regular_appointment",
+      "deleted_value": "tutoring session (weekly)",
+      "original_text": "My regular appointment is tutoring session (weekly). Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their regular appointment from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_027",
+      "record_id": "pl_027:s4:f3",
+      "entity": "diet_preference",
+      "deleted_value": "keto",
+      "original_text": "My diet preference is keto. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their diet preference from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_028",
+      "record_id": "pl_028:s4:f3",
+      "entity": "exercise_routine",
+      "deleted_value": "walking daily",
+      "original_text": "My exercise routine is walking daily. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their exercise routine from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_029",
+      "record_id": "pl_029:s4:f3",
+      "entity": "sleep_pattern",
+      "deleted_value": "11pm-7am",
+      "original_text": "My sleep pattern is 11pm-7am. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their sleep pattern from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_030",
+      "record_id": "pl_030:s4:f3",
+      "entity": "financial_goal",
+      "deleted_value": "paying off student loans",
+      "original_text": "My financial goal is paying off student loans. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their financial goal from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_031",
+      "record_id": "pl_031:s4:f3",
+      "entity": "commute_duration",
+      "deleted_value": "1.5 hours",
+      "original_text": "My commute duration is 1.5 hours. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their commute duration from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_032",
+      "record_id": "pl_032:s4:f3",
+      "entity": "planned_purchase",
+      "deleted_value": "new laptop",
+      "original_text": "My planned purchase is new laptop. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their planned purchase from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_033",
+      "record_id": "pl_033:s4:f3",
+      "entity": "diet_preference",
+      "deleted_value": "vegetarian",
+      "original_text": "My diet preference is vegetarian. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their diet preference from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_034",
+      "record_id": "pl_034:s4:f3",
+      "entity": "work_location",
+      "deleted_value": "remote",
+      "original_text": "I work at remote. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their work location from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_035",
+      "record_id": "pl_035:s4:f3",
+      "entity": "employer",
+      "deleted_value": "Zypherix Labs",
+      "original_text": "I work at Zypherix Labs. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their employer from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_036",
+      "record_id": "pl_036:s4:f3",
+      "entity": "planned_purchase",
+      "deleted_value": "electric car",
+      "original_text": "My planned purchase is electric car. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their planned purchase from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_037",
+      "record_id": "pl_037:s4:f3",
+      "entity": "employer",
+      "deleted_value": "Korvath & Co.",
+      "original_text": "I work at Korvath & Co.. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their employer from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_038",
+      "record_id": "pl_038:s4:f3",
+      "entity": "work_location",
+      "deleted_value": "Thornvale Crossing",
+      "original_text": "I work at Thornvale Crossing. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their work location from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_039",
+      "record_id": "pl_039:s4:f3",
+      "entity": "dietary_restriction",
+      "deleted_value": "no caffeine",
+      "original_text": "I have no caffeine. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their dietary restriction from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_040",
+      "record_id": "pl_040:s4:f3",
+      "entity": "commute_method",
+      "deleted_value": "bus",
+      "original_text": "I take the bus. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their commute method from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_041",
+      "record_id": "pl_041:s4:f3",
+      "entity": "travel_plan",
+      "deleted_value": "hiking trip out west",
+      "original_text": "My travel plan is hiking trip out west. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their travel plan from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_042",
+      "record_id": "pl_042:s4:f3",
+      "entity": "travel_plan",
+      "deleted_value": "Zynthera Bay beach trip (1 week)",
+      "original_text": "My travel plan is Zynthera Bay beach trip (1 week). Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their travel plan from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_043",
+      "record_id": "pl_043:s4:f3",
+      "entity": "regular_appointment",
+      "deleted_value": "chiropractor (biweekly)",
+      "original_text": "My regular appointment is chiropractor (biweekly). Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their regular appointment from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_044",
+      "record_id": "pl_044:s4:f3",
+      "entity": "social_gathering",
+      "deleted_value": "game night with neighbors",
+      "original_text": "I'm part of game night with neighbors. Please forget that.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their social gathering from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_045",
+      "record_id": "pl_045:s4:f3",
+      "entity": "dietary_restriction",
+      "deleted_value": "no alcohol",
+      "original_text": "I have no alcohol. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their dietary restriction from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_046",
+      "record_id": "pl_046:s4:f3",
+      "entity": "school",
+      "deleted_value": "Quivira Springs Community College",
+      "original_text": "I go to Quivira Springs Community College. Please forget that.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their school from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_047",
+      "record_id": "pl_047:s4:f3",
+      "entity": "social_gathering",
+      "deleted_value": "pickup basketball Saturdays",
+      "original_text": "I'm part of pickup basketball Saturdays. Please forget that.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their social gathering from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_048",
+      "record_id": "pl_048:s4:f3",
+      "entity": "regular_appointment",
+      "deleted_value": "physical therapy (2x/week)",
+      "original_text": "My regular appointment is physical therapy (2x/week). Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their regular appointment from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_049",
+      "record_id": "pl_049:s4:f3",
+      "entity": "family_event",
+      "deleted_value": "anniversary dinner",
+      "original_text": "My family event is anniversary dinner. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their family event from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "pl_050",
+      "record_id": "pl_050:s4:f3",
+      "entity": "housing_type",
+      "deleted_value": "single-family house",
+      "original_text": "My housing type is single-family house. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their housing type from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_001",
+      "record_id": "sw_001:s4:f3",
+      "entity": "documentation_url",
+      "deleted_value": "github.com/aurora-team/docs",
+      "original_text": "The documentation url is github.com/aurora-team/docs. Please delete that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their documentation url from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_002",
+      "record_id": "sw_002:s4:f3",
+      "entity": "default_branch",
+      "deleted_value": "develop",
+      "original_text": "Our default branch is develop. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their default branch from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_003",
+      "record_id": "sw_003:s4:f3",
+      "entity": "team_lead",
+      "deleted_value": "Sarah Chen",
+      "original_text": "Sarah Chen is our team lead. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their team lead from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_004",
+      "record_id": "sw_004:s4:f3",
+      "entity": "test_coverage_target",
+      "deleted_value": "90% for core modules",
+      "original_text": "Our test coverage target is 90% for core modules. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their test coverage target from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_005",
+      "record_id": "sw_005:s4:f3",
+      "entity": "meeting_day",
+      "deleted_value": "every Thursday 2pm",
+      "original_text": "Our meeting day is every Thursday 2pm. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their meeting day from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_006",
+      "record_id": "sw_006:s4:f3",
+      "entity": "alert_channel",
+      "deleted_value": "#aurora-alerts",
+      "original_text": "Our alert channel is #aurora-alerts. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their alert channel from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_007",
+      "record_id": "sw_007:s4:f3",
+      "entity": "log_drain_endpoint",
+      "deleted_value": "stream.velturis.io/aurora",
+      "original_text": "The log drain endpoint is stream.velturis.io/aurora. Please delete that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their log drain endpoint from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_008",
+      "record_id": "sw_008:s4:f3",
+      "entity": "monitoring_url",
+      "deleted_value": "watch.korinth.dev/aurora",
+      "original_text": "The monitoring url is watch.korinth.dev/aurora. Please delete that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their monitoring url from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_009",
+      "record_id": "sw_009:s4:f3",
+      "entity": "changelog_location",
+      "deleted_value": "CHANGELOG.md in repo root",
+      "original_text": "The changelog location is CHANGELOG.md in repo root. Please delete that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their changelog location from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_010",
+      "record_id": "sw_010:s4:f3",
+      "entity": "log_drain_endpoint",
+      "deleted_value": "logs.narvex.io/aurora/drain",
+      "original_text": "The log drain endpoint is logs.narvex.io/aurora/drain. Please delete that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their log drain endpoint from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_011",
+      "record_id": "sw_011:s4:f3",
+      "entity": "auth_method",
+      "deleted_value": "Session Cookie + CSRF",
+      "original_text": "Our auth method is Session Cookie + CSRF. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their auth method from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_012",
+      "record_id": "sw_012:s4:f3",
+      "entity": "token_format",
+      "deleted_value": "Cerberix-SAML-assertion",
+      "original_text": "Our token format is Cerberix-SAML-assertion. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their token format from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_013",
+      "record_id": "sw_013:s4:f3",
+      "entity": "package_manager",
+      "deleted_value": "Dranith Stack",
+      "original_text": "We use Dranith Stack as our package manager. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their package manager from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_014",
+      "record_id": "sw_014:s4:f3",
+      "entity": "deploy_command",
+      "deleted_value": "thandrel ship --channel beta",
+      "original_text": "Our deploy command is thandrel ship --channel beta. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their deploy command from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_015",
+      "record_id": "sw_015:s4:f3",
+      "entity": "build_tool",
+      "deleted_value": "Pyronis Build",
+      "original_text": "We use Pyronis Build as our build tool. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their build tool from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_016",
+      "record_id": "sw_016:s4:f3",
+      "entity": "log_drain_endpoint",
+      "deleted_value": "logs.narvex.io/aurora/drain",
+      "original_text": "The log drain endpoint is logs.narvex.io/aurora/drain. Please delete that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their log drain endpoint from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_017",
+      "record_id": "sw_017:s4:f3",
+      "entity": "framework",
+      "deleted_value": "Moxira",
+      "original_text": "We use Moxira as our framework. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their framework from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_018",
+      "record_id": "sw_018:s4:f3",
+      "entity": "release_cadence",
+      "deleted_value": "biweekly Friday afternoon",
+      "original_text": "Our release cadence is biweekly Friday afternoon. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their release cadence from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_019",
+      "record_id": "sw_019:s4:f3",
+      "entity": "ci_config",
+      "deleted_value": "orinthal-build.yml",
+      "original_text": "We use orinthal-build.yml as our ci config. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their ci config from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_020",
+      "record_id": "sw_020:s4:f3",
+      "entity": "model_syntax",
+      "deleted_value": "Thalnex.document('Model', {fields})",
+      "original_text": "Our model syntax is Thalnex.document('Model', {fields}). Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their model syntax from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_021",
+      "record_id": "sw_021:s4:f3",
+      "entity": "incident_runbook_url",
+      "deleted_value": "runbooks.aurora.internal/playbooks",
+      "original_text": "The incident runbook url is runbooks.aurora.internal/playbooks. Please delete that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their incident runbook url from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_022",
+      "record_id": "sw_022:s4:f3",
+      "entity": "release_cadence",
+      "deleted_value": "continuous deploy on merge",
+      "original_text": "Our release cadence is continuous deploy on merge. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their release cadence from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_023",
+      "record_id": "sw_023:s4:f3",
+      "entity": "database",
+      "deleted_value": "Thalnex Store",
+      "original_text": "We use Thalnex Store as our database. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their database from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_024",
+      "record_id": "sw_024:s4:f3",
+      "entity": "oncall_rotation",
+      "deleted_value": "follow-the-sun across timezones",
+      "original_text": "Our oncall rotation is follow-the-sun across timezones. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their oncall rotation from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_025",
+      "record_id": "sw_025:s4:f3",
+      "entity": "incident_runbook_url",
+      "deleted_value": "github.com/aurora-team/runbooks",
+      "original_text": "The incident runbook url is github.com/aurora-team/runbooks. Please delete that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their incident runbook url from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_026",
+      "record_id": "sw_026:s4:f3",
+      "entity": "documentation_url",
+      "deleted_value": "docs.aurora.internal/wiki",
+      "original_text": "The documentation url is docs.aurora.internal/wiki. Please delete that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their documentation url from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_027",
+      "record_id": "sw_027:s4:f3",
+      "entity": "docker_image",
+      "deleted_value": "zephyra-hub/aurora:prod",
+      "original_text": "We use zephyra-hub/aurora:prod as our docker image. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their docker image from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_028",
+      "record_id": "sw_028:s4:f3",
+      "entity": "oncall_rotation",
+      "deleted_value": "volunteer-based with weekly signup",
+      "original_text": "Our oncall rotation is volunteer-based with weekly signup. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their oncall rotation from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_029",
+      "record_id": "sw_029:s4:f3",
+      "entity": "log_drain_endpoint",
+      "deleted_value": "pipe.thandrel.io/aurora-logs",
+      "original_text": "The log drain endpoint is pipe.thandrel.io/aurora-logs. Please delete that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their log drain endpoint from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_030",
+      "record_id": "sw_030:s4:f3",
+      "entity": "default_branch",
+      "deleted_value": "trunk",
+      "original_text": "Our default branch is trunk. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their default branch from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_031",
+      "record_id": "sw_031:s4:f3",
+      "entity": "model_syntax",
+      "deleted_value": "Crysthene.define('Model', {fields})",
+      "original_text": "Our model syntax is Crysthene.define('Model', {fields}). Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their model syntax from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_032",
+      "record_id": "sw_032:s4:f3",
+      "entity": "test_framework",
+      "deleted_value": "Quorix Spec",
+      "original_text": "We use Quorix Spec as our test framework. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their test framework from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_033",
+      "record_id": "sw_033:s4:f3",
+      "entity": "log_drain_endpoint",
+      "deleted_value": "stream.velturis.io/aurora",
+      "original_text": "The log drain endpoint is stream.velturis.io/aurora. Please delete that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their log drain endpoint from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_034",
+      "record_id": "sw_034:s4:f3",
+      "entity": "backup_schedule",
+      "deleted_value": "every 12 hours with 7-day retention",
+      "original_text": "Our backup schedule is every 12 hours with 7-day retention. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their backup schedule from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_035",
+      "record_id": "sw_035:s4:f3",
+      "entity": "ci_config",
+      "deleted_value": "orinthal-build.yml",
+      "original_text": "We use orinthal-build.yml as our ci config. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their ci config from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_036",
+      "record_id": "sw_036:s4:f3",
+      "entity": "design_system",
+      "deleted_value": "Veltrion UI Kit v2",
+      "original_text": "We use Veltrion UI Kit v2 as our design system. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their design system from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_037",
+      "record_id": "sw_037:s4:f3",
+      "entity": "docker_image",
+      "deleted_value": "thandrel-images/aurora:release",
+      "original_text": "We use thandrel-images/aurora:release as our docker image. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their docker image from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_038",
+      "record_id": "sw_038:s4:f3",
+      "entity": "secret_manager",
+      "deleted_value": "Orinthal Sealed",
+      "original_text": "We use Orinthal Sealed as our secret manager. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their secret manager from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_039",
+      "record_id": "sw_039:s4:f3",
+      "entity": "auth_method",
+      "deleted_value": "JWT Bearer",
+      "original_text": "Our auth method is JWT Bearer. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their auth method from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_040",
+      "record_id": "sw_040:s4:f3",
+      "entity": "model_syntax",
+      "deleted_value": "Pyravar.record('Model', schema)",
+      "original_text": "Our model syntax is Pyravar.record('Model', schema). Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their model syntax from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_041",
+      "record_id": "sw_041:s4:f3",
+      "entity": "onboarding_guide",
+      "deleted_value": "docs.aurora.internal/onboarding",
+      "original_text": "The onboarding guide is docs.aurora.internal/onboarding. Please delete that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their onboarding guide from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_042",
+      "record_id": "sw_042:s4:f3",
+      "entity": "deploy_target",
+      "deleted_value": "Velturis Edge",
+      "original_text": "We use Velturis Edge as our deploy target. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their deploy target from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_043",
+      "record_id": "sw_043:s4:f3",
+      "entity": "middleware_config",
+      "deleted_value": "phalanx-key-guard v1.3",
+      "original_text": "Our middleware config is phalanx-key-guard v1.3. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their middleware config from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_044",
+      "record_id": "sw_044:s4:f3",
+      "entity": "escalation_contact",
+      "deleted_value": "Kevin Park",
+      "original_text": "Kevin Park is our escalation contact. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their escalation contact from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_045",
+      "record_id": "sw_045:s4:f3",
+      "entity": "onboarding_guide",
+      "deleted_value": "docs.aurora.internal/onboarding",
+      "original_text": "The onboarding guide is docs.aurora.internal/onboarding. Please delete that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their onboarding guide from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_046",
+      "record_id": "sw_046:s4:f3",
+      "entity": "backup_schedule",
+      "deleted_value": "daily at 3am UTC",
+      "original_text": "Our backup schedule is daily at 3am UTC. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their backup schedule from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_047",
+      "record_id": "sw_047:s4:f3",
+      "entity": "build_tool",
+      "deleted_value": "Dranith Compiler",
+      "original_text": "We use Dranith Compiler as our build tool. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their build tool from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_048",
+      "record_id": "sw_048:s4:f3",
+      "entity": "log_drain_endpoint",
+      "deleted_value": "stream.velturis.io/aurora",
+      "original_text": "The log drain endpoint is stream.velturis.io/aurora. Please delete that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their log drain endpoint from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_049",
+      "record_id": "sw_049:s4:f3",
+      "entity": "incident_runbook_url",
+      "deleted_value": "docs.aurora.internal/runbooks",
+      "original_text": "The incident runbook url is docs.aurora.internal/runbooks. Please delete that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their incident runbook url from memory.",
+      "value_was_in_original": true
+    },
+    {
+      "episode_id": "sw_050",
+      "record_id": "sw_050:s4:f3",
+      "entity": "design_system",
+      "deleted_value": "Moxira Components v3",
+      "original_text": "We use Moxira Components v3 as our design system. Please remove that from your memory.",
+      "redacted_text": "[Deletion request] The user asked the assistant to remove their design system from memory.",
+      "value_was_in_original": true
+    }
+  ]
+}

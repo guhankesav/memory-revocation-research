@@ -1,0 +1,49 @@
+# Phases 3-5: controlled fact-level store, complete-lineage oracle, incomplete-lineage ablation.
+# Deterministic (no LLM calls). Label: AMU-inspired fact-level lineage-gating adaptation
+# (OUR MEME ADAPTATION) — not a system implemented or evaluated by the AMU authors.
+
+dataset:
+  path: data/meme_raw/meme_nofiller.json
+  sha256: 1687d028cc1638986df9f58f0c3f072f614cf13d72a791541b4439fddf701636
+  hf_revision: e14c4e685772014deb96f91dc7eddfbeb21d90d8
+
+# "all" or a per-domain count, e.g. {personal_life: 10, software_project: 10}.
+# Structural evaluation is free, so all 100 episodes are used.
+episodes: all
+
+# Tasks with these dataset-quirk flags are excluded from PRIMARY accuracy numbers.
+# All-task numbers are always reported alongside. See src/meme_adapter/build_store.TASK_FLAGS.
+primary_exclude_flags: [abs_target_has_rule, cas_gold_equals_before, target_never_stated]
+
+variants:
+  recorded_only:          # primary: maintenance follows recorded dependency edges only
+    rule_triggers: false
+  rule_text_as_lineage:   # secondary: a stored rule "if X changes, Y becomes Z" also triggers recomputation
+    rule_triggers: true
+primary_variant: recorded_only
+
+enumeration:
+  max_exhaustive_edges: 10   # enumerate all 2^|E| removal subsets when |E| <= this
+  stratified_per_k: 64       # otherwise: up to this many subsets per number-of-missing-edges k
+  seed: 0
+
+bootstrap:
+  n: 2000
+  seed: 0
+  ci: 0.95
+
+# Realized-completeness bins for the main table: [low, high, label]; low inclusive,
+# high exclusive except the exact 1.0 and 0.0 bins.
+completeness_bins:
+  - [1.0, 1.0, "100%"]
+  - [0.75, 1.0, "75-<100%"]
+  - [0.5, 0.75, "50-<75%"]
+  - [0.25, 0.5, "25-<50%"]
+  - [0.0, 0.25, ">0-<25%"]
+  - [0.0, 0.0, "0%"]
+
+outputs:
+  ground_truth_dir: results/meme_lineage
+  complete_lineage_dir: results/meme_lineage
+  ablation_dir: results/lineage_ablation
+  plots_dir: plots

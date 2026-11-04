@@ -1,0 +1,8 @@
+{"ts": "2026-11-04T01:32:14.963480+00:00", "level": "INFO", "logger": "phase4", "msg": "condition_done", "variant": "recorded_only", "condition": "complete", "cas": 1.0}
+{"ts": "2026-11-04T01:32:14.974291+00:00", "level": "INFO", "logger": "phase4", "msg": "condition_done", "variant": "recorded_only", "condition": "no_lineage", "cas": 0.0}
+{"ts": "2026-11-04T01:32:14.990598+00:00", "level": "INFO", "logger": "phase4", "msg": "condition_done", "variant": "rule_text_as_lineage", "condition": "complete", "cas": 1.0}
+{"ts": "2026-11-04T01:32:15.001789+00:00", "level": "INFO", "logger": "phase4", "msg": "condition_done", "variant": "rule_text_as_lineage", "condition": "no_lineage", "cas": 1.0}
+{"ts": "2026-11-04T01:32:30.065874+00:00", "level": "INFO", "logger": "phase4", "msg": "condition_done", "variant": "recorded_only", "condition": "complete", "cas": 1.0}
+{"ts": "2026-11-04T01:32:30.076850+00:00", "level": "INFO", "logger": "phase4", "msg": "condition_done", "variant": "recorded_only", "condition": "no_lineage", "cas": 0.0}
+{"ts": "2026-11-04T01:32:30.093376+00:00", "level": "INFO", "logger": "phase4", "msg": "condition_done", "variant": "rule_text_as_lineage", "condition": "complete", "cas": 1.0}
+{"ts": "2026-11-04T01:32:30.104625+00:00", "level": "INFO", "logger": "phase4", "msg": "condition_done", "variant": "rule_text_as_lineage", "condition": "no_lineage", "cas": 1.0}
