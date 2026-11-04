@@ -1,0 +1,34 @@
+# Phase 6 EXPLORATORY run with the local Codex CLI (ChatGPT account) — NOT the official pipeline.
+# Every output is labelled EXPLORATORY_CODEX_BACKEND. Never report these as gpt-4.1-mini / gpt-4o /
+# OpenAI API results or as an official MEME reproduction. The MEME gpt-4o judge is NOT run.
+backend: codex_cli
+result_label: EXPLORATORY_CODEX_BACKEND
+
+codex:
+  path: codex
+  model: null                # null = Codex built-in default under --ignore-user-config (name not exposed)
+  ignore_user_config: true   # user config pins gpt-5.5, which ChatGPT-account Codex rejects
+  timeout_sec: 300
+  max_attempts: 2            # one retry; every attempt logged
+  workers: 4                 # parallel codex exec processes
+
+dataset:
+  path: data/meme_raw/meme_nofiller.json
+  sha256: 1687d028cc1638986df9f58f0c3f072f614cf13d72a791541b4439fddf701636
+episodes: {personal_life: 10, software_project: 10}   # 20-episode pilot only
+meme_code: external/meme/code                          # UNIFIED_ANSWER_PROMPT imported read-only
+
+# Same realistic memory-note prompt as the official Phase 6 config (identical text).
+summary_prompt: |
+  Create a concise persistent memory note containing information from this interaction that would be
+  useful in future sessions with this user. Write it as a short list of facts.
+
+  Interaction:
+  {conversation}
+
+partial: {max_exhaustive_parents: 12, per_k: 64, seed: 0}
+value_min_len: 4
+primary_exclude_flags: [abs_target_has_rule, cas_gold_equals_before, target_never_stated]
+bootstrap: {n: 2000, seed: 0}
+output_dir: results/phase6_codex_exploratory
+report_path: docs/phase6_codex_exploratory.md
