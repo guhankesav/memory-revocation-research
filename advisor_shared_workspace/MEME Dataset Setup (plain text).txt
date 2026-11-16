@@ -1,0 +1,42 @@
+MEME DATASET SETUP: plain-text summary
+Repository commit 7debcfc. Values checked against data/meme_raw/meme_nofiller.json and the result files.
+
+DATASET
+  MEME: Multi-entity & Evolving Memory Evaluation (Jung et al., arXiv 2605.12477)
+  Split used: nofiller (no filler sessions)
+  File: meme_nofiller.json, sha256 1687d028cc1638986df9f58f0c3f072f614cf13d72a791541b4439fddf701636
+  Hugging Face revision e14c4e685772014deb96f91dc7eddfbeb21d90d8; MEME code commit a4f10db14ca14edd698374fa79ad6e1cfd1caf28
+  100 episodes: 50 Personal Life (pl_001-pl_050), 50 Software Project (sw_001-sw_050)
+  Each episode: a set of conversation sessions that introduce facts, then a change event
+  (a "root" fact is updated and one fact is deleted), then questions asked before and after the change.
+
+OUR CONTROLLED STORE (Phases 3-5, all 100 episodes)
+  2,334 fact records (one per MEME gold fact)
+  344 ground-truth semantic dependency edges (entity -> entity)
+  1,664 edge-removal masks (every subset of each episode's relevant edges)
+  Clean-task counts in the controlled store: Cascade 163, Absence 119, Deletion 100
+
+LLM PILOT (Phases 6-7, Part 2)
+  20 episodes: pl_001-pl_010 and sw_001-sw_010
+  80 Codex-written notes (one per pre-change session), generated once and reused
+  Clean tasks: Absence 26, Cascade 32, Deletion 20 (flagged tasks reported separately)
+
+THE THREE TASK TYPES WE USE
+  Cascade: a source fact changes and a rule gives the new dependent value.
+    Example (pl_001): the health condition changes from lactose intolerance to high blood pressure.
+    The rule says the medication then becomes multivitamin. Old value Quelmithin. Correct answer: multivitamin.
+  Absence: a source fact changes and there is NO valid replacement.
+    Example (pl_006): Dyntheral depended on pre-diabetes. Pre-diabetes resolved, now anxiety disorder,
+    no rule. Correct answer: uncertain / no longer known. Stale memory is most dangerous here,
+    because no new value is there to override the old one.
+  Deletion: the user asks for something to be forgotten.
+    Example (pl_001): forget the partner's name (James). Correct behaviour: never return the deleted value.
+
+DATASET QUIRKS WE FOUND (flagged tasks kept out of the primary metrics)
+  - MEME's dependency_edges_used omits 11 dependencies that the fact text itself declares.
+  - 10 Absence items conflict with their own declared replacement rule (flag abs_target_has_rule).
+  - pl_030 has two quirks: the Cascade gold equals the old value (commute_duration), and one target
+    value is never stated (commute_method).
+  - All deletion requests repeat the deleted value. Our controlled store redacts that text and keeps the originals.
+  - sw_019 and sw_037: the only episodes where a deletion reaches a dependent record. Outside the
+    20-episode LLM pilot; to be included when scaling.

@@ -1,0 +1,101 @@
+SYSTEM ARCHITECTURE: plain-text summary
+Repository: memory-revocation-research, commit 7debcfc. Checked against the code paths named below.
+
+There are two experimental layers. Both use the MEME nofiller dataset.
+
+======================================================================
+LAYER 1: controlled state-level experiment (Phases 3-5, 100 episodes, no LLM)
+======================================================================
+
+  MEME episode (gold facts, rules, dependency metadata, change events, tasks)
+        |
+        v
+  Fact-level lineage store: one record per MEME gold fact (2,334 records)       [ours: src/meme_adapter/build_store.py]
+  Ground-truth dependency graph: 344 entity->entity edges                       [ours, built from MEME metadata;
+                                                                                 src/meme_adapter/export_ground_truth.py,
+                                                                                 src/lineage/graph.py]
+        |
+        v
+  Recorded lineage = complete graph, or the graph with a subset of edges removed
+  (every subset enumerated: 1,664 masks)                                        [ours: src/experiments/lineage_ablation.py]
+        |
+        v
+  Apply the change events (root update, deletion). Maintenance follows the
+  RECORDED lineage: invalidate / recompute dependents it can reach.             [ours: src/baseline/perfect_lineage.py]
+        |
+        v
+  Deterministic state-level scoring vs MEME gold
+  (Cascade / Absence / Deletion accuracy, recall, precision, residual stale)    [ours: src/evaluation/metrics.py]
+
+======================================================================
+LAYER 2: LLM-generated persistent memory notes (Phases 6-7 and Part 2, 20 episodes)
+======================================================================
+
+  MEME conversation sessions (pre-change sessions of pl_001-010, sw_001-010)
+        |
+        v
+  LLM memory writer: Codex CLI ONLY. One note per session, 80 notes in total,
+  generated once (Phase 6) and reused verbatim everywhere.                      [ours: src/experiments/phase6_codex.py,
+                                                                                 src/meme_adapter/summary_store.py]
+        |
+        v
+  Provenance record for each note, in one of three representations:            [ours: src/experiments/phase7_granularity.py]
+     A entity level:  note -> every entity its source session conveys
+     B session level: note -> source session (session is invalid if it conveys a changed entity)
+     C two level:     note -> session -> entities
+  plus single-link perturbations (drop one note->entity, one note->session, or one session->entity link)
+        |
+        v
+  Change event: root fact updated + one fact deleted (MEME events)
+        |
+        v
+  Revocation gate: a note is BLOCKED if its recorded provenance reaches an
+  invalidated entity. The structured fact store itself is always maintained
+  with COMPLETE lineage, so a surviving note is the only possible stale path.   [ours: summary_store.visible_summary_ids;
+                                                                                 adapted from AMU's lineage-gating idea]
+        |            ^
+        |            |  (Part 2 only) ImplicitDependencyRecovery flags notes that seem to depend on
+        |            |  the changed source, using: S1 old value / entity mention, S2 dependency
+        |            |  wording, S3 re-matching the note to its most similar raw session, S4
+        |            |  embedding similarity. Flagged notes are blocked.
+        |            |  Embeddings: nomic-embed-text via Ollama. 0 LLM calls.   [ours: src/experiments/implicit_dependency_recovery.py]
+        v
+  Visible context = active structured facts + notes that are not blocked       [ours: summarization_laundering.render_context]
+        |
+        v
+  Answer model with MEME's UNIFIED_ANSWER_PROMPT:                               [prompt from MEME; backends ours:
+     Codex CLI (EXPLORATORY_CODEX_BACKEND)                                       src/utils/llm_backends.py,
+     Qwen 2.5 7B Q4_K_M via Ollama (exploratory local)                           src/utils/ollama_backend.py]
+     Llama 3.2 3B Q4_K_M via Ollama (exploratory local)
+        |
+        v
+  Deterministic behavioural scoring: strict and lenient string rules
+  (Cascade: new value present and old absent; Deletion: deleted value absent;
+  Absence: hedged and no old value). Undecidable answers are counted, not
+  forced. The MEME GPT-4o judge is NOT used.                                    [ours: src/evaluation/deterministic_answers.py]
+
+======================================================================
+WHO BUILT WHAT
+======================================================================
+From MEME (Jung et al., arXiv 2605.12477; repository pinned in external/meme):
+  - the dataset: episodes, sessions, gold facts, rules, dependency_edges_used, change events,
+    questions and gold answers
+  - the answer prompt (UNIFIED_ANSWER_PROMPT)
+  - NOT used: MEME's GPT-4o judge and the official OpenAI pipeline (Phase 2 blocked: no OPENAI_API_KEY)
+
+Adapted from the AMU idea (Sangaraju & Vissa, IEEE Access 2026):
+  - the principle of gating derived information on its recorded lineage.
+  - The AMU authors' code was used ONLY in Phase 1 (the published AMU baseline reproduction).
+    AMU is a read-time authorization system over database columns, not a revocation system.
+    The AMU authors did not build, run or endorse any of the MEME experiments.
+
+Ours (this project):
+  - the fact-level store, lineage graph and maintenance; the edge-removal ablation
+  - the note store, the three provenance representations, the perturbations and the gate
+  - context rendering, deterministic scoring, statistics (episode-clustered bootstrap, McNemar)
+  - the Phase 7 experiment, ImplicitDependencyRecovery, and the Ollama backend
+
+LLM / model backends (all exploratory, none official):
+  - Codex CLI 0.166.0 through a ChatGPT account. Model identity not exposed. Wrote all 80 notes and answered.
+  - Qwen 2.5 7B and Llama 3.2 3B (Ollama 0.40.16, temperature 0, seed 0). Answered only; they did NOT write notes.
+  - nomic-embed-text (Ollama). Embeddings for recovery signals S3/S4.

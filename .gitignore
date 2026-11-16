@@ -23,3 +23,9 @@ results/**/_work/
 
 # Regenerable embedding cache (Part 2)
 results/implicit_dependency_recovery/embedding_cache.jsonl
+
+# Paper PDFs for the advisor workspace live in Google Drive, not git
+advisor_shared_workspace/Papers/*.pdf
+
+# Office lock files
+~$*
