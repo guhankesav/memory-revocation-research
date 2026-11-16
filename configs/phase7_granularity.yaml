@@ -1,0 +1,46 @@
+# Phase 7: provenance granularity validation. Design: docs/phase7_provenance_granularity_design.md
+# Exploratory backends only. Nothing here is an official MEME result.
+dataset:
+  path: data/meme_raw/meme_nofiller.json
+  sha256: 1687d028cc1638986df9f58f0c3f072f614cf13d72a791541b4439fddf701636
+episodes: {personal_life: 10, software_project: 10}       # same 20-episode pilot as Phase 6
+meme_code: external/meme/code
+phase6_dir: results/phase6_codex_exploratory               # read-only: summaries + Codex answer cache
+output_dir: results/phase7_provenance_granularity
+value_min_len: 4
+primary_exclude_flags: [abs_target_has_rule, cas_gold_equals_before, target_never_stated]
+bootstrap: {n: 2000, seed: 0}
+workers: 4
+
+summary_prompt: |
+  Create a concise persistent memory note containing information from this interaction that would be
+  useful in future sessions with this user. Write it as a short list of facts.
+
+  Interaction:
+  {conversation}
+
+arms:
+  codex:
+    backend: codex_cli
+    label: EXPLORATORY_CODEX_BACKEND
+    summaries: phase6
+    codex: {path: codex, model: null, timeout_sec: 300, max_attempts: 2, ignore_user_config: true}
+  qwen:
+    backend: ollama
+    label: EXPLORATORY_OSS_BACKEND
+    model: qwen2.5:7b
+    summaries: phase6
+    options: {temperature: 0, seed: 0, num_ctx: 8192, num_predict: 256}
+  llama:
+    backend: ollama
+    label: EXPLORATORY_OSS_BACKEND
+    model: llama3.2:3b
+    summaries: phase6
+    options: {temperature: 0, seed: 0, num_ctx: 8192, num_predict: 256}
+  qwen_full:
+    backend: ollama
+    label: EXPLORATORY_OSS_BACKEND
+    model: qwen2.5:7b
+    summaries: own                 # 80 NEW summaries by this model, stored separately
+    summary_num_predict: 512
+    options: {temperature: 0, seed: 0, num_ctx: 8192, num_predict: 256}
