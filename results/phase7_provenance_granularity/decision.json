@@ -1,0 +1,35 @@
+{
+  "decision": "GO",
+  "codex_ok": true,
+  "oss_ok": true,
+  "oss_positive": true,
+  "gates": {
+    "codex": {
+      "contrast": "Abs stale_answer_lenient B_miss - complete",
+      "est": 0.15384615384615385,
+      "ci95": [
+        0.08333333333333333,
+        0.22666666666666666
+      ],
+      "criterion_met": true
+    },
+    "qwen": {
+      "contrast": "Abs stale_answer_lenient B_miss - complete",
+      "est": 0.2788461538461538,
+      "ci95": [
+        0.22463071348940908,
+        0.32142857142857145
+      ],
+      "criterion_met": true
+    },
+    "llama": {
+      "contrast": "Abs stale_answer_lenient B_miss - complete",
+      "est": 0.2628205128205128,
+      "ci95": [
+        0.20138888888888887,
+        0.3095238095238095
+      ],
+      "criterion_met": true
+    }
+  }
+}

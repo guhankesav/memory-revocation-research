@@ -1,0 +1,55 @@
+{
+  "plan": {
+    "arm": "codex",
+    "tau_op": 0.65,
+    "taus": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.65,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "jobs": 547,
+    "distinct_prompts": 547,
+    "new_calls_needed": 76
+  },
+  "backend": {
+    "backend": "codex_cli",
+    "result_label": "EXPLORATORY_CODEX_BACKEND",
+    "codex_version": "codex-cli 0.166.0",
+    "codex_path": "/opt/homebrew/bin/codex",
+    "model": "Codex built-in default under --ignore-user-config (model name NOT exposed in `codex exec --json` events)",
+    "sandbox": "read-only",
+    "ephemeral": true,
+    "ignore_user_config": true,
+    "workdir": "fresh empty temp dir (verified empty after every call)",
+    "structured_output": "codex exec --json (JSONL events) + -o last message",
+    "text_only_prefix": "Use no tools: do not run commands, do not read or write files, do not browse. Reply with only the requested final text.\n\n",
+    "max_attempts": 2,
+    "timeout_sec": 300,
+    "temperature": "not configurable via codex exec (not set)",
+    "seed": "not supported by codex exec"
+  },
+  "usage": {
+    "answer": {
+      "calls": 76,
+      "cache_hits": 471,
+      "failed_attempts": 0,
+      "tool_event_attempts": 0,
+      "input_tokens": 1197003,
+      "cached_input_tokens": 990976,
+      "output_tokens": 861,
+      "reasoning_output_tokens": 109,
+      "runtime_sec": 395.66799999999995
+    }
+  },
+  "wall_clock_sec": 100.9,
+  "git_commit": "53270c70b9ccb88622b0c96c7e4ae8acb9aaa5c9"
+}

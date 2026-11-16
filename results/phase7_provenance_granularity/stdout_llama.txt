@@ -1,0 +1,41 @@
+{"ts": "2026-11-16T06:33:10.843584+00:00", "level": "INFO", "logger": "phase7", "msg": "answers_progress", "arm": "llama", "done": 100, "total": 634}
+{"ts": "2026-11-16T06:35:18.092105+00:00", "level": "INFO", "logger": "phase7", "msg": "answers_progress", "arm": "llama", "done": 200, "total": 634}
+{"ts": "2026-11-16T06:36:55.125306+00:00", "level": "INFO", "logger": "phase7", "msg": "answers_progress", "arm": "llama", "done": 300, "total": 634}
+{"ts": "2026-11-16T06:38:23.168356+00:00", "level": "INFO", "logger": "phase7", "msg": "answers_progress", "arm": "llama", "done": 400, "total": 634}
+{"ts": "2026-11-16T06:39:44.421623+00:00", "level": "INFO", "logger": "phase7", "msg": "answers_progress", "arm": "llama", "done": 500, "total": 634}
+{"ts": "2026-11-16T06:41:14.642602+00:00", "level": "INFO", "logger": "phase7", "msg": "answers_progress", "arm": "llama", "done": 600, "total": 634}
+{
+  "arm": "llama",
+  "episodes": 20,
+  "answer_jobs": 634,
+  "distinct_prompts": 629,
+  "already_cached": 0,
+  "new_calls_needed": 629,
+  "phase6_context_check": {
+    "compared": 160,
+    "identical": 160
+  }
+}
+{
+  "arm": "llama",
+  "usage": {
+    "answer": {
+      "calls": 634,
+      "cache_hits": 0,
+      "failed_attempts": 0,
+      "prompt_tokens": 355318,
+      "output_tokens": 4217,
+      "runtime_sec": 2439.9609999999984
+    }
+  },
+  "wall_clock_sec": 623.5,
+  "gate_contrast": {
+    "contrast": "Abs stale_answer_lenient B_miss - complete",
+    "est": 0.2628205128205128,
+    "ci95": [
+      0.20138888888888887,
+      0.3095238095238095
+    ],
+    "criterion_met": true
+  }
+}

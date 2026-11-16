@@ -20,3 +20,6 @@ data/
 results/**/_work/
 .DS_Store
 *.egg-info/
+
+# Regenerable embedding cache (Part 2)
+results/implicit_dependency_recovery/embedding_cache.jsonl

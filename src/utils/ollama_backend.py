@@ -33,7 +33,7 @@ def _post(url: str, payload: dict[str, Any], timeout: int) -> dict[str, Any]:
 
 def ollama_model_info(model: str, host: str = "http://localhost:11434") -> dict[str, Any]:
     tags = json.loads(urllib.request.urlopen(f"{host}/api/tags", timeout=30).read())
-    m = next((t for t in tags.get("models", []) if t["name"] == model or t["model"] == model), None)
+    m = next((t for t in tags.get("models", []) if model in (t["name"], t["model"], t["name"].removesuffix(":latest"))), None)
     if m is None:
         raise RuntimeError(f"Ollama model {model!r} not installed")
     show = _post(f"{host}/api/show", {"model": model}, 60)

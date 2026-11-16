@@ -13,7 +13,11 @@ lineage between a source and its derived memories becomes incomplete?
 | 5 | Exhaustive edge-removal ablation | ✅ done, see `docs/baseline_findings.md` |
 | 6 | Summary-note provenance, 4 conditions (none / complete / partial / no provenance) | ⏸ prepared + tested; blocked on `OPENAI_API_KEY` |
 | 6x | Phase 6 EXPLORATORY Codex CLI pilot (not official) | ✅ done, see `docs/phase6_codex_exploratory.md` |
+| 7 | Provenance granularity (entity / session / two-level), Codex + Qwen 2.5 7B + Llama 3.2 3B | ✅ GO, see `docs/phase7_provenance_granularity_findings.md` |
+| P2 | ImplicitDependencyRecovery, first baseline | ✅ done (ties lexical baseline), see `docs/implicit_dependency_recovery_findings.md` |
 | 5b | Optional LLM read-out of Phase 5 stores | ⏸ pre-registered (`docs/phase5_llm_readout_sampling.md`); blocked on key |
+
+**Start here:** `docs/PROJECT_OVERVIEW.md` (architecture diagram, phase history, all decision answers).
 
 ## Terminology used everywhere
 

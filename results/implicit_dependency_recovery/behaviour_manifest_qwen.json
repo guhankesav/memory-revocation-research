@@ -1,0 +1,56 @@
+{
+  "plan": {
+    "arm": "qwen",
+    "tau_op": 0.65,
+    "taus": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.65,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "jobs": 547,
+    "distinct_prompts": 547,
+    "new_calls_needed": 76
+  },
+  "backend": {
+    "backend": "ollama",
+    "result_label": "EXPLORATORY_OSS_BACKEND",
+    "runtime": "ollama",
+    "host": "http://localhost:11434",
+    "model": "qwen2.5:7b",
+    "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+    "size_bytes": 4683087332,
+    "family": "qwen2",
+    "parameter_size": "7.6B",
+    "quantization": "Q4_K_M",
+    "format": "gguf",
+    "context_length": 32768,
+    "options": {
+      "temperature": 0,
+      "seed": 0,
+      "num_ctx": 8192,
+      "num_predict": 256
+    },
+    "api": "/api/generate (model default chat template, no custom system prompt)"
+  },
+  "usage": {
+    "answer": {
+      "calls": 76,
+      "cache_hits": 471,
+      "failed_attempts": 0,
+      "prompt_tokens": 45475,
+      "output_tokens": 535,
+      "runtime_sec": 634.15
+    }
+  },
+  "wall_clock_sec": 161.9,
+  "git_commit": "53270c70b9ccb88622b0c96c7e4ae8acb9aaa5c9"
+}

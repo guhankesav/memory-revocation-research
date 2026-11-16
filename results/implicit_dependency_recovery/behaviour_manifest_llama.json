@@ -1,0 +1,45 @@
+{
+  "plan": {
+    "arm": "llama",
+    "tau_op": 0.65,
+    "taus": [
+      0.65
+    ],
+    "jobs": 400,
+    "distinct_prompts": 400,
+    "new_calls_needed": 0
+  },
+  "backend": {
+    "backend": "ollama",
+    "result_label": "EXPLORATORY_OSS_BACKEND",
+    "runtime": "ollama",
+    "host": "http://localhost:11434",
+    "model": "llama3.2:3b",
+    "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+    "size_bytes": 2019393189,
+    "family": "llama",
+    "parameter_size": "3.2B",
+    "quantization": "Q4_K_M",
+    "format": "gguf",
+    "context_length": 131072,
+    "options": {
+      "temperature": 0,
+      "seed": 0,
+      "num_ctx": 8192,
+      "num_predict": 256
+    },
+    "api": "/api/generate (model default chat template, no custom system prompt)"
+  },
+  "usage": {
+    "answer": {
+      "calls": 0,
+      "cache_hits": 400,
+      "failed_attempts": 0,
+      "prompt_tokens": 0,
+      "output_tokens": 0,
+      "runtime_sec": 0.0
+    }
+  },
+  "wall_clock_sec": 0.1,
+  "git_commit": "53270c70b9ccb88622b0c96c7e4ae8acb9aaa5c9"
+}
