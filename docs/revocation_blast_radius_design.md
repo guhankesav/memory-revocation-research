@@ -104,3 +104,69 @@ Code: `src/experiments/revocation_blast_radius.py`. Deterministic; 0 model calls
 Use the wording "in this controlled evolving-memory setting" and "we observe a tradeoff between provenance
 granularity, stale-state removal and preservation of valid co-located memory". Avoid "coarse provenance is always
 unsafe" and "claim-level provenance solves revocation". Do not call the metrics novel.
+
+---
+
+## 11. Part 2 design (pre-registered; committed with the code, before the full Part 2 run)
+
+**Question.** Does the Part 1 contrast (whole-note vs per-claim) belong to a systematic curve over consolidation? The
+curve has three dimensions: provenance metadata, collateral revocation and resilience to missing links.
+
+**Units (fixed, label-blind grouping).**
+* Atomic claims are the Part 1 bullet claims (`split_bullets`), kept in original note order.
+* G1 = 1 claim per unit. G2 = 2 adjacent claims. G3 = 4 adjacent claims; the last group of a note may be shorter.
+* G4 = the original note text. G5 = all four notes of an episode as one unit (union of existing text, no new text).
+* The grouping code never reads `invalid_entities`. No new text is generated and no model is called.
+
+**Two provenance schemes, each applied to every level.** Running both is required: with only unit → session
+provenance, every unit from a changed session is revoked, so unit size cannot change collateral at all.
+* **session:** unit → each contributing source session. That is 1 link for G1–G4; for G5, the set of real contributing
+  sessions (up to 4), never collapsed into a fake source. The unit is revoked iff a linked session conveyed an
+  invalidated entity.
+* **content:** unit → each entity whose pre-change value the unit states. This is Part 1 claim-level provenance,
+  aggregated over the unit. The unit is revoked iff a linked entity is invalidated.
+
+**Metrics.** These are the §5 metrics on the same mention universe as Part 1. A mention is visible if any unit of its
+note that states it is unrevoked, or if no unit states it. Additions:
+* **Stale facts exposed per lost provenance link.** Remove exactly one link at a time, from every link to an invalidated
+  source. Recompute visibility exactly. Report mean, median, 95th percentile and maximum. A link whose unit still has
+  another invalidated parent exposes 0.
+* **Expected stale exposure under random link loss.** Each link is missing independently with probability p ∈ {1%, 5%,
+  10%}. Computed exactly: a unit with k links to invalidated sources becomes unrevoked with probability p^k, and a stale
+  mention is exposed unless every unit holding it stays revoked.
+* **Episode dependence.** Leave-one-episode-out range of collateral loss.
+* Strict (primary) and lenient matchers.
+
+**Sanity checks (seen before this commit).** Units and links per level:
+
+| Level | Units | Links (session scheme) | Links (content scheme) |
+|---|---|---|---|
+| G1 | 402 | 402 | 298 |
+| G2 | 221 | 221 | 291 |
+| G3 | 127 | 127 | 288 |
+| G4 | 80 | 80 | 295 |
+| G5 | 20 | 80 | 263 |
+
+* Content-G1 reproduces Part 1 claim-level: collateral 7/174, RSR 0.008, 298 links.
+* Session-G4 reproduces Part 1 whole-note: collateral 114/174, 80 links.
+
+No other Part 2 outcome was computed before this commit.
+
+**Hypotheses (tested, not assumed).**
+* H1: links decrease with consolidation.
+* H2: collateral increases with consolidation.
+* H3: stale facts exposed per lost link increase with consolidation.
+* H4: fine provenance costs more metadata but localizes both collateral and link-loss failures.
+
+A hypothesis counts as "supported" only if the trend is monotone (non-decreasing, or non-increasing for H1) over
+G1→G4 in the relevant scheme. "Meaningful" additionally needs a G1–G4 spread of ≥ 0.10 for collateral, or ≥ 1 stale fact
+for mean exposure.
+
+**Stop rules.**
+* If content-scheme collateral over G1–G4 is not monotone, or spans < 0.10 → stop, and report no trend.
+* If the leave-one-episode-out range reverses the ordering → report it.
+* If random link loss makes the finer scheme expose more stale facts than the coarser one at any p → report it
+  prominently.
+
+**Outputs.** `results/revocation_blast_radius/part2_*` and `plots/revocation_blast_radius/part2_*`. Part 1 files are
+untouched.
