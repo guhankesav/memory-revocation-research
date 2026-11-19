@@ -88,6 +88,147 @@ So the gate for Part 2 (consolidation G1–G5) is met.
   Part 3.
 * **The setting is small:** 20 episodes and one note writer (Codex).
 
-## Part 2: consolidation granularity
+## Part 2 (frozen): consolidation granularity
 
-Pending: not started, as requested. Gate met.
+> Design: `docs/revocation_blast_radius_design.md` §11, committed with the code at `c80a801` before the full run.
+> Data: `results/revocation_blast_radius/part2_results.{md,json}`; plots `plots/revocation_blast_radius/part2_*.png`.
+> Same 80 notes and the same 121 stale / 174 valid fact mentions as Part 1. No new text, 0 model calls.
+
+**Setup.** Units are groups of adjacent bullet claims, kept in original order. The grouping never looks at which facts
+become stale.
+
+| Level | Unit |
+|---|---|
+| G1 | 1 claim |
+| G2 | 2 claims |
+| G3 | 4 claims |
+| G4 | the whole note |
+| G5 | all four notes of an episode |
+
+Each level is run under two provenance schemes:
+* **session:** unit → its source session(s). This is what most memory systems could record.
+* **fact:** unit → the facts whose values it states. This is Part 1's claim-level provenance, aggregated.
+
+Sanity checks: fact-G1 reproduces Part 1 claim-level exactly (7/174, RSR 0.008, 298 links), and session-G4 reproduces
+Part 1 whole-note exactly (114/174, 80 links).
+
+### Main table (strict matcher)
+
+| Scheme | Level | Claims per unit | Units | Provenance links | Metadata bytes | Residual stale rate | Collateral loss | Benign preservation [95% CI] | Valid lost per stale removed | Stale exposed per lost link: mean / max |
+|---|---|---|---|---|---|---|---|---|---|---|
+| session | G1 | 1.0 | 402 | 402 | 26,400 | 0.017 | 0.598 | 0.402 [0.35, 0.46] | 0.87 | 0.40 / 5 |
+| session | G2 | 1.8 | 221 | 221 | 14,511 | 0.017 | 0.598 | 0.402 [0.35, 0.46] | 0.87 | 0.70 / 7 |
+| session | G3 | 3.2 | 127 | 127 | 8,341 | 0.008 | 0.609 | 0.391 [0.33, 0.45] | 0.88 | 1.20 / 7 |
+| session | G4 | 5.0 | 80 | 80 | 5,100 | 0.008 | 0.655 | 0.345 [0.29, 0.40] | 0.95 | **2.00 / 7** |
+| session | G5 | 20.1 | 20 | 80 | 3,960 | 0.000 | 1.000 | 0.000 | 1.44 | 0.00 / 0 |
+| fact | G1 | 1.0 | 402 | 298 | 13,648 | 0.008 | **0.040** | 0.960 [0.93, 0.99] | 0.06 | 0.43 / 1 |
+| fact | G2 | 1.8 | 221 | 291 | 9,678 | 0.008 | **0.201** | 0.799 [0.74, 0.85] | 0.29 | 0.33 / 1 |
+| fact | G3 | 3.2 | 127 | 288 | 7,694 | 0.000 | **0.483** | 0.517 [0.43, 0.60] | 0.69 | 0.30 / 1 |
+| fact | G4 | 5.0 | 80 | 295 | 6,633 | 0.000 | **0.626** | 0.374 [0.29, 0.46] | 0.90 | 0.30 / 1 |
+| fact | G5 | 20.1 | 20 | 263 | 4,934 | 0.000 | **1.000** | 0.000 | 1.44 | 0.00 / 0 |
+
+Medians and 95th percentiles of the per-link exposure, and the lenient-matcher table, are in `part2_results.md`. The
+lenient matcher gives the same orderings: fact-scheme collateral 0.062 → 0.237 → 0.515 → 0.670 → 1.000.
+
+**Episode dependence:** dropping any one episode moves collateral by at most about ±0.02 at every level (leave-one-out
+ranges in `part2_results.md`), so no single episode drives the trend.
+
+### Expected stale facts exposed under independent random link loss (exact)
+
+| Scheme | G1 | G2 | G3 | G4 | G5 |
+|---|---|---|---|---|---|
+| session, p = 1% / 5% / 10% | 1.3 / 6.3 / 12.5 | 1.2 / 6.1 / 12.2 | 1.2 / 6.0 / 12.0 | 1.2 / 6.0 / 12.0 | 0.0 / 0.0 / 0.1 |
+| fact, p = 1% / 5% / 10% | 0.5 / 2.8 / 5.7 | 0.4 / 2.1 / 4.2 | 0.4 / 1.8 / 3.7 | 0.4 / 1.8 / 3.7 | 0.0 / 0.0 / 0.05 |
+
+(out of 121 stale fact mentions)
+
+### Hypotheses
+
+* **H1, links decrease with consolidation: only under session provenance.**
+  * Session scheme: 402 → 80 links.
+  * Fact scheme: 298 → 295 links across G1–G4. The link count is set by the number of facts, not units.
+  * Byte size does fall with consolidation in both schemes (fact: 13.6k → 6.6k bytes) because there are fewer unit
+    records.
+* **H2, collateral increases with consolidation: supported under fact provenance, not under session provenance.**
+  * Fact scheme: 0.040 → 0.201 → 0.483 → 0.626 → 1.000. Monotone, with a 0.59 spread over G1–G4.
+  * Session scheme: flat at 0.60–0.66 over G1–G4, then 1.000 at G5. The small G1–G3 dip comes from 10 multi-line
+    values that cross bullet boundaries and are counted as visible. It is not real localization.
+  * **Smaller memory units only reduce collateral if the provenance is also finer.** Splitting a note while still
+    linking each piece to the whole session changes almost nothing.
+* **H3, single-link failure severity increases with consolidation: supported under session provenance.**
+  * Mean stale facts exposed by one lost link: 0.40 → 0.70 → 1.20 → 2.00 (max 5 → 7) over G1–G4.
+  * Under fact provenance it stays at most 1 at every level.
+  * At G5 it drops to 0, because each episode unit is linked to several changed sessions, so losing one link never
+    unblocks it.
+* **H4, fine provenance localizes both collateral and failures: partly. The random-link-loss analysis gives a nuance
+  that must be reported.**
+  * Under session provenance, expected exposure is about p × 121 at every G1–G4 level. Each stale fact is guarded by
+    exactly one session link whatever the unit size, so coarse units make failures **burstier** (larger worst case)
+    but **not more frequent on average**.
+  * Under fact provenance, **finer units expose more stale facts on average than coarser ones**: 5.7 at G1 vs 3.7 at
+    G4 for p = 10%. A coarse unit holding several stale facts has several links that each block it, so one missing
+    link does not unblock it.
+  * **This reverses the "fine is safer" intuition on the expected-value axis within a scheme.**
+  * Across schemes, per-claim fact provenance (fact-G1) still exposes less than half of what whole-note session
+    provenance exposes (5.7 vs 12.0 at p = 10%), while keeping 96% of valid facts instead of 35%.
+  * **What reduces exposure under random loss is redundant links to the changed sources, not small units.** G5 is the
+    extreme: almost no exposure, and every valid fact lost.
+
+### Answers to the Part 2 questions
+
+1. **Is Part 1 a systematic function of granularity?**
+   * Yes for collateral, under fact-level provenance: a monotone curve from 0.04 to 1.00 that holds up when any single
+     episode is dropped.
+   * No under session-level provenance, where unit size barely matters (0.60–0.66).
+2. **How much metadata can consolidation save?**
+   * Session scheme: from 402 to 80 links, and from 26.4k to 5.1k bytes.
+   * Fact scheme: links barely change (298 → 295); bytes halve (13.6k → 6.6k).
+3. **How much collateral does that saving introduce?**
+   * Fact scheme: halving the bytes (G1 → G4) raises collateral from 0.04 to 0.63.
+   * The cheapest representation that keeps most valid facts is fact-G1/G2. Every cheaper point loses ≥ 48% of valid
+     facts.
+4. **How much more damaging is one lost edge under coarse memory?**
+   * Under session provenance, the mean exposure per lost link rises 5× from G1 to G4 (0.40 → 2.00). The worst case is
+     7 stale facts from one edge, versus at most 1 under fact provenance.
+5. **Do more fine-grained links make fine provenance more fragile under random loss?**
+   * In expectation: not compared with coarse session provenance. Fact-G1 exposes 5.7 vs 12.0 for session-G4 at
+     p = 10%.
+   * Within the fact scheme: yes. Finer units lose the redundancy of multi-parent units (5.7 vs 3.7).
+   * Coarse session provenance is about as fragile on average as fine session provenance, but burstier.
+6. **Is there a Pareto frontier?**
+   * Yes, in bytes vs collateral: fact-G1 (13.6k, 0.04) → fact-G2 (9.7k, 0.20) → fact-G3 (7.7k, 0.48) →
+     fact-G4 (6.6k, 0.63) → session-G4 (5.1k, 0.66) → session-G5 (4.0k, 1.00).
+   * Session-scheme G1–G3 are dominated: more bytes and no less collateral.
+7. **Is there a reasonable middle granularity?**
+   * Fact-G2 (2 claims per unit) keeps 80% of valid facts with about 30% fewer bytes than per-claim. Beyond that, utility
+     drops quickly.
+   * There is no middle point that keeps most utility with session-only provenance.
+8. **Does this support making provenance granularity the central contribution?** Yes, as an empirical systems
+   characterization in this controlled setting. The story is two findings together:
+   * Revocation precision is governed by the granularity of the provenance **targets** (facts vs sessions), not just
+     the memory units.
+   * Coarse provenance trades a small metadata saving for large collateral loss and bursty single-link failures.
+
+   Caveats: it rests on one note writer (Codex), 20 episodes, string-matched facts and idealized fact-level links. It
+   is not yet shown on behaviour (Part 3) or on a second domain.
+
+### Motivating application (not tested here)
+
+A coding agent stores one memory: "Tests use Jest. Build uses pnpm. Authentication uses OAuth. API listens on port
+8080." The repository then moves from Jest to Vitest.
+* With one coarse provenance link, the agent must either keep the memory (and keep stale Jest) or drop it (and lose
+  pnpm, OAuth and the port).
+* With fact-level links, only the Jest claim is revoked.
+
+Our numbers quantify that choice in a controlled evolving-memory setting. We make no claim about any specific product.
+
+### Part 3 candidates (not run)
+
+`results/revocation_blast_radius/part3_candidates.json` lists 33 notes where:
+* whole-note session revocation correctly hides a stale fact that has a MEME question;
+* it also hides a valid fact that per-claim fact provenance keeps.
+
+Example: pl_001:s0 holds the deleted partner "James" together with the hobby "pottery" and the diet "dairy-free".
+
+Valid co-located facts generally have no MEME question, so Part 3 would need short authored questions (e.g. "What is my
+hobby?"). That is a disclosed addition to MEME.

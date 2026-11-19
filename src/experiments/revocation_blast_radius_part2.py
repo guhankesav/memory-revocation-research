@@ -188,21 +188,22 @@ def plots(rows):
     col = {"session": "#eb6834", "content": "#2a78d6"}
     lab = {"session": "Unit to session provenance", "content": "Unit to fact provenance"}
     # 1. metadata vs collateral, point size = mean stale exposed per lost link
-    fig, ax = plt.subplots(figsize=(7.5, 5))
-    for sch in SCHEMES:
-        rs = [r for r in rows if r["scheme"] == sch]
-        ax.plot([r["links"] for r in rs], [r["collateral"] for r in rs], color=col[sch], lw=1.5, alpha=0.6)
-        ax.scatter([r["links"] for r in rs], [r["collateral"] for r in rs], s=[40 + 60 * r["single_link_loss"]["mean"] for r in rs],
-                   color=col[sch], label=lab[sch], zorder=3, edgecolor="white")
-        for r in rs:
-            ax.annotate(r["level"], (r["links"], r["collateral"]), xytext=(7, 4 if sch == "content" else -12), textcoords="offset points", fontsize=9)
-    ax.set_xlabel("Provenance links (metadata cost)")
-    ax.set_ylabel("Collateral loss (valid facts hidden)")
-    ax.set_ylim(-0.03, 1.0)
-    ax.set_title("Metadata cost vs collateral loss (point size = stale facts exposed per lost link)", fontsize=10, loc="left")
-    ax.legend(frameon=False, loc="center right")
-    ax.spines[["top", "right"]].set_visible(False)
-    ax.grid(color="#e3e7ed")
+    fig, axs = plt.subplots(1, 2, figsize=(12, 5), sharey=True)
+    for ax, xkey, xlabel in ((axs[0], "links", "Provenance links"), (axs[1], "metadata_bytes", "Provenance metadata (bytes)")):
+        for sch in SCHEMES:
+            rs = [r for r in rows if r["scheme"] == sch]
+            ax.plot([r[xkey] for r in rs], [r["collateral"] for r in rs], color=col[sch], lw=1.5, alpha=0.6)
+            ax.scatter([r[xkey] for r in rs], [r["collateral"] for r in rs], s=[40 + 60 * r["single_link_loss"]["mean"] for r in rs],
+                       color=col[sch], label=lab[sch], zorder=3, edgecolor="white")
+            for r in rs:
+                ax.annotate(r["level"], (r[xkey], r["collateral"]), xytext=(7, 4 if sch == "content" else -12), textcoords="offset points", fontsize=9)
+        ax.set_xlabel(xlabel)
+        ax.set_ylim(-0.03, 1.05)
+        ax.spines[["top", "right"]].set_visible(False)
+        ax.grid(color="#e3e7ed")
+    axs[0].set_ylabel("Collateral loss (valid facts hidden)")
+    axs[0].legend(frameon=False, loc="upper center")
+    fig.suptitle("Metadata cost vs collateral loss (point size = mean stale facts exposed per lost link)", x=0.01, ha="left", fontsize=11)
     fig.tight_layout()
     fig.savefig(PLOTS / "part2_metadata_vs_collateral.png", dpi=160)
     plt.close(fig)

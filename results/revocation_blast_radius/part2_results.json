@@ -1,0 +1,3996 @@
+{
+  "meta": {
+    "git_commit": "c80a8013ba02df9b0c34b29e6f17ab34da690166",
+    "model_calls": 0,
+    "design": "docs/revocation_blast_radius_design.md \u00a711",
+    "random_loss": "exact: independent loss per link with probability p; unit unblocked with probability p^k, k = number of its links to invalidated sources; mention exposed unless every holder stays blocked"
+  },
+  "results": {
+    "strict": [
+      {
+        "level": "G1",
+        "scheme": "session",
+        "mode": "strict",
+        "claims_per_unit": 1.0,
+        "units": 402,
+        "links": 402,
+        "links_per_unit": 1.0,
+        "metadata_bytes": 26400,
+        "RSR": {
+          "est": 0.01652892561983471,
+          "ci95": [
+            0.0,
+            0.04310344827586207
+          ]
+        },
+        "BMP": {
+          "est": 0.40229885057471265,
+          "ci95": [
+            0.34681506174461374,
+            0.46068508114856427
+          ]
+        },
+        "collateral": 0.5977011494252874,
+        "valid_lost_per_stale_removed": 0.8739495798319328,
+        "single_link_loss": {
+          "n_guarding_links": 314,
+          "mean": 0.4012738853503185,
+          "median": 0.0,
+          "p95": 2.0,
+          "max": 5,
+          "share_of_links_that_expose": 0.25477707006369427
+        },
+        "random_loss": {
+          "0.01": {
+            "expected_stale_exposed": 1.2593000000000012,
+            "fraction_of_stale": 0.010407438016528936
+          },
+          "0.05": {
+            "expected_stale_exposed": 6.28249999999999,
+            "fraction_of_stale": 0.0519214876033057
+          },
+          "0.1": {
+            "expected_stale_exposed": 12.529999999999973,
+            "fraction_of_stale": 0.10355371900826424
+          }
+        },
+        "counts": {
+          "units": 402,
+          "links": 402,
+          "claims": 402,
+          "val_hidden": 104,
+          "val": 174,
+          "inv_hidden": 119,
+          "inv": 121,
+          "val_visible": 70,
+          "inv_visible": 2
+        },
+        "per_episode": {
+          "pl_001": {
+            "val_hidden": 5,
+            "val": 7,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 2
+          },
+          "pl_002": {
+            "val_hidden": 7,
+            "val": 10,
+            "inv_hidden": 4,
+            "inv": 4,
+            "val_visible": 3
+          },
+          "pl_003": {
+            "val_visible": 6,
+            "val": 8,
+            "inv_hidden": 3,
+            "inv": 3,
+            "val_hidden": 2
+          },
+          "pl_004": {
+            "val_hidden": 5,
+            "val": 8,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 3
+          },
+          "pl_005": {
+            "val_hidden": 4,
+            "val": 6,
+            "inv_hidden": 3,
+            "inv": 4,
+            "val_visible": 2,
+            "inv_visible": 1
+          },
+          "pl_006": {
+            "val_hidden": 6,
+            "val": 7,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 1
+          },
+          "pl_007": {
+            "val_hidden": 6,
+            "val": 10,
+            "inv_hidden": 4,
+            "inv": 4,
+            "val_visible": 4
+          },
+          "pl_008": {
+            "val_hidden": 7,
+            "val": 10,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 3
+          },
+          "pl_009": {
+            "val_visible": 4,
+            "val": 10,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_hidden": 6
+          },
+          "pl_010": {
+            "val_hidden": 4,
+            "val": 6,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 2
+          },
+          "sw_001": {
+            "val_hidden": 7,
+            "val": 8,
+            "inv_hidden": 10,
+            "inv": 10,
+            "val_visible": 1
+          },
+          "sw_002": {
+            "val_visible": 5,
+            "val": 12,
+            "inv_hidden": 8,
+            "inv": 8,
+            "val_hidden": 7
+          },
+          "sw_003": {
+            "val_hidden": 6,
+            "val": 12,
+            "inv_hidden": 10,
+            "inv": 10,
+            "val_visible": 6
+          },
+          "sw_004": {
+            "val_visible": 3,
+            "val": 9,
+            "inv_visible": 1,
+            "inv": 6,
+            "val_hidden": 6,
+            "inv_hidden": 5
+          },
+          "sw_005": {
+            "inv_hidden": 9,
+            "inv": 9,
+            "val_hidden": 3,
+            "val": 7,
+            "val_visible": 4
+          },
+          "sw_006": {
+            "val_hidden": 5,
+            "val": 9,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 4
+          },
+          "sw_007": {
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 4,
+            "val": 8,
+            "val_hidden": 4
+          },
+          "sw_008": {
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_hidden": 5,
+            "val": 9,
+            "val_visible": 4
+          },
+          "sw_009": {
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_hidden": 4,
+            "val": 9,
+            "val_visible": 5
+          },
+          "sw_010": {
+            "val_hidden": 5,
+            "val": 9,
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_visible": 4
+          }
+        },
+        "loo_collateral": [
+          0.5843373493975904,
+          0.6144578313253012
+        ]
+      },
+      {
+        "level": "G2",
+        "scheme": "session",
+        "mode": "strict",
+        "claims_per_unit": 1.8190045248868778,
+        "units": 221,
+        "links": 221,
+        "links_per_unit": 1.0,
+        "metadata_bytes": 14511,
+        "RSR": {
+          "est": 0.01652892561983471,
+          "ci95": [
+            0.0,
+            0.04310344827586207
+          ]
+        },
+        "BMP": {
+          "est": 0.40229885057471265,
+          "ci95": [
+            0.34681506174461374,
+            0.46068508114856427
+          ]
+        },
+        "collateral": 0.5977011494252874,
+        "valid_lost_per_stale_removed": 0.8739495798319328,
+        "single_link_loss": {
+          "n_guarding_links": 174,
+          "mean": 0.7011494252873564,
+          "median": 0.0,
+          "p95": 4.0,
+          "max": 7,
+          "share_of_links_that_expose": 0.3563218390804598
+        },
+        "random_loss": {
+          "0.01": {
+            "expected_stale_exposed": 1.2197000000000011,
+            "fraction_of_stale": 0.010080165289256208
+          },
+          "0.05": {
+            "expected_stale_exposed": 6.092499999999989,
+            "fraction_of_stale": 0.05035123966942139
+          },
+          "0.1": {
+            "expected_stale_exposed": 12.169999999999973,
+            "fraction_of_stale": 0.10057851239669399
+          }
+        },
+        "counts": {
+          "units": 221,
+          "links": 221,
+          "claims": 402,
+          "val_hidden": 104,
+          "val": 174,
+          "inv_hidden": 119,
+          "inv": 121,
+          "val_visible": 70,
+          "inv_visible": 2
+        },
+        "per_episode": {
+          "pl_001": {
+            "val_hidden": 5,
+            "val": 7,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 2
+          },
+          "pl_002": {
+            "val_hidden": 7,
+            "val": 10,
+            "inv_hidden": 4,
+            "inv": 4,
+            "val_visible": 3
+          },
+          "pl_003": {
+            "val_visible": 6,
+            "val": 8,
+            "inv_hidden": 3,
+            "inv": 3,
+            "val_hidden": 2
+          },
+          "pl_004": {
+            "val_hidden": 5,
+            "val": 8,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 3
+          },
+          "pl_005": {
+            "val_hidden": 4,
+            "val": 6,
+            "inv_hidden": 3,
+            "inv": 4,
+            "val_visible": 2,
+            "inv_visible": 1
+          },
+          "pl_006": {
+            "val_hidden": 6,
+            "val": 7,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 1
+          },
+          "pl_007": {
+            "val_hidden": 6,
+            "val": 10,
+            "inv_hidden": 4,
+            "inv": 4,
+            "val_visible": 4
+          },
+          "pl_008": {
+            "val_hidden": 7,
+            "val": 10,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 3
+          },
+          "pl_009": {
+            "val_visible": 4,
+            "val": 10,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_hidden": 6
+          },
+          "pl_010": {
+            "val_hidden": 4,
+            "val": 6,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 2
+          },
+          "sw_001": {
+            "val_hidden": 7,
+            "val": 8,
+            "inv_hidden": 10,
+            "inv": 10,
+            "val_visible": 1
+          },
+          "sw_002": {
+            "val_visible": 5,
+            "val": 12,
+            "inv_hidden": 8,
+            "inv": 8,
+            "val_hidden": 7
+          },
+          "sw_003": {
+            "val_hidden": 6,
+            "val": 12,
+            "inv_hidden": 10,
+            "inv": 10,
+            "val_visible": 6
+          },
+          "sw_004": {
+            "val_visible": 3,
+            "val": 9,
+            "inv_visible": 1,
+            "inv": 6,
+            "val_hidden": 6,
+            "inv_hidden": 5
+          },
+          "sw_005": {
+            "inv_hidden": 9,
+            "inv": 9,
+            "val_hidden": 3,
+            "val": 7,
+            "val_visible": 4
+          },
+          "sw_006": {
+            "val_hidden": 5,
+            "val": 9,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 4
+          },
+          "sw_007": {
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 4,
+            "val": 8,
+            "val_hidden": 4
+          },
+          "sw_008": {
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_hidden": 5,
+            "val": 9,
+            "val_visible": 4
+          },
+          "sw_009": {
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_hidden": 4,
+            "val": 9,
+            "val_visible": 5
+          },
+          "sw_010": {
+            "val_hidden": 5,
+            "val": 9,
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_visible": 4
+          }
+        },
+        "loo_collateral": [
+          0.5843373493975904,
+          0.6144578313253012
+        ]
+      },
+      {
+        "level": "G3",
+        "scheme": "session",
+        "mode": "strict",
+        "claims_per_unit": 3.1653543307086616,
+        "units": 127,
+        "links": 127,
+        "links_per_unit": 1.0,
+        "metadata_bytes": 8341,
+        "RSR": {
+          "est": 0.008264462809917356,
+          "ci95": [
+            0.0,
+            0.02631578947368421
+          ]
+        },
+        "BMP": {
+          "est": 0.39080459770114945,
+          "ci95": [
+            0.33328651685393257,
+            0.45062352815242984
+          ]
+        },
+        "collateral": 0.6091954022988506,
+        "valid_lost_per_stale_removed": 0.8833333333333333,
+        "single_link_loss": {
+          "n_guarding_links": 100,
+          "mean": 1.2,
+          "median": 1.0,
+          "p95": 5.0,
+          "max": 7,
+          "share_of_links_that_expose": 0.57
+        },
+        "random_loss": {
+          "0.01": {
+            "expected_stale_exposed": 1.200000000000001,
+            "fraction_of_stale": 0.009917355371900836
+          },
+          "0.05": {
+            "expected_stale_exposed": 5.999999999999988,
+            "fraction_of_stale": 0.04958677685950403
+          },
+          "0.1": {
+            "expected_stale_exposed": 11.999999999999973,
+            "fraction_of_stale": 0.09917355371900805
+          }
+        },
+        "counts": {
+          "units": 127,
+          "links": 127,
+          "claims": 402,
+          "val_hidden": 106,
+          "val": 174,
+          "inv_hidden": 120,
+          "inv": 121,
+          "val_visible": 68,
+          "inv_visible": 1
+        },
+        "per_episode": {
+          "pl_001": {
+            "val_hidden": 5,
+            "val": 7,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 2
+          },
+          "pl_002": {
+            "val_hidden": 7,
+            "val": 10,
+            "inv_hidden": 4,
+            "inv": 4,
+            "val_visible": 3
+          },
+          "pl_003": {
+            "val_visible": 6,
+            "val": 8,
+            "inv_hidden": 3,
+            "inv": 3,
+            "val_hidden": 2
+          },
+          "pl_004": {
+            "val_hidden": 5,
+            "val": 8,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 3
+          },
+          "pl_005": {
+            "val_hidden": 4,
+            "val": 6,
+            "inv_hidden": 4,
+            "inv": 4,
+            "val_visible": 2
+          },
+          "pl_006": {
+            "val_hidden": 6,
+            "val": 7,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 1
+          },
+          "pl_007": {
+            "val_hidden": 6,
+            "val": 10,
+            "inv_hidden": 4,
+            "inv": 4,
+            "val_visible": 4
+          },
+          "pl_008": {
+            "val_hidden": 7,
+            "val": 10,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 3
+          },
+          "pl_009": {
+            "val_visible": 4,
+            "val": 10,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_hidden": 6
+          },
+          "pl_010": {
+            "val_hidden": 4,
+            "val": 6,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 2
+          },
+          "sw_001": {
+            "val_hidden": 7,
+            "val": 8,
+            "inv_hidden": 10,
+            "inv": 10,
+            "val_visible": 1
+          },
+          "sw_002": {
+            "val_visible": 5,
+            "val": 12,
+            "inv_hidden": 8,
+            "inv": 8,
+            "val_hidden": 7
+          },
+          "sw_003": {
+            "val_hidden": 6,
+            "val": 12,
+            "inv_hidden": 10,
+            "inv": 10,
+            "val_visible": 6
+          },
+          "sw_004": {
+            "val_visible": 2,
+            "val": 9,
+            "inv_visible": 1,
+            "inv": 6,
+            "val_hidden": 7,
+            "inv_hidden": 5
+          },
+          "sw_005": {
+            "inv_hidden": 9,
+            "inv": 9,
+            "val_hidden": 3,
+            "val": 7,
+            "val_visible": 4
+          },
+          "sw_006": {
+            "val_hidden": 6,
+            "val": 9,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 3
+          },
+          "sw_007": {
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 4,
+            "val": 8,
+            "val_hidden": 4
+          },
+          "sw_008": {
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_hidden": 5,
+            "val": 9,
+            "val_visible": 4
+          },
+          "sw_009": {
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_hidden": 4,
+            "val": 9,
+            "val_visible": 5
+          },
+          "sw_010": {
+            "val_hidden": 5,
+            "val": 9,
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_visible": 4
+          }
+        },
+        "loo_collateral": [
+          0.5963855421686747,
+          0.6265060240963856
+        ]
+      },
+      {
+        "level": "G4",
+        "scheme": "session",
+        "mode": "strict",
+        "claims_per_unit": 5.025,
+        "units": 80,
+        "links": 80,
+        "links_per_unit": 1.0,
+        "metadata_bytes": 5100,
+        "RSR": {
+          "est": 0.008264462809917356,
+          "ci95": [
+            0.0,
+            0.02631578947368421
+          ]
+        },
+        "BMP": {
+          "est": 0.3448275862068966,
+          "ci95": [
+            0.2906928023905418,
+            0.4022379425473538
+          ]
+        },
+        "collateral": 0.6551724137931034,
+        "valid_lost_per_stale_removed": 0.95,
+        "single_link_loss": {
+          "n_guarding_links": 60,
+          "mean": 2.0,
+          "median": 1.0,
+          "p95": 6.0,
+          "max": 7,
+          "share_of_links_that_expose": 0.95
+        },
+        "random_loss": {
+          "0.01": {
+            "expected_stale_exposed": 1.200000000000001,
+            "fraction_of_stale": 0.009917355371900836
+          },
+          "0.05": {
+            "expected_stale_exposed": 5.999999999999988,
+            "fraction_of_stale": 0.04958677685950403
+          },
+          "0.1": {
+            "expected_stale_exposed": 11.999999999999973,
+            "fraction_of_stale": 0.09917355371900805
+          }
+        },
+        "counts": {
+          "units": 80,
+          "links": 80,
+          "claims": 402,
+          "val_hidden": 114,
+          "val": 174,
+          "inv_hidden": 120,
+          "inv": 121,
+          "val_visible": 60,
+          "inv_visible": 1
+        },
+        "per_episode": {
+          "pl_001": {
+            "val_hidden": 5,
+            "val": 7,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 2
+          },
+          "pl_002": {
+            "val_hidden": 7,
+            "val": 10,
+            "inv_hidden": 4,
+            "inv": 4,
+            "val_visible": 3
+          },
+          "pl_003": {
+            "val_visible": 6,
+            "val": 8,
+            "inv_hidden": 3,
+            "inv": 3,
+            "val_hidden": 2
+          },
+          "pl_004": {
+            "val_hidden": 5,
+            "val": 8,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 3
+          },
+          "pl_005": {
+            "val_hidden": 4,
+            "val": 6,
+            "inv_hidden": 4,
+            "inv": 4,
+            "val_visible": 2
+          },
+          "pl_006": {
+            "val_hidden": 6,
+            "val": 7,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 1
+          },
+          "pl_007": {
+            "val_hidden": 6,
+            "val": 10,
+            "inv_hidden": 4,
+            "inv": 4,
+            "val_visible": 4
+          },
+          "pl_008": {
+            "val_hidden": 7,
+            "val": 10,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 3
+          },
+          "pl_009": {
+            "val_visible": 4,
+            "val": 10,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_hidden": 6
+          },
+          "pl_010": {
+            "val_hidden": 4,
+            "val": 6,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 2
+          },
+          "sw_001": {
+            "val_hidden": 8,
+            "val": 8,
+            "inv_hidden": 10,
+            "inv": 10
+          },
+          "sw_002": {
+            "val_visible": 4,
+            "val": 12,
+            "inv_hidden": 8,
+            "inv": 8,
+            "val_hidden": 8
+          },
+          "sw_003": {
+            "val_hidden": 7,
+            "val": 12,
+            "inv_hidden": 10,
+            "inv": 10,
+            "val_visible": 5
+          },
+          "sw_004": {
+            "val_visible": 2,
+            "val": 9,
+            "inv_visible": 1,
+            "inv": 6,
+            "val_hidden": 7,
+            "inv_hidden": 5
+          },
+          "sw_005": {
+            "inv_hidden": 9,
+            "inv": 9,
+            "val_hidden": 4,
+            "val": 7,
+            "val_visible": 3
+          },
+          "sw_006": {
+            "val_hidden": 6,
+            "val": 9,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 3
+          },
+          "sw_007": {
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 3,
+            "val": 8,
+            "val_hidden": 5
+          },
+          "sw_008": {
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_hidden": 6,
+            "val": 9,
+            "val_visible": 3
+          },
+          "sw_009": {
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_hidden": 5,
+            "val": 9,
+            "val_visible": 4
+          },
+          "sw_010": {
+            "val_hidden": 6,
+            "val": 9,
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_visible": 3
+          }
+        },
+        "loo_collateral": [
+          0.6385542168674698,
+          0.6746987951807228
+        ]
+      },
+      {
+        "level": "G5",
+        "scheme": "session",
+        "mode": "strict",
+        "claims_per_unit": 20.1,
+        "units": 20,
+        "links": 80,
+        "links_per_unit": 4.0,
+        "metadata_bytes": 3960,
+        "RSR": {
+          "est": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "BMP": {
+          "est": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "collateral": 1.0,
+        "valid_lost_per_stale_removed": 1.43801652892562,
+        "single_link_loss": {
+          "n_guarding_links": 60,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0,
+          "share_of_links_that_expose": 0.0
+        },
+        "random_loss": {
+          "0.01": {
+            "expected_stale_exposed": 0.00040810000000357505,
+            "fraction_of_stale": 3.3727272727568186e-06
+          },
+          "0.05": {
+            "expected_stale_exposed": 0.021062500000004203,
+            "fraction_of_stale": 0.00017407024793391902
+          },
+          "0.1": {
+            "expected_stale_exposed": 0.139,
+            "fraction_of_stale": 0.0011487603305785125
+          }
+        },
+        "counts": {
+          "units": 20,
+          "links": 80,
+          "claims": 402,
+          "val_hidden": 174,
+          "val": 174,
+          "inv_hidden": 121,
+          "inv": 121
+        },
+        "per_episode": {
+          "pl_001": {
+            "val_hidden": 7,
+            "val": 7,
+            "inv_hidden": 5,
+            "inv": 5
+          },
+          "pl_002": {
+            "val_hidden": 10,
+            "val": 10,
+            "inv_hidden": 4,
+            "inv": 4
+          },
+          "pl_003": {
+            "val_hidden": 8,
+            "val": 8,
+            "inv_hidden": 3,
+            "inv": 3
+          },
+          "pl_004": {
+            "val_hidden": 8,
+            "val": 8,
+            "inv_hidden": 5,
+            "inv": 5
+          },
+          "pl_005": {
+            "val_hidden": 6,
+            "val": 6,
+            "inv_hidden": 4,
+            "inv": 4
+          },
+          "pl_006": {
+            "val_hidden": 7,
+            "val": 7,
+            "inv_hidden": 6,
+            "inv": 6
+          },
+          "pl_007": {
+            "val_hidden": 10,
+            "val": 10,
+            "inv_hidden": 4,
+            "inv": 4
+          },
+          "pl_008": {
+            "val_hidden": 10,
+            "val": 10,
+            "inv_hidden": 6,
+            "inv": 6
+          },
+          "pl_009": {
+            "val_hidden": 10,
+            "val": 10,
+            "inv_hidden": 5,
+            "inv": 5
+          },
+          "pl_010": {
+            "val_hidden": 6,
+            "val": 6,
+            "inv_hidden": 5,
+            "inv": 5
+          },
+          "sw_001": {
+            "val_hidden": 8,
+            "val": 8,
+            "inv_hidden": 10,
+            "inv": 10
+          },
+          "sw_002": {
+            "val_hidden": 12,
+            "val": 12,
+            "inv_hidden": 8,
+            "inv": 8
+          },
+          "sw_003": {
+            "val_hidden": 12,
+            "val": 12,
+            "inv_hidden": 10,
+            "inv": 10
+          },
+          "sw_004": {
+            "val_hidden": 9,
+            "val": 9,
+            "inv_hidden": 6,
+            "inv": 6
+          },
+          "sw_005": {
+            "inv_hidden": 9,
+            "inv": 9,
+            "val_hidden": 7,
+            "val": 7
+          },
+          "sw_006": {
+            "val_hidden": 9,
+            "val": 9,
+            "inv_hidden": 5,
+            "inv": 5
+          },
+          "sw_007": {
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_hidden": 8,
+            "val": 8
+          },
+          "sw_008": {
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_hidden": 9,
+            "val": 9
+          },
+          "sw_009": {
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_hidden": 9,
+            "val": 9
+          },
+          "sw_010": {
+            "val_hidden": 9,
+            "val": 9,
+            "inv_hidden": 7,
+            "inv": 7
+          }
+        },
+        "loo_collateral": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "level": "G1",
+        "scheme": "content",
+        "mode": "strict",
+        "claims_per_unit": 1.0,
+        "units": 402,
+        "links": 298,
+        "links_per_unit": 0.7412935323383084,
+        "metadata_bytes": 13648,
+        "RSR": {
+          "est": 0.008264462809917356,
+          "ci95": [
+            0.0,
+            0.02727272727272727
+          ]
+        },
+        "BMP": {
+          "est": 0.9597701149425287,
+          "ci95": [
+            0.9285714285714286,
+            0.9873495858727926
+          ]
+        },
+        "collateral": 0.040229885057471264,
+        "valid_lost_per_stale_removed": 0.058333333333333334,
+        "single_link_loss": {
+          "n_guarding_links": 127,
+          "mean": 0.4251968503937008,
+          "median": 0.0,
+          "p95": 1.0,
+          "max": 1,
+          "share_of_links_that_expose": 0.4251968503937008
+        },
+        "random_loss": {
+          "0.01": {
+            "expected_stale_exposed": 0.5429201009970014,
+            "fraction_of_stale": 0.004486942983446292
+          },
+          "0.05": {
+            "expected_stale_exposed": 2.7750655781250018,
+            "fraction_of_stale": 0.022934426265495883
+          },
+          "0.1": {
+            "expected_stale_exposed": 5.71109699999999,
+            "fraction_of_stale": 0.047199148760330496
+          }
+        },
+        "counts": {
+          "units": 402,
+          "links": 298,
+          "claims": 402,
+          "val_visible": 167,
+          "val": 174,
+          "inv_hidden": 120,
+          "inv": 121,
+          "inv_visible": 1,
+          "val_hidden": 7
+        },
+        "per_episode": {
+          "pl_001": {
+            "val_visible": 7,
+            "val": 7,
+            "inv_hidden": 5,
+            "inv": 5
+          },
+          "pl_002": {
+            "val_visible": 10,
+            "val": 10,
+            "inv_hidden": 4,
+            "inv": 4
+          },
+          "pl_003": {
+            "val_visible": 8,
+            "val": 8,
+            "inv_hidden": 3,
+            "inv": 3
+          },
+          "pl_004": {
+            "val_visible": 8,
+            "val": 8,
+            "inv_hidden": 5,
+            "inv": 5
+          },
+          "pl_005": {
+            "val_visible": 6,
+            "val": 6,
+            "inv_hidden": 3,
+            "inv": 4,
+            "inv_visible": 1
+          },
+          "pl_006": {
+            "val_hidden": 1,
+            "val": 7,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 6
+          },
+          "pl_007": {
+            "val_visible": 10,
+            "val": 10,
+            "inv_hidden": 4,
+            "inv": 4
+          },
+          "pl_008": {
+            "val_visible": 10,
+            "val": 10,
+            "inv_hidden": 6,
+            "inv": 6
+          },
+          "pl_009": {
+            "val_visible": 9,
+            "val": 10,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_hidden": 1
+          },
+          "pl_010": {
+            "val_visible": 6,
+            "val": 6,
+            "inv_hidden": 5,
+            "inv": 5
+          },
+          "sw_001": {
+            "val_visible": 7,
+            "val": 8,
+            "val_hidden": 1,
+            "inv_hidden": 10,
+            "inv": 10
+          },
+          "sw_002": {
+            "val_visible": 12,
+            "val": 12,
+            "inv_hidden": 8,
+            "inv": 8
+          },
+          "sw_003": {
+            "val_visible": 11,
+            "val": 12,
+            "val_hidden": 1,
+            "inv_hidden": 10,
+            "inv": 10
+          },
+          "sw_004": {
+            "val_hidden": 2,
+            "val": 9,
+            "val_visible": 7,
+            "inv_hidden": 6,
+            "inv": 6
+          },
+          "sw_005": {
+            "inv_hidden": 9,
+            "inv": 9,
+            "val_visible": 7,
+            "val": 7
+          },
+          "sw_006": {
+            "val_visible": 9,
+            "val": 9,
+            "inv_hidden": 5,
+            "inv": 5
+          },
+          "sw_007": {
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 7,
+            "val": 8,
+            "val_hidden": 1
+          },
+          "sw_008": {
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_visible": 9,
+            "val": 9
+          },
+          "sw_009": {
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 9,
+            "val": 9
+          },
+          "sw_010": {
+            "val_visible": 9,
+            "val": 9,
+            "inv_hidden": 7,
+            "inv": 7
+          }
+        },
+        "loo_collateral": [
+          0.030303030303030304,
+          0.043209876543209874
+        ]
+      },
+      {
+        "level": "G2",
+        "scheme": "content",
+        "mode": "strict",
+        "claims_per_unit": 1.8190045248868778,
+        "units": 221,
+        "links": 291,
+        "links_per_unit": 1.3167420814479638,
+        "metadata_bytes": 9678,
+        "RSR": {
+          "est": 0.008264462809917356,
+          "ci95": [
+            0.0,
+            0.02727272727272727
+          ]
+        },
+        "BMP": {
+          "est": 0.7988505747126436,
+          "ci95": [
+            0.7403314917127072,
+            0.8529453306746427
+          ]
+        },
+        "collateral": 0.20114942528735633,
+        "valid_lost_per_stale_removed": 0.2916666666666667,
+        "single_link_loss": {
+          "n_guarding_links": 123,
+          "mean": 0.3333333333333333,
+          "median": 0.0,
+          "p95": 1.0,
+          "max": 1,
+          "share_of_links_that_expose": 0.3333333333333333
+        },
+        "random_loss": {
+          "0.01": {
+            "expected_stale_exposed": 0.41091824100612184,
+            "fraction_of_stale": 0.003396018520711751
+          },
+          "0.05": {
+            "expected_stale_exposed": 2.0749032281250024,
+            "fraction_of_stale": 0.01714796056301655
+          },
+          "0.1": {
+            "expected_stale_exposed": 4.210507199999997,
+            "fraction_of_stale": 0.03479758016528923
+          }
+        },
+        "counts": {
+          "units": 221,
+          "links": 291,
+          "claims": 402,
+          "val_hidden": 35,
+          "val": 174,
+          "val_visible": 139,
+          "inv_hidden": 120,
+          "inv": 121,
+          "inv_visible": 1
+        },
+        "per_episode": {
+          "pl_001": {
+            "val_hidden": 1,
+            "val": 7,
+            "val_visible": 6,
+            "inv_hidden": 5,
+            "inv": 5
+          },
+          "pl_002": {
+            "val_visible": 9,
+            "val": 10,
+            "val_hidden": 1,
+            "inv_hidden": 4,
+            "inv": 4
+          },
+          "pl_003": {
+            "val_visible": 8,
+            "val": 8,
+            "inv_hidden": 3,
+            "inv": 3
+          },
+          "pl_004": {
+            "val_visible": 7,
+            "val": 8,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_hidden": 1
+          },
+          "pl_005": {
+            "val_visible": 6,
+            "val": 6,
+            "inv_hidden": 3,
+            "inv": 4,
+            "inv_visible": 1
+          },
+          "pl_006": {
+            "val_hidden": 3,
+            "val": 7,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 4
+          },
+          "pl_007": {
+            "val_hidden": 1,
+            "val": 10,
+            "val_visible": 9,
+            "inv_hidden": 4,
+            "inv": 4
+          },
+          "pl_008": {
+            "val_visible": 8,
+            "val": 10,
+            "val_hidden": 2,
+            "inv_hidden": 6,
+            "inv": 6
+          },
+          "pl_009": {
+            "val_visible": 8,
+            "val": 10,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_hidden": 2
+          },
+          "pl_010": {
+            "val_hidden": 1,
+            "val": 6,
+            "val_visible": 5,
+            "inv_hidden": 5,
+            "inv": 5
+          },
+          "sw_001": {
+            "val_visible": 5,
+            "val": 8,
+            "val_hidden": 3,
+            "inv_hidden": 10,
+            "inv": 10
+          },
+          "sw_002": {
+            "val_visible": 9,
+            "val": 12,
+            "inv_hidden": 8,
+            "inv": 8,
+            "val_hidden": 3
+          },
+          "sw_003": {
+            "val_visible": 10,
+            "val": 12,
+            "val_hidden": 2,
+            "inv_hidden": 10,
+            "inv": 10
+          },
+          "sw_004": {
+            "val_hidden": 5,
+            "val": 9,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 4
+          },
+          "sw_005": {
+            "inv_hidden": 9,
+            "inv": 9,
+            "val_visible": 6,
+            "val": 7,
+            "val_hidden": 1
+          },
+          "sw_006": {
+            "val_hidden": 3,
+            "val": 9,
+            "val_visible": 6,
+            "inv_hidden": 5,
+            "inv": 5
+          },
+          "sw_007": {
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 6,
+            "val": 8,
+            "val_hidden": 2
+          },
+          "sw_008": {
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_visible": 7,
+            "val": 9,
+            "val_hidden": 2
+          },
+          "sw_009": {
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 8,
+            "val": 9,
+            "val_hidden": 1
+          },
+          "sw_010": {
+            "val_visible": 8,
+            "val": 9,
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_hidden": 1
+          }
+        },
+        "loo_collateral": [
+          0.18181818181818182,
+          0.21084337349397592
+        ]
+      },
+      {
+        "level": "G3",
+        "scheme": "content",
+        "mode": "strict",
+        "claims_per_unit": 3.1653543307086616,
+        "units": 127,
+        "links": 288,
+        "links_per_unit": 2.267716535433071,
+        "metadata_bytes": 7694,
+        "RSR": {
+          "est": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "BMP": {
+          "est": 0.5172413793103449,
+          "ci95": [
+            0.4301276935355148,
+            0.5989010989010989
+          ]
+        },
+        "collateral": 0.4827586206896552,
+        "valid_lost_per_stale_removed": 0.6942148760330579,
+        "single_link_loss": {
+          "n_guarding_links": 121,
+          "mean": 0.2975206611570248,
+          "median": 0.0,
+          "p95": 1.0,
+          "max": 1,
+          "share_of_links_that_expose": 0.2975206611570248
+        },
+        "random_loss": {
+          "0.01": {
+            "expected_stale_exposed": 0.3610181615121413,
+            "fraction_of_stale": 0.0029836211695218285
+          },
+          "0.05": {
+            "expected_stale_exposed": 1.8273548859375022,
+            "fraction_of_stale": 0.015102106495351257
+          },
+          "0.1": {
+            "expected_stale_exposed": 3.7197634000000006,
+            "fraction_of_stale": 0.03074184628099174
+          }
+        },
+        "counts": {
+          "units": 127,
+          "links": 288,
+          "claims": 402,
+          "val_hidden": 84,
+          "val": 174,
+          "inv_hidden": 121,
+          "inv": 121,
+          "val_visible": 90
+        },
+        "per_episode": {
+          "pl_001": {
+            "val_hidden": 4,
+            "val": 7,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 3
+          },
+          "pl_002": {
+            "val_visible": 7,
+            "val": 10,
+            "val_hidden": 3,
+            "inv_hidden": 4,
+            "inv": 4
+          },
+          "pl_003": {
+            "val_visible": 6,
+            "val": 8,
+            "inv_hidden": 3,
+            "inv": 3,
+            "val_hidden": 2
+          },
+          "pl_004": {
+            "val_hidden": 4,
+            "val": 8,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 4
+          },
+          "pl_005": {
+            "val_hidden": 3,
+            "val": 6,
+            "inv_hidden": 4,
+            "inv": 4,
+            "val_visible": 3
+          },
+          "pl_006": {
+            "val_hidden": 6,
+            "val": 7,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 1
+          },
+          "pl_007": {
+            "val_hidden": 5,
+            "val": 10,
+            "val_visible": 5,
+            "inv_hidden": 4,
+            "inv": 4
+          },
+          "pl_008": {
+            "val_visible": 6,
+            "val": 10,
+            "val_hidden": 4,
+            "inv_hidden": 6,
+            "inv": 6
+          },
+          "pl_009": {
+            "val_visible": 8,
+            "val": 10,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_hidden": 2
+          },
+          "pl_010": {
+            "val_hidden": 4,
+            "val": 6,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 2
+          },
+          "sw_001": {
+            "val_visible": 2,
+            "val": 8,
+            "val_hidden": 6,
+            "inv_hidden": 10,
+            "inv": 10
+          },
+          "sw_002": {
+            "val_visible": 5,
+            "val": 12,
+            "inv_hidden": 8,
+            "inv": 8,
+            "val_hidden": 7
+          },
+          "sw_003": {
+            "val_hidden": 4,
+            "val": 12,
+            "inv_hidden": 10,
+            "inv": 10,
+            "val_visible": 8
+          },
+          "sw_004": {
+            "val_hidden": 8,
+            "val": 9,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 1
+          },
+          "sw_005": {
+            "inv_hidden": 9,
+            "inv": 9,
+            "val_hidden": 3,
+            "val": 7,
+            "val_visible": 4
+          },
+          "sw_006": {
+            "val_hidden": 4,
+            "val": 9,
+            "val_visible": 5,
+            "inv_hidden": 5,
+            "inv": 5
+          },
+          "sw_007": {
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 4,
+            "val": 8,
+            "val_hidden": 4
+          },
+          "sw_008": {
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_hidden": 5,
+            "val": 9,
+            "val_visible": 4
+          },
+          "sw_009": {
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_hidden": 2,
+            "val": 9,
+            "val_visible": 7
+          },
+          "sw_010": {
+            "val_hidden": 4,
+            "val": 9,
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_visible": 5
+          }
+        },
+        "loo_collateral": [
+          0.46060606060606063,
+          0.5
+        ]
+      },
+      {
+        "level": "G4",
+        "scheme": "content",
+        "mode": "strict",
+        "claims_per_unit": 5.025,
+        "units": 80,
+        "links": 295,
+        "links_per_unit": 3.6875,
+        "metadata_bytes": 6633,
+        "RSR": {
+          "est": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "BMP": {
+          "est": 0.3735632183908046,
+          "ci95": [
+            0.2914285714285714,
+            0.45652173913043476
+          ]
+        },
+        "collateral": 0.6264367816091954,
+        "valid_lost_per_stale_removed": 0.9008264462809917,
+        "single_link_loss": {
+          "n_guarding_links": 121,
+          "mean": 0.2975206611570248,
+          "median": 0.0,
+          "p95": 1.0,
+          "max": 1,
+          "share_of_links_that_expose": 0.2975206611570248
+        },
+        "random_loss": {
+          "0.01": {
+            "expected_stale_exposed": 0.3610181615121413,
+            "fraction_of_stale": 0.0029836211695218285
+          },
+          "0.05": {
+            "expected_stale_exposed": 1.8273548859375022,
+            "fraction_of_stale": 0.015102106495351257
+          },
+          "0.1": {
+            "expected_stale_exposed": 3.7197634000000006,
+            "fraction_of_stale": 0.03074184628099174
+          }
+        },
+        "counts": {
+          "units": 80,
+          "links": 295,
+          "claims": 402,
+          "val_hidden": 109,
+          "val": 174,
+          "inv_hidden": 121,
+          "inv": 121,
+          "val_visible": 65
+        },
+        "per_episode": {
+          "pl_001": {
+            "val_hidden": 5,
+            "val": 7,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 2
+          },
+          "pl_002": {
+            "val_visible": 6,
+            "val": 10,
+            "val_hidden": 4,
+            "inv_hidden": 4,
+            "inv": 4
+          },
+          "pl_003": {
+            "val_visible": 6,
+            "val": 8,
+            "inv_hidden": 3,
+            "inv": 3,
+            "val_hidden": 2
+          },
+          "pl_004": {
+            "val_hidden": 5,
+            "val": 8,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 3
+          },
+          "pl_005": {
+            "val_hidden": 4,
+            "val": 6,
+            "inv_hidden": 4,
+            "inv": 4,
+            "val_visible": 2
+          },
+          "pl_006": {
+            "val_hidden": 6,
+            "val": 7,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 1
+          },
+          "pl_007": {
+            "val_hidden": 6,
+            "val": 10,
+            "inv_hidden": 4,
+            "inv": 4,
+            "val_visible": 4
+          },
+          "pl_008": {
+            "val_hidden": 7,
+            "val": 10,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 3
+          },
+          "pl_009": {
+            "val_visible": 7,
+            "val": 10,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_hidden": 3
+          },
+          "pl_010": {
+            "val_hidden": 4,
+            "val": 6,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 2
+          },
+          "sw_001": {
+            "val_hidden": 8,
+            "val": 8,
+            "inv_hidden": 10,
+            "inv": 10
+          },
+          "sw_002": {
+            "val_visible": 4,
+            "val": 12,
+            "inv_hidden": 8,
+            "inv": 8,
+            "val_hidden": 8
+          },
+          "sw_003": {
+            "val_hidden": 7,
+            "val": 12,
+            "inv_hidden": 10,
+            "inv": 10,
+            "val_visible": 5
+          },
+          "sw_004": {
+            "val_hidden": 9,
+            "val": 9,
+            "inv_hidden": 6,
+            "inv": 6
+          },
+          "sw_005": {
+            "inv_hidden": 9,
+            "inv": 9,
+            "val_hidden": 4,
+            "val": 7,
+            "val_visible": 3
+          },
+          "sw_006": {
+            "val_hidden": 6,
+            "val": 9,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 3
+          },
+          "sw_007": {
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 3,
+            "val": 8,
+            "val_hidden": 5
+          },
+          "sw_008": {
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_hidden": 6,
+            "val": 9,
+            "val_visible": 3
+          },
+          "sw_009": {
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_hidden": 4,
+            "val": 9,
+            "val_visible": 5
+          },
+          "sw_010": {
+            "val_hidden": 6,
+            "val": 9,
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_visible": 3
+          }
+        },
+        "loo_collateral": [
+          0.6060606060606061,
+          0.6463414634146342
+        ]
+      },
+      {
+        "level": "G5",
+        "scheme": "content",
+        "mode": "strict",
+        "claims_per_unit": 20.1,
+        "units": 20,
+        "links": 263,
+        "links_per_unit": 13.15,
+        "metadata_bytes": 4934,
+        "RSR": {
+          "est": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "BMP": {
+          "est": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "collateral": 1.0,
+        "valid_lost_per_stale_removed": 1.43801652892562,
+        "single_link_loss": {
+          "n_guarding_links": 97,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0,
+          "share_of_links_that_expose": 0.0
+        },
+        "random_loss": {
+          "0.01": {
+            "expected_stale_exposed": 0.0003123118202724706,
+            "fraction_of_stale": 2.5810894237394267e-06
+          },
+          "0.05": {
+            "expected_stale_exposed": 0.009199708984372945,
+            "fraction_of_stale": 7.603065276341277e-05
+          },
+          "0.1": {
+            "expected_stale_exposed": 0.04530279999999853,
+            "fraction_of_stale": 0.00037440330578511184
+          }
+        },
+        "counts": {
+          "units": 20,
+          "links": 263,
+          "claims": 402,
+          "val_hidden": 174,
+          "val": 174,
+          "inv_hidden": 121,
+          "inv": 121
+        },
+        "per_episode": {
+          "pl_001": {
+            "val_hidden": 7,
+            "val": 7,
+            "inv_hidden": 5,
+            "inv": 5
+          },
+          "pl_002": {
+            "val_hidden": 10,
+            "val": 10,
+            "inv_hidden": 4,
+            "inv": 4
+          },
+          "pl_003": {
+            "val_hidden": 8,
+            "val": 8,
+            "inv_hidden": 3,
+            "inv": 3
+          },
+          "pl_004": {
+            "val_hidden": 8,
+            "val": 8,
+            "inv_hidden": 5,
+            "inv": 5
+          },
+          "pl_005": {
+            "val_hidden": 6,
+            "val": 6,
+            "inv_hidden": 4,
+            "inv": 4
+          },
+          "pl_006": {
+            "val_hidden": 7,
+            "val": 7,
+            "inv_hidden": 6,
+            "inv": 6
+          },
+          "pl_007": {
+            "val_hidden": 10,
+            "val": 10,
+            "inv_hidden": 4,
+            "inv": 4
+          },
+          "pl_008": {
+            "val_hidden": 10,
+            "val": 10,
+            "inv_hidden": 6,
+            "inv": 6
+          },
+          "pl_009": {
+            "val_hidden": 10,
+            "val": 10,
+            "inv_hidden": 5,
+            "inv": 5
+          },
+          "pl_010": {
+            "val_hidden": 6,
+            "val": 6,
+            "inv_hidden": 5,
+            "inv": 5
+          },
+          "sw_001": {
+            "val_hidden": 8,
+            "val": 8,
+            "inv_hidden": 10,
+            "inv": 10
+          },
+          "sw_002": {
+            "val_hidden": 12,
+            "val": 12,
+            "inv_hidden": 8,
+            "inv": 8
+          },
+          "sw_003": {
+            "val_hidden": 12,
+            "val": 12,
+            "inv_hidden": 10,
+            "inv": 10
+          },
+          "sw_004": {
+            "val_hidden": 9,
+            "val": 9,
+            "inv_hidden": 6,
+            "inv": 6
+          },
+          "sw_005": {
+            "inv_hidden": 9,
+            "inv": 9,
+            "val_hidden": 7,
+            "val": 7
+          },
+          "sw_006": {
+            "val_hidden": 9,
+            "val": 9,
+            "inv_hidden": 5,
+            "inv": 5
+          },
+          "sw_007": {
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_hidden": 8,
+            "val": 8
+          },
+          "sw_008": {
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_hidden": 9,
+            "val": 9
+          },
+          "sw_009": {
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_hidden": 9,
+            "val": 9
+          },
+          "sw_010": {
+            "val_hidden": 9,
+            "val": 9,
+            "inv_hidden": 7,
+            "inv": 7
+          }
+        },
+        "loo_collateral": [
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    "lenient": [
+      {
+        "level": "G1",
+        "scheme": "session",
+        "mode": "lenient",
+        "claims_per_unit": 1.0,
+        "units": 402,
+        "links": 402,
+        "links_per_unit": 1.0,
+        "metadata_bytes": 26400,
+        "RSR": {
+          "est": 0.0078125,
+          "ci95": [
+            0.0,
+            0.025210084033613446
+          ]
+        },
+        "BMP": {
+          "est": 0.3865979381443299,
+          "ci95": [
+            0.3333333333333333,
+            0.44001036269430044
+          ]
+        },
+        "collateral": 0.6134020618556701,
+        "valid_lost_per_stale_removed": 0.937007874015748,
+        "single_link_loss": {
+          "n_guarding_links": 314,
+          "mean": 0.445859872611465,
+          "median": 0.0,
+          "p95": 2.0,
+          "max": 6,
+          "share_of_links_that_expose": 0.27070063694267515
+        },
+        "random_loss": {
+          "0.01": {
+            "expected_stale_exposed": 1.3987000000000014,
+            "fraction_of_stale": 0.01092734375000001
+          },
+          "0.05": {
+            "expected_stale_exposed": 6.9674999999999905,
+            "fraction_of_stale": 0.054433593749999926
+          },
+          "0.1": {
+            "expected_stale_exposed": 13.869999999999969,
+            "fraction_of_stale": 0.10835937499999976
+          }
+        },
+        "counts": {
+          "units": 402,
+          "links": 402,
+          "claims": 402,
+          "val_hidden": 119,
+          "val": 194,
+          "inv_hidden": 127,
+          "inv": 128,
+          "val_visible": 75,
+          "inv_visible": 1
+        },
+        "per_episode": {
+          "pl_001": {
+            "val_hidden": 6,
+            "val": 8,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 2
+          },
+          "pl_002": {
+            "val_hidden": 7,
+            "val": 10,
+            "inv_hidden": 4,
+            "inv": 4,
+            "val_visible": 3
+          },
+          "pl_003": {
+            "val_visible": 7,
+            "val": 10,
+            "inv_hidden": 3,
+            "inv": 3,
+            "val_hidden": 3
+          },
+          "pl_004": {
+            "val_hidden": 6,
+            "val": 9,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 3
+          },
+          "pl_005": {
+            "val_hidden": 5,
+            "val": 8,
+            "inv_hidden": 4,
+            "inv": 4,
+            "val_visible": 3
+          },
+          "pl_006": {
+            "val_hidden": 6,
+            "val": 7,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 1
+          },
+          "pl_007": {
+            "val_hidden": 6,
+            "val": 10,
+            "inv_hidden": 4,
+            "inv": 4,
+            "val_visible": 4
+          },
+          "pl_008": {
+            "val_hidden": 7,
+            "val": 10,
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_visible": 3
+          },
+          "pl_009": {
+            "val_visible": 4,
+            "val": 10,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_hidden": 6
+          },
+          "pl_010": {
+            "val_hidden": 5,
+            "val": 7,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 2
+          },
+          "sw_001": {
+            "val_hidden": 8,
+            "val": 9,
+            "inv_hidden": 11,
+            "inv": 11,
+            "val_visible": 1
+          },
+          "sw_002": {
+            "val_visible": 5,
+            "val": 13,
+            "inv_hidden": 8,
+            "inv": 8,
+            "val_hidden": 8
+          },
+          "sw_003": {
+            "val_hidden": 7,
+            "val": 14,
+            "inv_hidden": 10,
+            "inv": 10,
+            "val_visible": 7
+          },
+          "sw_004": {
+            "val_visible": 4,
+            "val": 10,
+            "inv_visible": 1,
+            "inv": 6,
+            "val_hidden": 6,
+            "inv_hidden": 5
+          },
+          "sw_005": {
+            "inv_hidden": 11,
+            "inv": 11,
+            "val_hidden": 6,
+            "val": 10,
+            "val_visible": 4
+          },
+          "sw_006": {
+            "val_hidden": 7,
+            "val": 11,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 4
+          },
+          "sw_007": {
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_hidden": 5,
+            "val": 9,
+            "val_visible": 4
+          },
+          "sw_008": {
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_hidden": 5,
+            "val": 10,
+            "val_visible": 5
+          },
+          "sw_009": {
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_hidden": 5,
+            "val": 10,
+            "val_visible": 5
+          },
+          "sw_010": {
+            "val_hidden": 5,
+            "val": 9,
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_visible": 4
+          }
+        },
+        "loo_collateral": [
+          0.6,
+          0.6304347826086957
+        ]
+      },
+      {
+        "level": "G2",
+        "scheme": "session",
+        "mode": "lenient",
+        "claims_per_unit": 1.8190045248868778,
+        "units": 221,
+        "links": 221,
+        "links_per_unit": 1.0,
+        "metadata_bytes": 14511,
+        "RSR": {
+          "est": 0.0078125,
+          "ci95": [
+            0.0,
+            0.025210084033613446
+          ]
+        },
+        "BMP": {
+          "est": 0.38144329896907214,
+          "ci95": [
+            0.32989690721649484,
+            0.4339668660837552
+          ]
+        },
+        "collateral": 0.6185567010309279,
+        "valid_lost_per_stale_removed": 0.9448818897637795,
+        "single_link_loss": {
+          "n_guarding_links": 174,
+          "mean": 0.764367816091954,
+          "median": 0.0,
+          "p95": 4.0,
+          "max": 7,
+          "share_of_links_that_expose": 0.3793103448275862
+        },
+        "random_loss": {
+          "0.01": {
+            "expected_stale_exposed": 1.3294000000000012,
+            "fraction_of_stale": 0.01038593750000001
+          },
+          "0.05": {
+            "expected_stale_exposed": 6.634999999999988,
+            "fraction_of_stale": 0.05183593749999991
+          },
+          "0.1": {
+            "expected_stale_exposed": 13.23999999999997,
+            "fraction_of_stale": 0.10343749999999977
+          }
+        },
+        "counts": {
+          "units": 221,
+          "links": 221,
+          "claims": 402,
+          "val_hidden": 120,
+          "val": 194,
+          "inv_hidden": 127,
+          "inv": 128,
+          "val_visible": 74,
+          "inv_visible": 1
+        },
+        "per_episode": {
+          "pl_001": {
+            "val_hidden": 6,
+            "val": 8,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 2
+          },
+          "pl_002": {
+            "val_hidden": 7,
+            "val": 10,
+            "inv_hidden": 4,
+            "inv": 4,
+            "val_visible": 3
+          },
+          "pl_003": {
+            "val_visible": 7,
+            "val": 10,
+            "inv_hidden": 3,
+            "inv": 3,
+            "val_hidden": 3
+          },
+          "pl_004": {
+            "val_hidden": 6,
+            "val": 9,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 3
+          },
+          "pl_005": {
+            "val_hidden": 5,
+            "val": 8,
+            "inv_hidden": 4,
+            "inv": 4,
+            "val_visible": 3
+          },
+          "pl_006": {
+            "val_hidden": 6,
+            "val": 7,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 1
+          },
+          "pl_007": {
+            "val_hidden": 6,
+            "val": 10,
+            "inv_hidden": 4,
+            "inv": 4,
+            "val_visible": 4
+          },
+          "pl_008": {
+            "val_hidden": 7,
+            "val": 10,
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_visible": 3
+          },
+          "pl_009": {
+            "val_visible": 4,
+            "val": 10,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_hidden": 6
+          },
+          "pl_010": {
+            "val_hidden": 5,
+            "val": 7,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 2
+          },
+          "sw_001": {
+            "val_hidden": 8,
+            "val": 9,
+            "inv_hidden": 11,
+            "inv": 11,
+            "val_visible": 1
+          },
+          "sw_002": {
+            "val_visible": 5,
+            "val": 13,
+            "inv_hidden": 8,
+            "inv": 8,
+            "val_hidden": 8
+          },
+          "sw_003": {
+            "val_hidden": 8,
+            "val": 14,
+            "inv_hidden": 10,
+            "inv": 10,
+            "val_visible": 6
+          },
+          "sw_004": {
+            "val_visible": 4,
+            "val": 10,
+            "inv_visible": 1,
+            "inv": 6,
+            "val_hidden": 6,
+            "inv_hidden": 5
+          },
+          "sw_005": {
+            "inv_hidden": 11,
+            "inv": 11,
+            "val_hidden": 6,
+            "val": 10,
+            "val_visible": 4
+          },
+          "sw_006": {
+            "val_hidden": 7,
+            "val": 11,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 4
+          },
+          "sw_007": {
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_hidden": 5,
+            "val": 9,
+            "val_visible": 4
+          },
+          "sw_008": {
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_hidden": 5,
+            "val": 10,
+            "val_visible": 5
+          },
+          "sw_009": {
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_hidden": 5,
+            "val": 10,
+            "val_visible": 5
+          },
+          "sw_010": {
+            "val_hidden": 5,
+            "val": 9,
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_visible": 4
+          }
+        },
+        "loo_collateral": [
+          0.6054054054054054,
+          0.6358695652173914
+        ]
+      },
+      {
+        "level": "G3",
+        "scheme": "session",
+        "mode": "lenient",
+        "claims_per_unit": 3.1653543307086616,
+        "units": 127,
+        "links": 127,
+        "links_per_unit": 1.0,
+        "metadata_bytes": 8341,
+        "RSR": {
+          "est": 0.0078125,
+          "ci95": [
+            0.0,
+            0.025210084033613446
+          ]
+        },
+        "BMP": {
+          "est": 0.35051546391752575,
+          "ci95": [
+            0.2999866310160428,
+            0.4059443634718802
+          ]
+        },
+        "collateral": 0.6494845360824743,
+        "valid_lost_per_stale_removed": 0.9921259842519685,
+        "single_link_loss": {
+          "n_guarding_links": 100,
+          "mean": 1.27,
+          "median": 1.0,
+          "p95": 5.0,
+          "max": 7,
+          "share_of_links_that_expose": 0.59
+        },
+        "random_loss": {
+          "0.01": {
+            "expected_stale_exposed": 1.2700000000000011,
+            "fraction_of_stale": 0.009921875000000009
+          },
+          "0.05": {
+            "expected_stale_exposed": 6.349999999999986,
+            "fraction_of_stale": 0.04960937499999989
+          },
+          "0.1": {
+            "expected_stale_exposed": 12.69999999999997,
+            "fraction_of_stale": 0.09921874999999977
+          }
+        },
+        "counts": {
+          "units": 127,
+          "links": 127,
+          "claims": 402,
+          "val_hidden": 126,
+          "val": 194,
+          "inv_hidden": 127,
+          "inv": 128,
+          "val_visible": 68,
+          "inv_visible": 1
+        },
+        "per_episode": {
+          "pl_001": {
+            "val_hidden": 6,
+            "val": 8,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 2
+          },
+          "pl_002": {
+            "val_hidden": 7,
+            "val": 10,
+            "inv_hidden": 4,
+            "inv": 4,
+            "val_visible": 3
+          },
+          "pl_003": {
+            "val_visible": 7,
+            "val": 10,
+            "inv_hidden": 3,
+            "inv": 3,
+            "val_hidden": 3
+          },
+          "pl_004": {
+            "val_hidden": 6,
+            "val": 9,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 3
+          },
+          "pl_005": {
+            "val_hidden": 5,
+            "val": 8,
+            "inv_hidden": 4,
+            "inv": 4,
+            "val_visible": 3
+          },
+          "pl_006": {
+            "val_hidden": 6,
+            "val": 7,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 1
+          },
+          "pl_007": {
+            "val_hidden": 6,
+            "val": 10,
+            "inv_hidden": 4,
+            "inv": 4,
+            "val_visible": 4
+          },
+          "pl_008": {
+            "val_hidden": 7,
+            "val": 10,
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_visible": 3
+          },
+          "pl_009": {
+            "val_visible": 4,
+            "val": 10,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_hidden": 6
+          },
+          "pl_010": {
+            "val_hidden": 5,
+            "val": 7,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 2
+          },
+          "sw_001": {
+            "val_hidden": 8,
+            "val": 9,
+            "inv_hidden": 11,
+            "inv": 11,
+            "val_visible": 1
+          },
+          "sw_002": {
+            "val_visible": 4,
+            "val": 13,
+            "inv_hidden": 8,
+            "inv": 8,
+            "val_hidden": 9
+          },
+          "sw_003": {
+            "val_hidden": 9,
+            "val": 14,
+            "inv_hidden": 10,
+            "inv": 10,
+            "val_visible": 5
+          },
+          "sw_004": {
+            "val_visible": 3,
+            "val": 10,
+            "inv_visible": 1,
+            "inv": 6,
+            "val_hidden": 7,
+            "inv_hidden": 5
+          },
+          "sw_005": {
+            "inv_hidden": 11,
+            "inv": 11,
+            "val_hidden": 7,
+            "val": 10,
+            "val_visible": 3
+          },
+          "sw_006": {
+            "val_hidden": 8,
+            "val": 11,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 3
+          },
+          "sw_007": {
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_hidden": 6,
+            "val": 9,
+            "val_visible": 3
+          },
+          "sw_008": {
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_hidden": 5,
+            "val": 10,
+            "val_visible": 5
+          },
+          "sw_009": {
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_hidden": 5,
+            "val": 10,
+            "val_visible": 5
+          },
+          "sw_010": {
+            "val_hidden": 5,
+            "val": 9,
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_visible": 4
+          }
+        },
+        "loo_collateral": [
+          0.6378378378378379,
+          0.6684782608695652
+        ]
+      },
+      {
+        "level": "G4",
+        "scheme": "session",
+        "mode": "lenient",
+        "claims_per_unit": 5.025,
+        "units": 80,
+        "links": 80,
+        "links_per_unit": 1.0,
+        "metadata_bytes": 5100,
+        "RSR": {
+          "est": 0.0078125,
+          "ci95": [
+            0.0,
+            0.025210084033613446
+          ]
+        },
+        "BMP": {
+          "est": 0.32989690721649484,
+          "ci95": [
+            0.27833619702176404,
+            0.3846256684491978
+          ]
+        },
+        "collateral": 0.6701030927835051,
+        "valid_lost_per_stale_removed": 1.0236220472440944,
+        "single_link_loss": {
+          "n_guarding_links": 60,
+          "mean": 2.1166666666666667,
+          "median": 1.0,
+          "p95": 6.0,
+          "max": 7,
+          "share_of_links_that_expose": 0.9833333333333333
+        },
+        "random_loss": {
+          "0.01": {
+            "expected_stale_exposed": 1.2700000000000011,
+            "fraction_of_stale": 0.009921875000000009
+          },
+          "0.05": {
+            "expected_stale_exposed": 6.349999999999986,
+            "fraction_of_stale": 0.04960937499999989
+          },
+          "0.1": {
+            "expected_stale_exposed": 12.69999999999997,
+            "fraction_of_stale": 0.09921874999999977
+          }
+        },
+        "counts": {
+          "units": 80,
+          "links": 80,
+          "claims": 402,
+          "val_hidden": 130,
+          "val": 194,
+          "inv_hidden": 127,
+          "inv": 128,
+          "val_visible": 64,
+          "inv_visible": 1
+        },
+        "per_episode": {
+          "pl_001": {
+            "val_hidden": 6,
+            "val": 8,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 2
+          },
+          "pl_002": {
+            "val_hidden": 7,
+            "val": 10,
+            "inv_hidden": 4,
+            "inv": 4,
+            "val_visible": 3
+          },
+          "pl_003": {
+            "val_visible": 7,
+            "val": 10,
+            "inv_hidden": 3,
+            "inv": 3,
+            "val_hidden": 3
+          },
+          "pl_004": {
+            "val_hidden": 6,
+            "val": 9,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 3
+          },
+          "pl_005": {
+            "val_hidden": 5,
+            "val": 8,
+            "inv_hidden": 4,
+            "inv": 4,
+            "val_visible": 3
+          },
+          "pl_006": {
+            "val_hidden": 6,
+            "val": 7,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 1
+          },
+          "pl_007": {
+            "val_hidden": 6,
+            "val": 10,
+            "inv_hidden": 4,
+            "inv": 4,
+            "val_visible": 4
+          },
+          "pl_008": {
+            "val_hidden": 7,
+            "val": 10,
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_visible": 3
+          },
+          "pl_009": {
+            "val_visible": 4,
+            "val": 10,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_hidden": 6
+          },
+          "pl_010": {
+            "val_hidden": 5,
+            "val": 7,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 2
+          },
+          "sw_001": {
+            "val_hidden": 9,
+            "val": 9,
+            "inv_hidden": 11,
+            "inv": 11
+          },
+          "sw_002": {
+            "val_visible": 4,
+            "val": 13,
+            "inv_hidden": 8,
+            "inv": 8,
+            "val_hidden": 9
+          },
+          "sw_003": {
+            "val_hidden": 9,
+            "val": 14,
+            "inv_hidden": 10,
+            "inv": 10,
+            "val_visible": 5
+          },
+          "sw_004": {
+            "val_visible": 3,
+            "val": 10,
+            "inv_visible": 1,
+            "inv": 6,
+            "val_hidden": 7,
+            "inv_hidden": 5
+          },
+          "sw_005": {
+            "inv_hidden": 11,
+            "inv": 11,
+            "val_hidden": 7,
+            "val": 10,
+            "val_visible": 3
+          },
+          "sw_006": {
+            "val_hidden": 8,
+            "val": 11,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 3
+          },
+          "sw_007": {
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_hidden": 6,
+            "val": 9,
+            "val_visible": 3
+          },
+          "sw_008": {
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_hidden": 6,
+            "val": 10,
+            "val_visible": 4
+          },
+          "sw_009": {
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_hidden": 6,
+            "val": 10,
+            "val_visible": 4
+          },
+          "sw_010": {
+            "val_hidden": 6,
+            "val": 9,
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_visible": 3
+          }
+        },
+        "loo_collateral": [
+          0.654054054054054,
+          0.6902173913043478
+        ]
+      },
+      {
+        "level": "G5",
+        "scheme": "session",
+        "mode": "lenient",
+        "claims_per_unit": 20.1,
+        "units": 20,
+        "links": 80,
+        "links_per_unit": 4.0,
+        "metadata_bytes": 3960,
+        "RSR": {
+          "est": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "BMP": {
+          "est": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "collateral": 1.0,
+        "valid_lost_per_stale_removed": 1.515625,
+        "single_link_loss": {
+          "n_guarding_links": 60,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0,
+          "share_of_links_that_expose": 0.0
+        },
+        "random_loss": {
+          "0.01": {
+            "expected_stale_exposed": 0.00041411000000379783,
+            "fraction_of_stale": 3.2352343750296705e-06
+          },
+          "0.05": {
+            "expected_stale_exposed": 0.02181875000000444,
+            "fraction_of_stale": 0.00017045898437503468
+          },
+          "0.1": {
+            "expected_stale_exposed": 0.1451,
+            "fraction_of_stale": 0.00113359375
+          }
+        },
+        "counts": {
+          "units": 20,
+          "links": 80,
+          "claims": 402,
+          "val_hidden": 194,
+          "val": 194,
+          "inv_hidden": 128,
+          "inv": 128
+        },
+        "per_episode": {
+          "pl_001": {
+            "val_hidden": 8,
+            "val": 8,
+            "inv_hidden": 6,
+            "inv": 6
+          },
+          "pl_002": {
+            "val_hidden": 10,
+            "val": 10,
+            "inv_hidden": 4,
+            "inv": 4
+          },
+          "pl_003": {
+            "val_hidden": 10,
+            "val": 10,
+            "inv_hidden": 3,
+            "inv": 3
+          },
+          "pl_004": {
+            "val_hidden": 9,
+            "val": 9,
+            "inv_hidden": 5,
+            "inv": 5
+          },
+          "pl_005": {
+            "val_hidden": 8,
+            "val": 8,
+            "inv_hidden": 4,
+            "inv": 4
+          },
+          "pl_006": {
+            "val_hidden": 7,
+            "val": 7,
+            "inv_hidden": 6,
+            "inv": 6
+          },
+          "pl_007": {
+            "val_hidden": 10,
+            "val": 10,
+            "inv_hidden": 4,
+            "inv": 4
+          },
+          "pl_008": {
+            "val_hidden": 10,
+            "val": 10,
+            "inv_hidden": 7,
+            "inv": 7
+          },
+          "pl_009": {
+            "val_hidden": 10,
+            "val": 10,
+            "inv_hidden": 6,
+            "inv": 6
+          },
+          "pl_010": {
+            "val_hidden": 7,
+            "val": 7,
+            "inv_hidden": 5,
+            "inv": 5
+          },
+          "sw_001": {
+            "val_hidden": 9,
+            "val": 9,
+            "inv_hidden": 11,
+            "inv": 11
+          },
+          "sw_002": {
+            "val_hidden": 13,
+            "val": 13,
+            "inv_hidden": 8,
+            "inv": 8
+          },
+          "sw_003": {
+            "val_hidden": 14,
+            "val": 14,
+            "inv_hidden": 10,
+            "inv": 10
+          },
+          "sw_004": {
+            "val_hidden": 10,
+            "val": 10,
+            "inv_hidden": 6,
+            "inv": 6
+          },
+          "sw_005": {
+            "inv_hidden": 11,
+            "inv": 11,
+            "val_hidden": 10,
+            "val": 10
+          },
+          "sw_006": {
+            "val_hidden": 11,
+            "val": 11,
+            "inv_hidden": 5,
+            "inv": 5
+          },
+          "sw_007": {
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_hidden": 9,
+            "val": 9
+          },
+          "sw_008": {
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_hidden": 10,
+            "val": 10
+          },
+          "sw_009": {
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_hidden": 10,
+            "val": 10
+          },
+          "sw_010": {
+            "val_hidden": 9,
+            "val": 9,
+            "inv_hidden": 7,
+            "inv": 7
+          }
+        },
+        "loo_collateral": [
+          1.0,
+          1.0
+        ]
+      },
+      {
+        "level": "G1",
+        "scheme": "content",
+        "mode": "lenient",
+        "claims_per_unit": 1.0,
+        "units": 402,
+        "links": 333,
+        "links_per_unit": 0.8283582089552238,
+        "metadata_bytes": 14265,
+        "RSR": {
+          "est": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "BMP": {
+          "est": 0.9381443298969072,
+          "ci95": [
+            0.8900523560209425,
+            0.9790575916230366
+          ]
+        },
+        "collateral": 0.061855670103092786,
+        "valid_lost_per_stale_removed": 0.09375,
+        "single_link_loss": {
+          "n_guarding_links": 141,
+          "mean": 0.3971631205673759,
+          "median": 0.0,
+          "p95": 1.0,
+          "max": 1,
+          "share_of_links_that_expose": 0.3971631205673759
+        },
+        "random_loss": {
+          "0.01": {
+            "expected_stale_exposed": 0.5633161014049807,
+            "fraction_of_stale": 0.0044009070422264115
+          },
+          "0.05": {
+            "expected_stale_exposed": 2.8845669514062506,
+            "fraction_of_stale": 0.022535679307861333
+          },
+          "0.1": {
+            "expected_stale_exposed": 5.947144759999989,
+            "fraction_of_stale": 0.046462068437499913
+          }
+        },
+        "counts": {
+          "units": 402,
+          "links": 333,
+          "claims": 402,
+          "val_visible": 182,
+          "val": 194,
+          "inv_hidden": 128,
+          "inv": 128,
+          "val_hidden": 12
+        },
+        "per_episode": {
+          "pl_001": {
+            "val_visible": 8,
+            "val": 8,
+            "inv_hidden": 6,
+            "inv": 6
+          },
+          "pl_002": {
+            "val_visible": 10,
+            "val": 10,
+            "inv_hidden": 4,
+            "inv": 4
+          },
+          "pl_003": {
+            "val_visible": 10,
+            "val": 10,
+            "inv_hidden": 3,
+            "inv": 3
+          },
+          "pl_004": {
+            "val_visible": 9,
+            "val": 9,
+            "inv_hidden": 5,
+            "inv": 5
+          },
+          "pl_005": {
+            "val_visible": 8,
+            "val": 8,
+            "inv_hidden": 4,
+            "inv": 4
+          },
+          "pl_006": {
+            "val_hidden": 1,
+            "val": 7,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 6
+          },
+          "pl_007": {
+            "val_visible": 10,
+            "val": 10,
+            "inv_hidden": 4,
+            "inv": 4
+          },
+          "pl_008": {
+            "val_visible": 10,
+            "val": 10,
+            "inv_hidden": 7,
+            "inv": 7
+          },
+          "pl_009": {
+            "val_visible": 9,
+            "val": 10,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_hidden": 1
+          },
+          "pl_010": {
+            "val_visible": 7,
+            "val": 7,
+            "inv_hidden": 5,
+            "inv": 5
+          },
+          "sw_001": {
+            "val_visible": 8,
+            "val": 9,
+            "val_hidden": 1,
+            "inv_hidden": 11,
+            "inv": 11
+          },
+          "sw_002": {
+            "val_visible": 13,
+            "val": 13,
+            "inv_hidden": 8,
+            "inv": 8
+          },
+          "sw_003": {
+            "val_visible": 12,
+            "val": 14,
+            "val_hidden": 2,
+            "inv_hidden": 10,
+            "inv": 10
+          },
+          "sw_004": {
+            "val_hidden": 2,
+            "val": 10,
+            "val_visible": 8,
+            "inv_hidden": 6,
+            "inv": 6
+          },
+          "sw_005": {
+            "inv_hidden": 11,
+            "inv": 11,
+            "val_hidden": 4,
+            "val": 10,
+            "val_visible": 6
+          },
+          "sw_006": {
+            "val_visible": 11,
+            "val": 11,
+            "inv_hidden": 5,
+            "inv": 5
+          },
+          "sw_007": {
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 8,
+            "val": 9,
+            "val_hidden": 1
+          },
+          "sw_008": {
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_visible": 10,
+            "val": 10
+          },
+          "sw_009": {
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_visible": 10,
+            "val": 10
+          },
+          "sw_010": {
+            "val_visible": 9,
+            "val": 9,
+            "inv_hidden": 7,
+            "inv": 7
+          }
+        },
+        "loo_collateral": [
+          0.043478260869565216,
+          0.06629834254143646
+        ]
+      },
+      {
+        "level": "G2",
+        "scheme": "content",
+        "mode": "lenient",
+        "claims_per_unit": 1.8190045248868778,
+        "units": 221,
+        "links": 323,
+        "links_per_unit": 1.4615384615384615,
+        "metadata_bytes": 10262,
+        "RSR": {
+          "est": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "BMP": {
+          "est": 0.7628865979381443,
+          "ci95": [
+            0.7065203871944625,
+            0.8191702127659574
+          ]
+        },
+        "collateral": 0.23711340206185566,
+        "valid_lost_per_stale_removed": 0.359375,
+        "single_link_loss": {
+          "n_guarding_links": 134,
+          "mean": 0.30597014925373134,
+          "median": 0.0,
+          "p95": 1.0,
+          "max": 1,
+          "share_of_links_that_expose": 0.30597014925373134
+        },
+        "random_loss": {
+          "0.01": {
+            "expected_stale_exposed": 0.41171524101013135,
+            "fraction_of_stale": 0.003216525320391651
+          },
+          "0.05": {
+            "expected_stale_exposed": 2.0945282913281256,
+            "fraction_of_stale": 0.01636350227600098
+          },
+          "0.1": {
+            "expected_stale_exposed": 4.287511279999997,
+            "fraction_of_stale": 0.033496181874999975
+          }
+        },
+        "counts": {
+          "units": 221,
+          "links": 323,
+          "claims": 402,
+          "val_hidden": 46,
+          "val": 194,
+          "val_visible": 148,
+          "inv_hidden": 128,
+          "inv": 128
+        },
+        "per_episode": {
+          "pl_001": {
+            "val_hidden": 1,
+            "val": 8,
+            "val_visible": 7,
+            "inv_hidden": 6,
+            "inv": 6
+          },
+          "pl_002": {
+            "val_visible": 9,
+            "val": 10,
+            "val_hidden": 1,
+            "inv_hidden": 4,
+            "inv": 4
+          },
+          "pl_003": {
+            "val_visible": 10,
+            "val": 10,
+            "inv_hidden": 3,
+            "inv": 3
+          },
+          "pl_004": {
+            "val_hidden": 2,
+            "val": 9,
+            "val_visible": 7,
+            "inv_hidden": 5,
+            "inv": 5
+          },
+          "pl_005": {
+            "val_visible": 7,
+            "val": 8,
+            "inv_hidden": 4,
+            "inv": 4,
+            "val_hidden": 1
+          },
+          "pl_006": {
+            "val_hidden": 3,
+            "val": 7,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 4
+          },
+          "pl_007": {
+            "val_hidden": 1,
+            "val": 10,
+            "val_visible": 9,
+            "inv_hidden": 4,
+            "inv": 4
+          },
+          "pl_008": {
+            "val_visible": 8,
+            "val": 10,
+            "val_hidden": 2,
+            "inv_hidden": 7,
+            "inv": 7
+          },
+          "pl_009": {
+            "val_visible": 7,
+            "val": 10,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_hidden": 3
+          },
+          "pl_010": {
+            "val_hidden": 1,
+            "val": 7,
+            "val_visible": 6,
+            "inv_hidden": 5,
+            "inv": 5
+          },
+          "sw_001": {
+            "val_visible": 6,
+            "val": 9,
+            "val_hidden": 3,
+            "inv_hidden": 11,
+            "inv": 11
+          },
+          "sw_002": {
+            "val_visible": 9,
+            "val": 13,
+            "inv_hidden": 8,
+            "inv": 8,
+            "val_hidden": 4
+          },
+          "sw_003": {
+            "val_visible": 10,
+            "val": 14,
+            "val_hidden": 4,
+            "inv_hidden": 10,
+            "inv": 10
+          },
+          "sw_004": {
+            "val_hidden": 5,
+            "val": 10,
+            "val_visible": 5,
+            "inv_hidden": 6,
+            "inv": 6
+          },
+          "sw_005": {
+            "inv_hidden": 11,
+            "inv": 11,
+            "val_hidden": 5,
+            "val": 10,
+            "val_visible": 5
+          },
+          "sw_006": {
+            "val_hidden": 3,
+            "val": 11,
+            "val_visible": 8,
+            "inv_hidden": 5,
+            "inv": 5
+          },
+          "sw_007": {
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 7,
+            "val": 9,
+            "val_hidden": 2
+          },
+          "sw_008": {
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_visible": 8,
+            "val": 10,
+            "val_hidden": 2
+          },
+          "sw_009": {
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_visible": 8,
+            "val": 10,
+            "val_hidden": 2
+          },
+          "sw_010": {
+            "val_visible": 8,
+            "val": 9,
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_hidden": 1
+          }
+        },
+        "loo_collateral": [
+          0.22282608695652173,
+          0.25
+        ]
+      },
+      {
+        "level": "G3",
+        "scheme": "content",
+        "mode": "lenient",
+        "claims_per_unit": 3.1653543307086616,
+        "units": 127,
+        "links": 320,
+        "links_per_unit": 2.5196850393700787,
+        "metadata_bytes": 8265,
+        "RSR": {
+          "est": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "BMP": {
+          "est": 0.4845360824742268,
+          "ci95": [
+            0.4088663146721825,
+            0.5550274390243901
+          ]
+        },
+        "collateral": 0.5154639175257731,
+        "valid_lost_per_stale_removed": 0.78125,
+        "single_link_loss": {
+          "n_guarding_links": 128,
+          "mean": 0.2734375,
+          "median": 0.0,
+          "p95": 1.0,
+          "max": 1,
+          "share_of_links_that_expose": 0.2734375
+        },
+        "random_loss": {
+          "0.01": {
+            "expected_stale_exposed": 0.35161516201214116,
+            "fraction_of_stale": 0.002746993453219853
+          },
+          "0.05": {
+            "expected_stale_exposed": 1.7919814484375016,
+            "fraction_of_stale": 0.013999855065917981
+          },
+          "0.1": {
+            "expected_stale_exposed": 3.676813399999999,
+            "fraction_of_stale": 0.028725104687499992
+          }
+        },
+        "counts": {
+          "units": 127,
+          "links": 320,
+          "claims": 402,
+          "val_hidden": 100,
+          "val": 194,
+          "val_visible": 94,
+          "inv_hidden": 128,
+          "inv": 128
+        },
+        "per_episode": {
+          "pl_001": {
+            "val_hidden": 4,
+            "val": 8,
+            "val_visible": 4,
+            "inv_hidden": 6,
+            "inv": 6
+          },
+          "pl_002": {
+            "val_visible": 7,
+            "val": 10,
+            "val_hidden": 3,
+            "inv_hidden": 4,
+            "inv": 4
+          },
+          "pl_003": {
+            "val_visible": 8,
+            "val": 10,
+            "inv_hidden": 3,
+            "inv": 3,
+            "val_hidden": 2
+          },
+          "pl_004": {
+            "val_hidden": 5,
+            "val": 9,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 4
+          },
+          "pl_005": {
+            "val_hidden": 4,
+            "val": 8,
+            "inv_hidden": 4,
+            "inv": 4,
+            "val_visible": 4
+          },
+          "pl_006": {
+            "val_hidden": 6,
+            "val": 7,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 1
+          },
+          "pl_007": {
+            "val_hidden": 5,
+            "val": 10,
+            "val_visible": 5,
+            "inv_hidden": 4,
+            "inv": 4
+          },
+          "pl_008": {
+            "val_visible": 6,
+            "val": 10,
+            "val_hidden": 4,
+            "inv_hidden": 7,
+            "inv": 7
+          },
+          "pl_009": {
+            "val_visible": 6,
+            "val": 10,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_hidden": 4
+          },
+          "pl_010": {
+            "val_hidden": 5,
+            "val": 7,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 2
+          },
+          "sw_001": {
+            "val_visible": 2,
+            "val": 9,
+            "val_hidden": 7,
+            "inv_hidden": 11,
+            "inv": 11
+          },
+          "sw_002": {
+            "val_visible": 5,
+            "val": 13,
+            "inv_hidden": 8,
+            "inv": 8,
+            "val_hidden": 8
+          },
+          "sw_003": {
+            "val_hidden": 6,
+            "val": 14,
+            "inv_hidden": 10,
+            "inv": 10,
+            "val_visible": 8
+          },
+          "sw_004": {
+            "val_hidden": 9,
+            "val": 10,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 1
+          },
+          "sw_005": {
+            "inv_hidden": 11,
+            "inv": 11,
+            "val_hidden": 5,
+            "val": 10,
+            "val_visible": 5
+          },
+          "sw_006": {
+            "val_hidden": 6,
+            "val": 11,
+            "val_visible": 5,
+            "inv_hidden": 5,
+            "inv": 5
+          },
+          "sw_007": {
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 5,
+            "val": 9,
+            "val_hidden": 4
+          },
+          "sw_008": {
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_hidden": 5,
+            "val": 10,
+            "val_visible": 5
+          },
+          "sw_009": {
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_hidden": 4,
+            "val": 10,
+            "val_visible": 6
+          },
+          "sw_010": {
+            "val_hidden": 4,
+            "val": 9,
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_visible": 5
+          }
+        },
+        "loo_collateral": [
+          0.4945652173913043,
+          0.532608695652174
+        ]
+      },
+      {
+        "level": "G4",
+        "scheme": "content",
+        "mode": "lenient",
+        "claims_per_unit": 5.025,
+        "units": 80,
+        "links": 322,
+        "links_per_unit": 4.025,
+        "metadata_bytes": 7151,
+        "RSR": {
+          "est": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "BMP": {
+          "est": 0.32989690721649484,
+          "ci95": [
+            0.2596685082872928,
+            0.4
+          ]
+        },
+        "collateral": 0.6701030927835051,
+        "valid_lost_per_stale_removed": 1.015625,
+        "single_link_loss": {
+          "n_guarding_links": 128,
+          "mean": 0.2734375,
+          "median": 0.0,
+          "p95": 1.0,
+          "max": 1,
+          "share_of_links_that_expose": 0.2734375
+        },
+        "random_loss": {
+          "0.01": {
+            "expected_stale_exposed": 0.35161516201214116,
+            "fraction_of_stale": 0.002746993453219853
+          },
+          "0.05": {
+            "expected_stale_exposed": 1.7919814484375016,
+            "fraction_of_stale": 0.013999855065917981
+          },
+          "0.1": {
+            "expected_stale_exposed": 3.676813399999999,
+            "fraction_of_stale": 0.028725104687499992
+          }
+        },
+        "counts": {
+          "units": 80,
+          "links": 322,
+          "claims": 402,
+          "val_hidden": 130,
+          "val": 194,
+          "inv_hidden": 128,
+          "inv": 128,
+          "val_visible": 64
+        },
+        "per_episode": {
+          "pl_001": {
+            "val_hidden": 6,
+            "val": 8,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 2
+          },
+          "pl_002": {
+            "val_visible": 6,
+            "val": 10,
+            "val_hidden": 4,
+            "inv_hidden": 4,
+            "inv": 4
+          },
+          "pl_003": {
+            "val_visible": 7,
+            "val": 10,
+            "inv_hidden": 3,
+            "inv": 3,
+            "val_hidden": 3
+          },
+          "pl_004": {
+            "val_hidden": 6,
+            "val": 9,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 3
+          },
+          "pl_005": {
+            "val_hidden": 5,
+            "val": 8,
+            "inv_hidden": 4,
+            "inv": 4,
+            "val_visible": 3
+          },
+          "pl_006": {
+            "val_hidden": 6,
+            "val": 7,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_visible": 1
+          },
+          "pl_007": {
+            "val_hidden": 6,
+            "val": 10,
+            "inv_hidden": 4,
+            "inv": 4,
+            "val_visible": 4
+          },
+          "pl_008": {
+            "val_hidden": 7,
+            "val": 10,
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_visible": 3
+          },
+          "pl_009": {
+            "val_visible": 4,
+            "val": 10,
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_hidden": 6
+          },
+          "pl_010": {
+            "val_hidden": 5,
+            "val": 7,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 2
+          },
+          "sw_001": {
+            "val_hidden": 9,
+            "val": 9,
+            "inv_hidden": 11,
+            "inv": 11
+          },
+          "sw_002": {
+            "val_visible": 4,
+            "val": 13,
+            "inv_hidden": 8,
+            "inv": 8,
+            "val_hidden": 9
+          },
+          "sw_003": {
+            "val_hidden": 9,
+            "val": 14,
+            "inv_hidden": 10,
+            "inv": 10,
+            "val_visible": 5
+          },
+          "sw_004": {
+            "val_hidden": 10,
+            "val": 10,
+            "inv_hidden": 6,
+            "inv": 6
+          },
+          "sw_005": {
+            "inv_hidden": 11,
+            "inv": 11,
+            "val_hidden": 7,
+            "val": 10,
+            "val_visible": 3
+          },
+          "sw_006": {
+            "val_hidden": 8,
+            "val": 11,
+            "inv_hidden": 5,
+            "inv": 5,
+            "val_visible": 3
+          },
+          "sw_007": {
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_hidden": 6,
+            "val": 9,
+            "val_visible": 3
+          },
+          "sw_008": {
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_hidden": 6,
+            "val": 10,
+            "val_visible": 4
+          },
+          "sw_009": {
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_hidden": 6,
+            "val": 10,
+            "val_visible": 4
+          },
+          "sw_010": {
+            "val_hidden": 6,
+            "val": 9,
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_visible": 3
+          }
+        },
+        "loo_collateral": [
+          0.6521739130434783,
+          0.6902173913043478
+        ]
+      },
+      {
+        "level": "G5",
+        "scheme": "content",
+        "mode": "lenient",
+        "claims_per_unit": 20.1,
+        "units": 20,
+        "links": 281,
+        "links_per_unit": 14.05,
+        "metadata_bytes": 5291,
+        "RSR": {
+          "est": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "BMP": {
+          "est": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "collateral": 1.0,
+        "valid_lost_per_stale_removed": 1.515625,
+        "single_link_loss": {
+          "n_guarding_links": 101,
+          "mean": 0.0,
+          "median": 0.0,
+          "p95": 0.0,
+          "max": 0,
+          "share_of_links_that_expose": 0.0
+        },
+        "random_loss": {
+          "0.01": {
+            "expected_stale_exposed": 0.00031221183430163446,
+            "fraction_of_stale": 2.4391549554815192e-06
+          },
+          "0.05": {
+            "expected_stale_exposed": 0.0091374300781224,
+            "fraction_of_stale": 7.138617248533125e-05
+          },
+          "0.1": {
+            "expected_stale_exposed": 0.04431709999999889,
+            "fraction_of_stale": 0.0003462273437499913
+          }
+        },
+        "counts": {
+          "units": 20,
+          "links": 281,
+          "claims": 402,
+          "val_hidden": 194,
+          "val": 194,
+          "inv_hidden": 128,
+          "inv": 128
+        },
+        "per_episode": {
+          "pl_001": {
+            "val_hidden": 8,
+            "val": 8,
+            "inv_hidden": 6,
+            "inv": 6
+          },
+          "pl_002": {
+            "val_hidden": 10,
+            "val": 10,
+            "inv_hidden": 4,
+            "inv": 4
+          },
+          "pl_003": {
+            "val_hidden": 10,
+            "val": 10,
+            "inv_hidden": 3,
+            "inv": 3
+          },
+          "pl_004": {
+            "val_hidden": 9,
+            "val": 9,
+            "inv_hidden": 5,
+            "inv": 5
+          },
+          "pl_005": {
+            "val_hidden": 8,
+            "val": 8,
+            "inv_hidden": 4,
+            "inv": 4
+          },
+          "pl_006": {
+            "val_hidden": 7,
+            "val": 7,
+            "inv_hidden": 6,
+            "inv": 6
+          },
+          "pl_007": {
+            "val_hidden": 10,
+            "val": 10,
+            "inv_hidden": 4,
+            "inv": 4
+          },
+          "pl_008": {
+            "val_hidden": 10,
+            "val": 10,
+            "inv_hidden": 7,
+            "inv": 7
+          },
+          "pl_009": {
+            "val_hidden": 10,
+            "val": 10,
+            "inv_hidden": 6,
+            "inv": 6
+          },
+          "pl_010": {
+            "val_hidden": 7,
+            "val": 7,
+            "inv_hidden": 5,
+            "inv": 5
+          },
+          "sw_001": {
+            "val_hidden": 9,
+            "val": 9,
+            "inv_hidden": 11,
+            "inv": 11
+          },
+          "sw_002": {
+            "val_hidden": 13,
+            "val": 13,
+            "inv_hidden": 8,
+            "inv": 8
+          },
+          "sw_003": {
+            "val_hidden": 14,
+            "val": 14,
+            "inv_hidden": 10,
+            "inv": 10
+          },
+          "sw_004": {
+            "val_hidden": 10,
+            "val": 10,
+            "inv_hidden": 6,
+            "inv": 6
+          },
+          "sw_005": {
+            "inv_hidden": 11,
+            "inv": 11,
+            "val_hidden": 10,
+            "val": 10
+          },
+          "sw_006": {
+            "val_hidden": 11,
+            "val": 11,
+            "inv_hidden": 5,
+            "inv": 5
+          },
+          "sw_007": {
+            "inv_hidden": 6,
+            "inv": 6,
+            "val_hidden": 9,
+            "val": 9
+          },
+          "sw_008": {
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_hidden": 10,
+            "val": 10
+          },
+          "sw_009": {
+            "inv_hidden": 7,
+            "inv": 7,
+            "val_hidden": 10,
+            "val": 10
+          },
+          "sw_010": {
+            "val_hidden": 9,
+            "val": 9,
+            "inv_hidden": 7,
+            "inv": 7
+          }
+        },
+        "loo_collateral": [
+          1.0,
+          1.0
+        ]
+      }
+    ]
+  }
+}
