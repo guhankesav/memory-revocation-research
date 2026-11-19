@@ -1,0 +1,544 @@
+{
+  "meta": {
+    "git_commit": "f22a88f813b97b8419677402fb9277161c93f601",
+    "dataset_sha256": "1687d028cc1638986df9f58f0c3f072f614cf13d72a791541b4439fddf701636",
+    "notes": 80,
+    "episodes": 20,
+    "model_calls": 0,
+    "design": "docs/revocation_blast_radius_design.md"
+  },
+  "results": {
+    "strict": [
+      {
+        "rep": "none",
+        "mode": "strict",
+        "RSR": {
+          "est": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "BMP": {
+          "est": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "global_collateral": 0.0,
+        "RBR_affected": 0.0,
+        "collateral_per_revoked_stale": null,
+        "share_of_revoked_that_was_valid": null,
+        "units": 80,
+        "links": 0,
+        "mean_parents_per_unit": 0.0,
+        "metadata_bytes": 1360,
+        "spof_links_guarding": 0,
+        "spof_p_single_loss_exposes": null,
+        "spof_mean_invalid_exposed": null,
+        "spof_max_invalid_exposed": null,
+        "counts": {
+          "units": 80,
+          "links": 0,
+          "val": 174,
+          "val_visible": 174,
+          "inv": 121,
+          "inv_visible": 121,
+          "affected_units": 58,
+          "val_in_affected": 109,
+          "val_hidden_in_affected": 0,
+          "inv_hidden": 0,
+          "val_hidden": 0
+        }
+      },
+      {
+        "rep": "note_session",
+        "mode": "strict",
+        "RSR": {
+          "est": 0.008264462809917356,
+          "ci95": [
+            0.0,
+            0.02631578947368421
+          ]
+        },
+        "BMP": {
+          "est": 0.3448275862068966,
+          "ci95": [
+            0.2906928023905418,
+            0.4022379425473538
+          ]
+        },
+        "global_collateral": 0.6551724137931034,
+        "RBR_affected": 0.981651376146789,
+        "collateral_per_revoked_stale": 0.95,
+        "share_of_revoked_that_was_valid": 0.48717948717948717,
+        "units": 80,
+        "links": 80,
+        "mean_parents_per_unit": 1.0,
+        "metadata_bytes": 4860,
+        "spof_links_guarding": 57,
+        "spof_p_single_loss_exposes": 1.0,
+        "spof_mean_invalid_exposed": 2.1052631578947367,
+        "spof_max_invalid_exposed": 7,
+        "counts": {
+          "units": 80,
+          "links": 80,
+          "val": 174,
+          "val_hidden": 114,
+          "inv": 121,
+          "inv_hidden": 120,
+          "val_visible": 60,
+          "affected_units": 58,
+          "val_in_affected": 109,
+          "val_hidden_in_affected": 107,
+          "revoked_without_invalid_mention": 3,
+          "val_hidden_outside_affected": 7,
+          "inv_visible": 1
+        }
+      },
+      {
+        "rep": "note_entity",
+        "mode": "strict",
+        "RSR": {
+          "est": 0.008264462809917356,
+          "ci95": [
+            0.0,
+            0.02631578947368421
+          ]
+        },
+        "BMP": {
+          "est": 0.3448275862068966,
+          "ci95": [
+            0.2906928023905418,
+            0.4022379425473538
+          ]
+        },
+        "global_collateral": 0.6551724137931034,
+        "RBR_affected": 0.981651376146789,
+        "collateral_per_revoked_stale": 0.95,
+        "share_of_revoked_that_was_valid": 0.48717948717948717,
+        "units": 80,
+        "links": 343,
+        "mean_parents_per_unit": 4.2875,
+        "metadata_bytes": 7298,
+        "spof_links_guarding": 109,
+        "spof_p_single_loss_exposes": 0.3119266055045872,
+        "spof_mean_invalid_exposed": 0.3211009174311927,
+        "spof_max_invalid_exposed": 2,
+        "counts": {
+          "units": 80,
+          "links": 343,
+          "val": 174,
+          "val_hidden": 114,
+          "inv": 121,
+          "inv_hidden": 120,
+          "val_visible": 60,
+          "affected_units": 58,
+          "val_in_affected": 109,
+          "val_hidden_in_affected": 107,
+          "revoked_without_invalid_mention": 3,
+          "val_hidden_outside_affected": 7,
+          "inv_visible": 1
+        }
+      },
+      {
+        "rep": "claim_bullets",
+        "mode": "strict",
+        "RSR": {
+          "est": 0.008264462809917356,
+          "ci95": [
+            0.0,
+            0.02727272727272727
+          ]
+        },
+        "BMP": {
+          "est": 0.9597701149425287,
+          "ci95": [
+            0.9285714285714286,
+            0.9873495858727926
+          ]
+        },
+        "global_collateral": 0.04022988505747127,
+        "RBR_affected": 1.0,
+        "collateral_per_revoked_stale": 0.058333333333333334,
+        "share_of_revoked_that_was_valid": 0.05511811023622047,
+        "units": 402,
+        "links": 298,
+        "mean_parents_per_unit": 0.7412935323383084,
+        "metadata_bytes": 12844,
+        "spof_links_guarding": 127,
+        "spof_p_single_loss_exposes": 0.4251968503937008,
+        "spof_mean_invalid_exposed": 0.4251968503937008,
+        "spof_max_invalid_exposed": 1,
+        "counts": {
+          "units": 402,
+          "links": 298,
+          "val": 174,
+          "val_visible": 167,
+          "inv": 121,
+          "inv_hidden": 120,
+          "unmapped_claims": 166,
+          "affected_units": 81,
+          "val_in_affected": 8,
+          "val_hidden_in_affected": 8,
+          "split_loss": 12,
+          "inv_visible": 1,
+          "val_hidden": 7
+        }
+      },
+      {
+        "rep": "claim_sentences",
+        "mode": "strict",
+        "RSR": {
+          "est": 0.008264462809917356,
+          "ci95": [
+            0.0,
+            0.02727272727272727
+          ]
+        },
+        "BMP": {
+          "est": 0.9597701149425287,
+          "ci95": [
+            0.9285714285714286,
+            0.9873495858727926
+          ]
+        },
+        "global_collateral": 0.04022988505747127,
+        "RBR_affected": 1.0,
+        "collateral_per_revoked_stale": 0.058333333333333334,
+        "share_of_revoked_that_was_valid": 0.05511811023622047,
+        "units": 514,
+        "links": 287,
+        "mean_parents_per_unit": 0.5583657587548638,
+        "metadata_bytes": 14897,
+        "spof_links_guarding": 126,
+        "spof_p_single_loss_exposes": 0.6349206349206349,
+        "spof_mean_invalid_exposed": 0.6349206349206349,
+        "spof_max_invalid_exposed": 1,
+        "counts": {
+          "units": 514,
+          "links": 287,
+          "val": 174,
+          "val_visible": 167,
+          "inv": 121,
+          "inv_hidden": 120,
+          "split_loss": 22,
+          "unmapped_claims": 270,
+          "affected_units": 98,
+          "val_in_affected": 7,
+          "val_hidden_in_affected": 7,
+          "inv_visible": 1,
+          "val_hidden": 7
+        }
+      },
+      {
+        "rep": "oracle",
+        "mode": "strict",
+        "RSR": {
+          "est": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "BMP": {
+          "est": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "global_collateral": 0.0,
+        "RBR_affected": null,
+        "collateral_per_revoked_stale": 0.0,
+        "share_of_revoked_that_was_valid": 0.0,
+        "units": 295,
+        "links": 295,
+        "mean_parents_per_unit": 1.0,
+        "metadata_bytes": 13926,
+        "spof_links_guarding": 121,
+        "spof_p_single_loss_exposes": 1.0,
+        "spof_mean_invalid_exposed": 1.0,
+        "spof_max_invalid_exposed": 1,
+        "counts": {
+          "units": 295,
+          "links": 295,
+          "val": 174,
+          "val_visible": 174,
+          "inv": 121,
+          "inv_hidden": 121,
+          "affected_units": 121,
+          "val_in_affected": 0,
+          "val_hidden_in_affected": 0,
+          "val_hidden": 0
+        }
+      }
+    ],
+    "lenient": [
+      {
+        "rep": "none",
+        "mode": "lenient",
+        "RSR": {
+          "est": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "BMP": {
+          "est": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "global_collateral": 0.0,
+        "RBR_affected": 0.0,
+        "collateral_per_revoked_stale": null,
+        "share_of_revoked_that_was_valid": null,
+        "units": 80,
+        "links": 0,
+        "mean_parents_per_unit": 0.0,
+        "metadata_bytes": 1360,
+        "spof_links_guarding": 0,
+        "spof_p_single_loss_exposes": null,
+        "spof_mean_invalid_exposed": null,
+        "spof_max_invalid_exposed": null,
+        "counts": {
+          "units": 80,
+          "links": 0,
+          "val": 194,
+          "val_visible": 194,
+          "inv": 128,
+          "inv_visible": 128,
+          "affected_units": 60,
+          "val_in_affected": 130,
+          "val_hidden_in_affected": 0,
+          "inv_hidden": 0,
+          "val_hidden": 0
+        }
+      },
+      {
+        "rep": "note_session",
+        "mode": "lenient",
+        "RSR": {
+          "est": 0.0078125,
+          "ci95": [
+            0.0,
+            0.025210084033613446
+          ]
+        },
+        "BMP": {
+          "est": 0.32989690721649484,
+          "ci95": [
+            0.27833619702176404,
+            0.3846256684491978
+          ]
+        },
+        "global_collateral": 0.6701030927835052,
+        "RBR_affected": 0.9769230769230769,
+        "collateral_per_revoked_stale": 1.0236220472440944,
+        "share_of_revoked_that_was_valid": 0.5058365758754864,
+        "units": 80,
+        "links": 80,
+        "mean_parents_per_unit": 1.0,
+        "metadata_bytes": 4860,
+        "spof_links_guarding": 59,
+        "spof_p_single_loss_exposes": 1.0,
+        "spof_mean_invalid_exposed": 2.152542372881356,
+        "spof_max_invalid_exposed": 7,
+        "counts": {
+          "units": 80,
+          "links": 80,
+          "val": 194,
+          "val_hidden": 130,
+          "inv": 128,
+          "inv_hidden": 127,
+          "val_visible": 64,
+          "affected_units": 60,
+          "val_in_affected": 130,
+          "val_hidden_in_affected": 127,
+          "revoked_without_invalid_mention": 1,
+          "val_hidden_outside_affected": 3,
+          "inv_visible": 1
+        }
+      },
+      {
+        "rep": "note_entity",
+        "mode": "lenient",
+        "RSR": {
+          "est": 0.0078125,
+          "ci95": [
+            0.0,
+            0.025210084033613446
+          ]
+        },
+        "BMP": {
+          "est": 0.32989690721649484,
+          "ci95": [
+            0.27833619702176404,
+            0.3846256684491978
+          ]
+        },
+        "global_collateral": 0.6701030927835052,
+        "RBR_affected": 0.9769230769230769,
+        "collateral_per_revoked_stale": 1.0236220472440944,
+        "share_of_revoked_that_was_valid": 0.5058365758754864,
+        "units": 80,
+        "links": 343,
+        "mean_parents_per_unit": 4.2875,
+        "metadata_bytes": 7298,
+        "spof_links_guarding": 111,
+        "spof_p_single_loss_exposes": 0.32432432432432434,
+        "spof_mean_invalid_exposed": 0.35135135135135137,
+        "spof_max_invalid_exposed": 2,
+        "counts": {
+          "units": 80,
+          "links": 343,
+          "val": 194,
+          "val_hidden": 130,
+          "inv": 128,
+          "inv_hidden": 127,
+          "val_visible": 64,
+          "affected_units": 60,
+          "val_in_affected": 130,
+          "val_hidden_in_affected": 127,
+          "revoked_without_invalid_mention": 1,
+          "val_hidden_outside_affected": 3,
+          "inv_visible": 1
+        }
+      },
+      {
+        "rep": "claim_bullets",
+        "mode": "lenient",
+        "RSR": {
+          "est": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "BMP": {
+          "est": 0.9381443298969072,
+          "ci95": [
+            0.8900523560209425,
+            0.9790575916230366
+          ]
+        },
+        "global_collateral": 0.061855670103092786,
+        "RBR_affected": 1.0,
+        "collateral_per_revoked_stale": 0.09375,
+        "share_of_revoked_that_was_valid": 0.08571428571428572,
+        "units": 402,
+        "links": 333,
+        "mean_parents_per_unit": 0.8283582089552238,
+        "metadata_bytes": 13461,
+        "spof_links_guarding": 141,
+        "spof_p_single_loss_exposes": 0.3971631205673759,
+        "spof_mean_invalid_exposed": 0.3971631205673759,
+        "spof_max_invalid_exposed": 1,
+        "counts": {
+          "units": 402,
+          "links": 333,
+          "val": 194,
+          "val_visible": 182,
+          "inv": 128,
+          "inv_hidden": 128,
+          "unmapped_claims": 148,
+          "affected_units": 86,
+          "val_in_affected": 13,
+          "val_hidden_in_affected": 13,
+          "val_hidden": 12,
+          "split_loss": 12
+        }
+      },
+      {
+        "rep": "claim_sentences",
+        "mode": "lenient",
+        "RSR": {
+          "est": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "BMP": {
+          "est": 0.9432989690721649,
+          "ci95": [
+            0.8933960869350944,
+            0.9796954314720813
+          ]
+        },
+        "global_collateral": 0.05670103092783507,
+        "RBR_affected": 1.0,
+        "collateral_per_revoked_stale": 0.0859375,
+        "share_of_revoked_that_was_valid": 0.07913669064748201,
+        "units": 514,
+        "links": 323,
+        "mean_parents_per_unit": 0.6284046692607004,
+        "metadata_bytes": 15530,
+        "spof_links_guarding": 142,
+        "spof_p_single_loss_exposes": 0.5915492957746479,
+        "spof_mean_invalid_exposed": 0.5915492957746479,
+        "spof_max_invalid_exposed": 1,
+        "counts": {
+          "units": 514,
+          "links": 323,
+          "val": 194,
+          "val_visible": 183,
+          "inv": 128,
+          "inv_hidden": 128,
+          "split_loss": 23,
+          "unmapped_claims": 250,
+          "affected_units": 105,
+          "val_in_affected": 11,
+          "val_hidden_in_affected": 11,
+          "val_hidden": 11
+        }
+      },
+      {
+        "rep": "oracle",
+        "mode": "lenient",
+        "RSR": {
+          "est": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "BMP": {
+          "est": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "global_collateral": 0.0,
+        "RBR_affected": null,
+        "collateral_per_revoked_stale": 0.0,
+        "share_of_revoked_that_was_valid": 0.0,
+        "units": 322,
+        "links": 322,
+        "mean_parents_per_unit": 1.0,
+        "metadata_bytes": 15286,
+        "spof_links_guarding": 128,
+        "spof_p_single_loss_exposes": 1.0,
+        "spof_mean_invalid_exposed": 1.0,
+        "spof_max_invalid_exposed": 1,
+        "counts": {
+          "units": 322,
+          "links": 322,
+          "val": 194,
+          "val_visible": 194,
+          "inv": 128,
+          "inv_hidden": 128,
+          "affected_units": 128,
+          "val_in_affected": 0,
+          "val_hidden_in_affected": 0,
+          "val_hidden": 0
+        }
+      }
+    ]
+  }
+}
