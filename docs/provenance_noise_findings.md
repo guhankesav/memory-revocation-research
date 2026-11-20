@@ -138,8 +138,10 @@ false positives costlier.
 3. **Even heavy false-positive noise leaves fine provenance far below the collateral cost of whole-note revocation.** No
    utility crossover was observed through 50% FP (0.207 vs 0.655).
 4. **Under equal link-omission rates, fine provenance stays better than coarse provenance on security throughout
-   0–50%.** It shows 53–63% of coarse's stale exposure at every level, with lower collateral at every level. Fine
-   provenance degrades more gracefully than coarse provenance when both are imperfect.
+   1–50%.** It shows 52–63% of coarse's stale exposure from 5% to 50% (74% at 1%, where both share the same 0.008
+   baseline). The noise-induced increase alone is 48–62% of coarse's at every level, and collateral is lower at every
+   level. Fine provenance degrades more gracefully than coarse provenance when both are imperfect. *(Corrected wording:
+   an earlier version said 53–63% across 1–50%, which is wrong at 1%.)*
 5. **Dependency redundancy protects, and representation redundancy exposes.**
    * Claims with several invalidating links leak about pᵏ.
    * Stale facts duplicated across claims leak about 1 − (1 − p)ᵏ, roughly twice as often as single copies at low noise.
@@ -159,8 +161,8 @@ Provenance"**. It answers the limitation that the fact-level provenance experime
 > 0.170 at 30%). Spurious links increase collateral slowly (0.073 at 10%, 0.207 at 50%) and never increase stale
 > exposure. Staying within a pre-registered 0.02 stale-rate tolerance of ideal coarse provenance requires about 96% link
 > recall. In contrast, no utility crossover with whole-note revocation (0.655) occurs through 50% spurious links. When
-> coarse provenance is equally imperfect, fine provenance leaks about half as much stale information at every level
-> while keeping far more valid memory.
+> coarse provenance is equally imperfect, fine provenance leaks 52–63% as much stale information from 5% to 50% (74% at
+> 1%), while keeping far more valid memory.
 >
 > Redundancy matters in two opposite ways. A claim with k independent links to changed facts leaks with probability
 > about pᵏ. A stale fact repeated across k claims leaks if any copy survives, about 1 − (1 − p)ᵏ. A practical provenance
