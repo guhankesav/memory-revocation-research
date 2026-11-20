@@ -149,6 +149,18 @@ def run_point(S, p_fn, p_fp, T, fp_model="claim"):
                                                 "exposure_rate": float(vis[:, st & (g == k)].mean()) if (st & (g == k)).any() else None,
                                                 "analytic_p_pow_k": p_fn ** k if k < 3 else None}
                                        for k in (1, 2, 3)}
+        # corrected redundancy grouping (disclosed design correction): mentions stated by exactly one claim,
+        # grouped by that claim's number of links to invalidated facts (analytic exposure p^k); plus multi-copy mentions
+        # (stated by >= 2 claims: exposed if ANY copy stays visible, analytic 1 - prod(1 - p^k_h)).
+        corr = {}
+        for k in (1, 2, 3):
+            sel = np.array([m["stale"] and len(m["holders"]) == 1 and min(claims[m["holders"][0]]["k_inv"], 3) == k for m in ml])
+            corr[f"single_copy_k{k}"] = {"n_mentions": int(sel.sum()), "exposure_rate": float(vis[:, sel].mean()) if sel.any() else None,
+                                         "analytic": float(np.mean([p_fn ** claims[m["holders"][0]]["k_inv"] for m, s in zip(ml, sel) if s])) if sel.any() else None}
+        sel = np.array([m["stale"] and len(m["holders"]) >= 2 for m in ml])
+        corr["multi_copy"] = {"n_mentions": int(sel.sum()), "exposure_rate": float(vis[:, sel].mean()) if sel.any() else None,
+                              "analytic": float(np.mean([1 - np.prod([1 - p_fn ** claims[h]["k_inv"] for h in m["holders"]]) for m, s in zip(ml, sel) if s])) if sel.any() else None}
+        out["fn_exposure_corrected"] = corr
     # FP structure: revocation of valid-only claims by claim size (number of valid facts)
     if p_fp > 0 and p_fn == 0:
         size = np.array([min(c["n_valid"], 3) for c in claims])
@@ -200,6 +212,15 @@ def report_curves(fn, fp, fpl):
             g = r["fn_exposure_by_guard"]
             L.append(f"| {r['p_fn']:.0%} | {g['1']['n_mentions']}, {g['1']['exposure_rate']:.3f} ({g['1']['analytic_p_pow_k']:.3f}) | "
                      f"{g['2']['n_mentions']}, {g['2']['exposure_rate']:.4f} ({g['2']['analytic_p_pow_k']:.4f}) | {g['3']['n_mentions']}, {g['3']['exposure_rate']:.4f} |")
+    L += ["", "Corrected redundancy grouping (disclosed correction: a fact stated in several claims is exposed if ANY copy stays visible, "
+          "so copies across claims are not redundancy; redundancy is links to invalidated facts within one claim):", "",
+          "| FN rate | stated once, claim has 1 invalid link: n, exposure (analytic) | once, 2 links | once, 3+ links | stated in 2+ claims: n, exposure (analytic) |",
+          "|---|---|---|---|---|"]
+    for r in fn:
+        if "fn_exposure_corrected" in r:
+            c = r["fn_exposure_corrected"]
+            cell = lambda d: "–" if d["exposure_rate"] is None else f"{d['n_mentions']}, {d['exposure_rate']:.4f} ({d['analytic']:.4f})"
+            L.append(f"| {r['p_fn']:.0%} | {cell(c['single_copy_k1'])} | {cell(c['single_copy_k2'])} | {cell(c['single_copy_k3'])} | {cell(c['multi_copy'])} |")
     L += ["", "## False positives (spurious same-episode links), primary per-claim model", "",
           "| FP rate | Collateral | Benign preservation | Residual stale rate | Dominance share | Coarse with equal FP: collateral | LOO collateral range |",
           "|---|---|---|---|---|---|---|"]
@@ -245,7 +266,7 @@ def plots(fn, fp):
         ax.set_xlabel("Provenance error rate (%)")
         ax.set_ylabel(ylab)
         ax.set_title(ttl, fontsize=11, loc="left")
-        ax.set_ylim(0, max(0.75, max(r[key]["hi"] for r in pts) * 1.1))
+        ax.set_ylim(0, max(0.75, max(r[key]["hi"] for r in pts) * 1.1, max(r["coarse_equal_noise"][key]["mean"] for r in pts) * 1.08))
         ax.legend(frameon=False, fontsize=8)
         ax.spines[["top", "right"]].set_visible(False)
         ax.grid(color="#e3e7ed")
