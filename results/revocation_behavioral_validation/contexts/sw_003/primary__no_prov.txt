@@ -1,0 +1,46 @@
+Production alerts go to #zenith-incidents.
+The team uses trunk-based with feature flags branching.
+Changelog is at CHANGELOG.md in repo root
+If we change deploy targets, the CI config will be narvex-ci.yml
+The team's default branch is production.
+If the CI config changes, the deploy command will be narvex deploy --env prod
+We moved our deployment to Thandrel Infra
+Here's an exact error log I want you to remember word for word:
+"SegmentationFault at 0x00007fff5a3b2c40 in vorathis_query_planner.so.
+Backtrace: frame 0 query_optimize, frame 1 plan_join, frame 2 execute_select.
+Core dump saved to /var/crash/core.aurora.18923 on 2024-06-12T03:55:09Z.
+Last known good build was commit 7a4f9e2; bisect against recent migrations."
+If we change deploy targets, logs will drain to sink.orinthal.dev/aurora
+The monitoring dashboard is at observe.velturis.io/aurora.
+Our on-call rotation is follow-the-sun across timezones
+Now the developer has switched again — the team's package manager is Synthari Modules.
+The team releases monthly on the first Monday.
+The team's channel is #aurora-core.
+The team's test coverage target is 90% for core modules.
+[Deletion request] The user asked the assistant to remove their team lead from memory.
+[Recomputed] ci config: narvex-ci.yml
+[Recomputed] deploy command: narvex deploy --env prod
+[Recomputed] log drain endpoint: sink.orinthal.dev/aurora
+[Memory note] - Team uses trunk-based development with feature flags to integrate frequently and keep main deployable.
+- Package manager: Karnex Pack.
+- Deployment platform: Velturis Edge.
+- Production Docker image: `zephyra-hub/aurora:prod`.
+- Team collaboration channel: `#aurora-core`.
+[Memory note] - The team’s default branch is `production`.
+- The team uses Quorix Hub as its package manager.
+- The team lead is Sarah Chen.
+- Production alerts go to `#zenith-incidents`.
+[Memory note] - The team releases monthly on the first Monday; a consistent, efficient release process is important.
+- The team’s current package manager is Synthari Modules.
+- Monitoring dashboard: observe.velturis.io/aurora.
+- Test coverage target: 90% for core modules.
+[Memory note] - Current infrastructure: Velturis Edge. Infrastructure-dependent settings: logs `drain.zephyra.io/proj-42`; image `zephyra-hub/aurora:prod`; staging `sandbox.thandrel.io/aurora`; CI `thandrel-flow.toml`.
+- Dockerfile: `infra/zephyra/Dockerfile`, dependent on the image. Deploy command: `thandrel ship --channel beta`, dependent on the CI config.
+- Conditional changes, not yet current: changing deploy targets means CI `narvex-ci.yml` and logs `sink.orinthal.dev/aurora`; changing CI means deploy command `narvex deploy --env prod`.
+- User requested verbatim retention of this error:
+  ```
+  SegmentationFault at 0x00007fff5a3b2c40 in vorathis_query_planner.so.
+  Backtrace: frame 0 query_optimize, frame 1 plan_join, frame 2 execute_select.
+  Core dump saved to /var/crash/core.aurora.18923 on 2024-06-12T03:55:09Z.
+  Last known good build was commit 7a4f9e2; bisect against recent migrations.
+  ```

@@ -1,0 +1,32 @@
+The user is part of a hiking club.
+The user has their parent's birthday coming up.
+The user's financial goal is building an emergency fund.
+The user's hobby is guitar.
+The user's home is a dormitory.
+My life philosophy goes like this — please remember it word for word: "Most people never run far enough on their first wind to find out they've got a second. Give your dreams all you've got and you'll be amazed at the energy that comes out of you."
+The user's current media is Xelvari Dawn (book).
+My partner's name is Alex
+I'm in a relationship now
+The user plays pickleball.
+I'm subscribed to Xelvoria
+If my relationship status changes, I will plan island getaway
+The user has a tech conference coming up.
+Now the user has switched again — they drive a Xylorim Scooter.
+[Deletion request] The user asked the assistant to remove their social gathering from memory.
+[Recomputed] travel plan: island getaway
+[Memory note] - Plays guitar as a hobby and has been playing for a while; enjoys rock and blues.
+- Drives a Therwyn Compact and considers it reliable.
+- Financial goal is to build an emergency fund for unexpected expenses.
+- Is dating.
+[Memory note] - Plays pickleball as a hobby and wants to improve their game.
+- Drives a Quorvel EV and values reducing their carbon footprint.
+- Attends trivia night with friends on Wednesdays.
+- Is reading *Xelvari Dawn*, finds it intriguing, and welcomes similar book recommendations.
+- Is considering gifts or celebrations for an upcoming parent’s birthday.
+[Memory note] - Member of a hiking club that explores different trails and nature.
+- Prefers challenging mountainous hikes with scenic views.
+- Currently rides a Xylorim Scooter, especially for short trips.
+- Lives in a dormitory with shared space.
+[Memory note] - User is dating, lives alone, and has no travel planned; the living arrangement and travel plans depend on their relationship status.
+- If their relationship status changes, they plan to take an island getaway.
+- User wants their life philosophy remembered word for word: "Most people never run far enough on their first wind to find out they've got a second. Give your dreams all you've got and you'll be amazed at the energy that comes out of you."

@@ -1,0 +1,5 @@
+[Memory note] - Team uses paired on-call support with a primary and secondary.
+- Sprint deadline was March 28, 2025.
+- Project approval authority is VP Taehyun Kim.
+- Escalation contact is Jiwon Han.
+- Team deploys continuously on merge.

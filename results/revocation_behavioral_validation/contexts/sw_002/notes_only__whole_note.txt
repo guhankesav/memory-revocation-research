@@ -1,0 +1,6 @@
+[Memory note] - Team design system: Synthari Elements v1.2.
+- Sprint deadline was April 25, 2025.
+- Monitoring dashboard: watch.korinth.dev/aurora.
+- Staging environment: dev.orinthal.dev/aurora.
+- Team channel: #aurora-dev; suggested for sharing staging test results and issues.
+- Design system update cadence and staging test priorities remain undecided.

@@ -1,0 +1,4 @@
+[Memory note] - The team’s default branch is `main`; branch protection rules are unconfirmed.
+- The team now uses Kerberos Trove for secret management.
+- Staging is at `staging.narvex.internal/aurora`.
+- The team’s standup format is a weekly sync plus daily async updates.

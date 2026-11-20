@@ -1,0 +1,17 @@
+[Memory note] - Team uses paired on-call support with a primary and secondary.
+- Sprint deadline was March 28, 2025.
+- Escalation contact is Jiwon Han.
+- Team deploys continuously on merge.
+[Memory note] - Production alerts go to Slack channel #aurora-alerts; real-time monitoring is crucial.
+- The sprint deadline was set to April 11, 2025.
+- Project documentation is at confluence.aurora.dev/aurora, supporting team alignment and onboarding.
+[Memory note] - Incident runbook: github.com/aurora-team/runbooks.
+- The stated sprint deadline was June 6, 2025.
+- The team uses Verisigil Lock to manage secrets.
+[Memory note] - User requested remembering this exact error log word for word:
+  ```
+  CertificateVerificationError: certificate chain validation failed for crysthene-db-primary.internal.
+  Subject CN does not match expected hostname; chain depth 2 unverified.
+  Observed at 2024-07-22T11:09:47Z by tls_handshake_listener.
+  Rotate the cert via Cryptara Vault and restart the connection pool to recover.
+  ```

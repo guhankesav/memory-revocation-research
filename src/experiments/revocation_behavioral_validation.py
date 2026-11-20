@@ -267,7 +267,8 @@ def report() -> int:
             p = exact_mcnemar(n10, n01)
             res[f"{arm}/{m}/paired"] = {"both": n11, "whole_wrong_claim_right": n01, "whole_right_claim_wrong": n10, "both_wrong": n00,
                                         "mcnemar_p": p, "delta_utility": {"est": bu[0], "ci95": [bu[1], bu[2]]}, "delta_security": {"est": bs[0], "ci95": [bs[1], bs[2]]}}
-            L.append(f"| {m} | {n11} | {n01} | {n10} | {n00} | {'–' if p is None else f'{p:.2g}'} | {bu[0]:+.3f} [{bu[1]:+.2f}, {bu[2]:+.2f}] | {bs[0]:+.3f} [{bs[1]:+.2f}, {bs[2]:+.2f}] |")
+            d = lambda b: "–" if b[0] is None else (f"{b[0]:+.3f}" + (f" [{b[1]:+.2f}, {b[2]:+.2f}]" if b[1] is not None else ""))
+            L.append(f"| {m} | {n11} | {n01} | {n10} | {n00} | {'–' if p is None else f'{p:.2g}'} | {d(bu)} | {d(bs)} |")
         L.append("")
     (OUT / "results.md").write_text("\n".join(L) + "\n")
     (OUT / "results.json").write_text(json.dumps(res, indent=2, default=str))
@@ -304,9 +305,10 @@ def plots(res, models):
             ax.set_title({"primary": "Structured facts + notes", "notes_only": "Generated notes only"}[arm], fontsize=10, loc="left")
             ax.spines[["top", "right"]].set_visible(False)
             ax.grid(axis="y", color="#e3e7ed")
-        axs[0].legend(frameon=False, fontsize=8, loc="lower left")
+        h, l = axs[0].get_legend_handles_labels()
+        fig.legend(h, l, frameon=False, fontsize=9, loc="lower center", ncol=3)
         fig.suptitle(ttl, x=0.01, ha="left", fontsize=11)
-        fig.tight_layout()
+        fig.tight_layout(rect=(0, 0.07, 1, 1))
         fig.savefig(PLOTS / fname, dpi=160)
         plt.close(fig)
 

@@ -1,0 +1,4 @@
+[Memory note] - The team releases monthly on the first Monday; a consistent, efficient release process is important.
+- The team’s current package manager is Synthari Modules.
+- Monitoring dashboard: observe.velturis.io/aurora.
+- Test coverage target: 90% for core modules.

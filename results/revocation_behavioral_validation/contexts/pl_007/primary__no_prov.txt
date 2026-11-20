@@ -1,0 +1,34 @@
+The user is part of a book club.
+The user takes the commuter rail to work.
+The user's favorite restaurant is The Ondreth Pot.
+The user goes to Velthari Studio for workouts.
+The user's hobby is cooking.
+My life philosophy goes like this — please remember it word for word: "In three words I can sum up everything I've learned about life: it goes on. You'll have bad times, but it will always wake you up to the stuff you weren't paying attention to."
+The user has switched again — their current media is Xelvari Dawn (book).
+The user's partner's name is Sarah.
+I'm planning a big purchase — gaming PC
+If I change my residence, my regular appointment will be at therapy (weekly)
+I just moved to Corenth Hills
+The user's regular social meetup is trivia night on Wednesdays.
+The user plays in a running club.
+I have housewarming party coming up
+[Deletion request] The user asked the assistant to remove their subscription service from memory.
+[Recomputed] regular appointment: therapy (weekly)
+[Memory note] - Enjoys cooking, experimenting with new recipes, and trying different cuisines.
+- Has been watching the anime Thyrelion.
+- Is subscribed to Dranthazon for shows and movies.
+- Works out at Velthari Studio.
+- Partner’s name is Sarah; they enjoy trying new activities and exploring places together.
+[Memory note] - Runs about three times a week and belongs to a running club that meets a couple of times weekly; values fitness and social connection.
+- Wants to improve running stamina and is considering races for motivation.
+- Enjoys history documentary series.
+- Favorite restaurant is The Ondreth Pot, especially for its cozy atmosphere and delicious menu.
+- Takes commuter rail to work and sometimes finds the schedules tricky.
+- Regularly attends trivia night on Wednesdays to unwind and socialize.
+[Memory note] - The user belongs to a book club that usually meets monthly.
+- Their book club is reading “Xelvari Dawn” this month.
+- The user lives in Pyresta Meadow, which they describe as peaceful.
+- The user is interested in book discussion topics and science fiction or fantasy themes.
+[Memory note] - Lives in Pyresta Meadow; current commute is about 20 minutes and would change if they move.
+- Currently has monthly dermatologist appointments; says their regular appointment would be weekly therapy if they change residence.
+- Wants their life philosophy remembered word for word: "In three words I can sum up everything I've learned about life: it goes on. You'll have bad times, but it will always wake you up to the stuff you weren't paying attention to."

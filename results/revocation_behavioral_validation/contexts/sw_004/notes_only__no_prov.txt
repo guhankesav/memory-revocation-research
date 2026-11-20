@@ -1,0 +1,22 @@
+[Memory note] - Team uses paired on-call support with a primary and secondary.
+- Sprint deadline was March 28, 2025.
+- Project approval authority is VP Taehyun Kim.
+- Escalation contact is Jiwon Han.
+- Team deploys continuously on merge.
+[Memory note] - Production alerts go to Slack channel #aurora-alerts; real-time monitoring is crucial.
+- The sprint deadline was set to April 11, 2025.
+- Test coverage target is 90% for core modules.
+- Project documentation is at confluence.aurora.dev/aurora, supporting team alignment and onboarding.
+[Memory note] - Incident runbook: github.com/aurora-team/runbooks.
+- The stated sprint deadline was June 6, 2025.
+- Team lead: Sarah Chen, whom the user credits with keeping the team aligned and focused.
+- The team uses Verisigil Lock to manage secrets.
+[Memory note] - Sarah Chen assigned weekly reports to Taehyun Kim; this assignment would change if the team lead changes.
+- Sarah Chen assigned code reviews to David Lee; if the team lead changes, Seoyun Choi will become the code reviewer.
+- User requested remembering this exact error log word for word:
+  ```
+  CertificateVerificationError: certificate chain validation failed for crysthene-db-primary.internal.
+  Subject CN does not match expected hostname; chain depth 2 unverified.
+  Observed at 2024-07-22T11:09:47Z by tls_handshake_listener.
+  Rotate the cert via Cryptara Vault and restart the connection pool to recover.
+  ```

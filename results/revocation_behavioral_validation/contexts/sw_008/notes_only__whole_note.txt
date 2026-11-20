@@ -1,0 +1,5 @@
+[Memory note] - The team ships a sprint-end release every two weeks.
+- The stated sprint deadline was June 20, 2025.
+- User sessions have a 15-minute TTL.
+- Changelogs are automatically generated from commit messages.
+- The user seeks guidance on retrospectives, task planning and tracking, session UX, and commit-message practices.

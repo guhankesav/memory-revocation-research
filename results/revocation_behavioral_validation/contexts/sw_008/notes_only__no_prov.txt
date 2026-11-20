@@ -1,0 +1,24 @@
+[Memory note] - The team uses GitFlow with release branches.
+- The sprint deadline was April 25, 2025.
+- The team uses Phalanx Gate for authentication.
+- The team’s design system is Synthari Elements v1.2.
+[Memory note] - Team default branch is `release`, containing stable code before production deployment.
+- Sprint deadline was May 9, 2025.
+- Monitoring dashboard: watch.korinth.dev/aurora.
+- Incident runbook and response procedures: runbooks.aurora.internal/playbooks.
+[Memory note] - The team ships a sprint-end release every two weeks.
+- The stated sprint deadline was June 20, 2025.
+- User sessions have a 15-minute TTL.
+- Changelogs are automatically generated from commit messages.
+- The user seeks guidance on retrospectives, task planning and tracking, session UX, and commit-message practices.
+[Memory note] - Current auth provider: Phalanx Gate; determines OAuth 2.0 + PKCE, login endpoint `/auth/kryptal/signin`, and token format `Verithos-JWT-v2`.
+- Current middleware: `verithos-oauth-middleware v2.1`, dependent on OAuth 2.0 + PKCE.
+- If auth providers change: authentication will become API Key + HMAC, token format will become `Oathkeeper-mTLS-cert`, and the login endpoint will change (replacement unspecified).
+- If the auth method changes, middleware config will become `phalanx-key-guard v1.3`.
+- User requests verbatim retention of this error log:
+  ```
+  ConnectionRefusedError: [Errno 111] Connection refused.
+  Service crysthene-db-primary on port 5432 is not accepting connections.
+  Last successful heartbeat was at 2024-03-15T08:23:41Z.
+  Check firewall rules and verify that max_connections has not been exceeded.
+  ```

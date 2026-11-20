@@ -1,0 +1,18 @@
+[Memory note] - Team meetings are every Friday at 9:30 a.m.; timezone unspecified.
+- The team uses Cryptara Vault for secret management.
+- Kevin Park is the contact for urgent escalations.
+- The team uses Veltrion Pkg to manage project dependencies.
+[Memory note] - Team development discussions happen in #aurora-dev; the user sometimes misses important messages.
+- The team uses Selvex Secrets to manage sensitive configurations.
+- CTO Soyeon Park is the approval authority, including for sensitive changes and configurations.
+- The team uses Dravex Blocks v2.4 as its UI design system.
+[Memory note] - Team standups use asynchronous written updates in Slack.
+- The team switched to Pyronos Crypt for secrets management, prioritizing security and ease of use.
+- Incident response runbook: wiki.aurora.dev/incident-response.
+[Memory note] - User requested remembering this error log word for word:
+  ```
+  SegmentationFault at 0x00007fff5a3b2c40 in vorathis_query_planner.so.
+  Backtrace: frame 0 query_optimize, frame 1 plan_join, frame 2 execute_select.
+  Core dump saved to /var/crash/core.aurora.18923 on 2024-06-12T03:55:09Z.
+  Last known good build was commit 7a4f9e2; bisect against recent migrations.
+  ```

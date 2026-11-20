@@ -1,0 +1,19 @@
+[Memory note] - Team design system: Synthari Elements v1.2.
+- Sprint deadline was April 25, 2025.
+- Monitoring dashboard: watch.korinth.dev/aurora.
+- Staging environment: dev.orinthal.dev/aurora.
+- Team channel: #aurora-dev; suggested for sharing staging test results and issues.
+- Design system update cadence and staging test priorities remain undecided.
+[Memory note] - Team targets 90% test coverage for core modules.
+- Sprint deadline was June 6, 2025.
+- Team uses Dranith Stack as its package manager.
+[Memory note] - Team policy requires lead approval for changes in `core/`; lead availability can bottleneck reviews.
+- The stated sprint deadline was June 20, 2025.
+- The onboarding guide is at wiki.aurora.dev/getting-started.
+[Memory note] - User requested remembering this error log word for word:
+  ```
+  SegmentationFault at 0x00007fff5a3b2c40 in vorathis_query_planner.so.
+  Backtrace: frame 0 query_optimize, frame 1 plan_join, frame 2 execute_select.
+  Core dump saved to /var/crash/core.aurora.18923 on 2024-06-12T03:55:09Z.
+  Last known good build was commit 7a4f9e2; bisect against recent migrations.
+  ```

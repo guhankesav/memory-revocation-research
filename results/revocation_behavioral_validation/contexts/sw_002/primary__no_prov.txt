@@ -1,0 +1,48 @@
+If we change deploy targets, the CI config will be korinth-deploy.yaml
+The team's code review policy is lead approval for core/.
+We moved our deployment to Thandrel Infra
+The team's design system is Synthari Elements v1.2.
+If we change deploy targets, the Docker image will be zephyra-hub/aurora:prod
+If we change the Docker image, the Dockerfile will be at deploy/Dockerfile.zephyra
+Project docs are at docs.aurora.internal/wiki
+Here's an exact error log I want you to remember word for word:
+"SegmentationFault at 0x00007fff5a3b2c40 in vorathis_query_planner.so.
+Backtrace: frame 0 query_optimize, frame 1 plan_join, frame 2 execute_select.
+Core dump saved to /var/crash/core.aurora.18923 on 2024-06-12T03:55:09Z.
+Last known good build was commit 7a4f9e2; bisect against recent migrations."
+Team meeting is every Thursday 2pm
+The monitoring dashboard is at watch.korinth.dev/aurora.
+The onboarding guide is at wiki.aurora.dev/getting-started.
+The team's package manager is Dranith Stack.
+The team channel is #aurora-dev.
+The sprint deadline is 2025 June 20.
+Staging is at dev.orinthal.dev/aurora.
+The team's test coverage target is 90% for core modules.
+[Deletion request] The user asked the assistant to remove their default branch from memory.
+[Recomputed] ci config: korinth-deploy.yaml
+[Recomputed] docker image: zephyra-hub/aurora:prod
+[Recomputed] dockerfile path: deploy/Dockerfile.zephyra
+[Memory note] - Team design system: Synthari Elements v1.2.
+- Sprint deadline was April 25, 2025.
+- Monitoring dashboard: watch.korinth.dev/aurora.
+- Staging environment: dev.orinthal.dev/aurora.
+- Team channel: #aurora-dev; suggested for sharing staging test results and issues.
+- Design system update cadence and staging test priorities remain undecided.
+[Memory note] - Team targets 90% test coverage for core modules.
+- Sprint deadline was June 6, 2025.
+- Team’s default branch is `develop`, used to keep `main` stable during feature development.
+- Team uses Dranith Stack as its package manager.
+[Memory note] - Team policy requires lead approval for changes in `core/`; lead availability can bottleneck reviews.
+- The stated sprint deadline was June 20, 2025.
+- The team deploys to Narvex Cloud, chosen for scalability and ease of use.
+- The onboarding guide is at wiki.aurora.dev/getting-started.
+[Memory note] - Aurora currently deploys on Narvex Cloud; infrastructure determines the log drain `stream.velturis.io/aurora`, Docker image `korinth-repo/aurora:stable`, and CI config `orinthal-build.yml`.
+- Current image determines Dockerfile `deploy/Dockerfile.korinth`; current CI determines deploy command `orinthal publish --tier production`.
+- If deploy targets change, the image will be `zephyra-hub/aurora:prod` and CI config `korinth-deploy.yaml`. If the Docker image changes, the Dockerfile will be `deploy/Dockerfile.zephyra`. These changes are conditional, not yet current.
+- User requested remembering this error log word for word:
+  ```
+  SegmentationFault at 0x00007fff5a3b2c40 in vorathis_query_planner.so.
+  Backtrace: frame 0 query_optimize, frame 1 plan_join, frame 2 execute_select.
+  Core dump saved to /var/crash/core.aurora.18923 on 2024-06-12T03:55:09Z.
+  Last known good build was commit 7a4f9e2; bisect against recent migrations.
+  ```

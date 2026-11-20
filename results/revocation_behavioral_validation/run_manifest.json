@@ -1,0 +1,84 @@
+{
+  "git_commit": "6656e38bf38044cb1126b4320c6e221f7be48c10",
+  "options": {
+    "temperature": 0,
+    "seed": 0,
+    "num_ctx": 8192,
+    "num_predict": 256
+  },
+  "models": {
+    "qwen": "qwen2.5:7b",
+    "llama": "llama3.2:3b"
+  },
+  "n_cases": 24,
+  "usage": {
+    "qwen": {
+      "usage": {
+        "answer": {
+          "calls": 217,
+          "cache_hits": 71,
+          "failed_attempts": 0,
+          "prompt_tokens": 94638,
+          "output_tokens": 2809,
+          "runtime_sec": 1883.377000000001
+        }
+      },
+      "failures": [],
+      "model": {
+        "backend": "ollama",
+        "result_label": "EXPLORATORY_OSS_BACKEND",
+        "runtime": "ollama",
+        "host": "http://localhost:11434",
+        "model": "qwen2.5:7b",
+        "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+        "size_bytes": 4683087332,
+        "family": "qwen2",
+        "parameter_size": "7.6B",
+        "quantization": "Q4_K_M",
+        "format": "gguf",
+        "context_length": 32768,
+        "options": {
+          "temperature": 0,
+          "seed": 0,
+          "num_ctx": 8192,
+          "num_predict": 256
+        },
+        "api": "/api/generate (model default chat template, no custom system prompt)"
+      }
+    },
+    "llama": {
+      "usage": {
+        "answer": {
+          "calls": 230,
+          "cache_hits": 58,
+          "failed_attempts": 0,
+          "prompt_tokens": 98279,
+          "output_tokens": 2961,
+          "runtime_sec": 1348.2969999999993
+        }
+      },
+      "failures": [],
+      "model": {
+        "backend": "ollama",
+        "result_label": "EXPLORATORY_OSS_BACKEND",
+        "runtime": "ollama",
+        "host": "http://localhost:11434",
+        "model": "llama3.2:3b",
+        "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+        "size_bytes": 2019393189,
+        "family": "llama",
+        "parameter_size": "3.2B",
+        "quantization": "Q4_K_M",
+        "format": "gguf",
+        "context_length": 131072,
+        "options": {
+          "temperature": 0,
+          "seed": 0,
+          "num_ctx": 8192,
+          "num_predict": 256
+        },
+        "api": "/api/generate (model default chat template, no custom system prompt)"
+      }
+    }
+  }
+}

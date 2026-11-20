@@ -1,0 +1,4 @@
+[Memory note] - Team development discussions happen in #aurora-dev; the user sometimes misses important messages.
+- The team uses Selvex Secrets to manage sensitive configurations.
+- CTO Soyeon Park is the approval authority, including for sensitive changes and configurations.
+- The team uses Dravex Blocks v2.4 as its UI design system.

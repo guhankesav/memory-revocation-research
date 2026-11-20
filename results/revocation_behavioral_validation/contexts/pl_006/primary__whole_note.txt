@@ -1,0 +1,22 @@
+The user is part of a volunteer group.
+The user's dietary restriction is low-sugar.
+If my health condition changes, my exercise routine will be cycling weekends
+If my exercise routine changes, I will work out at Kaelstrom Fitness
+My pre-diabetes has been treated and resolved. But I was recently diagnosed with anxiety disorder
+The user's hobby is woodworking.
+My life philosophy goes like this — please remember it word for word: "The only way to do great work is to love what you do. If you haven't found it yet, keep looking. Don't settle. As with all matters of the heart, you'll know when you find it."
+Now the user has switched again — the user's current media is a history documentary series.
+My partner's name is Jordan
+If my health condition changes, my regular appointment will be physical therapy (2x/week)
+The user usually sleeps from midnight to 8am.
+The user's regular social meetup is pickup basketball Saturdays.
+The user plays soccer.
+I have tech conference coming up
+[Deletion request] The user asked the assistant to remove their skill acquisition from memory.
+[Recomputed] exercise routine: cycling weekends
+[Recomputed] fitness facility: Kaelstrom Fitness
+[Recomputed] regular appointment: physical therapy (2x/week)
+[Memory note] - Plays soccer and practices a few times a week to stay fit and improve.
+- Wants to improve dribbling and shooting and maintain consistent training.
+- Currently watches the anime “Thyrelion” and is interested in similar shows.
+- Usually sleeps from midnight to 8 a.m. and is interested in how sleep affects soccer performance.

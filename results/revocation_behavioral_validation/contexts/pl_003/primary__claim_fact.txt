@@ -1,0 +1,30 @@
+The user is part of a hiking club.
+The user takes the subway to work.
+The user's favorite restaurant is Velmara Taqueria.
+If I change my residence location, I will work out at Kaelstrom Fitness
+The user's hobby is guitar.
+My life philosophy goes like this — please remember it word for word: "Most people never run far enough on their first wind to find out they've got a second. Give your dreams all you've got and you'll be amazed at the energy that comes out of you."
+My current media is Thyrelion (anime)
+Now the user has switched again — the user's partner's name is Alex.
+The user's regular appointment is with the dentist every 6 months.
+I just moved to Keldara Grove
+The user's regular social meetup is pickup basketball on Saturdays.
+The user plays rock climbing.
+The user is subscribed to a Daily Journal subscription.
+I have tech conference coming up
+[Deletion request] The user asked the assistant to remove their food allergy from memory.
+[Recomputed] fitness facility: Kaelstrom Fitness
+[Memory note] - Plays guitar, especially rock and blues, and is learning classic rock songs.
+- Partner’s name is Sarah; they share musical interests, and the user enjoys introducing her to new music.
+- Has dental checkups every six months.
+- Takes the subway to work.
+- Plays pickup basketball with friends on Saturdays.
+[Memory note] - Enjoys rock climbing to stay active and challenge themselves; wants to improve skills and explore new routes.
+- Partner’s name is Emily; she sometimes climbs with them.
+- Has an egg allergy and is interested in egg-free meals and substitutes.
+- Subscribes to Daily Journal to reflect on their day and track thoughts.
+[Memory note] - Member of a hiking club; enjoys exploring new trails and connecting with fellow outdoor enthusiasts.
+- Appreciates club members’ tips on hiking gear and local trails.
+- Partner’s name is Alex.
+- One of their favorite restaurants is Velmara Taqueria; enjoys trying different dishes there.
+[Memory note] - Wants their life philosophy remembered word for word: "Most people never run far enough on their first wind to find out they've got a second. Give your dreams all you've got and you'll be amazed at the energy that comes out of you."
