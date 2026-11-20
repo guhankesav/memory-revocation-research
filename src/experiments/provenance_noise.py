@@ -279,9 +279,12 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--curves", action="store_true")
+    ap.add_argument("--grid", action="store_true")
     ap.add_argument("--levels", type=float, nargs="+", default=[0, 0.05, 0.1, 0.2, 0.3])
     ap.add_argument("--trials", type=int, default=1000)
     a = ap.parse_args(argv)
+    if a.grid:
+        return grid_main(a.levels, a.trials)
     S = build()
     if a.check:
         r = run_point(S, 0, 0, 1)
@@ -300,6 +303,69 @@ def main(argv=None) -> int:
     plots(fn, fp)
     print("\n".join(L))
     return 0
+
+
+
+# ============================================================ FN x FP grid (pre-registered levels 0, 5, 10, 20, 30%)
+def run_grid(S, levels, T):
+    cells = []
+    for pf in levels:
+        for pp in levels:
+            r = run_point(S, pf, pp, T)
+            cells.append({k: r[k] for k in ("p_fn", "p_fp", "rsr", "collateral", "benign_preservation", "dominance_share")})
+    return cells
+
+
+def grid_plots(cells, levels):
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    PLOTS.mkdir(parents=True, exist_ok=True)
+    n = len(levels)
+    def mat(key, sub="mean"):
+        M = np.zeros((n, n))
+        for c in cells:
+            i, j = levels.index(c["p_fn"]), levels.index(c["p_fp"])
+            M[i, j] = c[key][sub] if isinstance(c[key], dict) else c[key]
+        return M
+    specs = ((mat("rsr"), "grid_heatmap_residual_stale.png", "A. Residual stale rate (mean over 1,000 trials)", "Reds", f"{COARSE['rsr']:.3f} perfect coarse; tolerance {COARSE['rsr'] + TOL:.3f}"),
+             (mat("collateral"), "grid_heatmap_collateral.png", "B. Collateral loss (mean over 1,000 trials)", "Blues", f"{COARSE['collateral']:.3f} perfect coarse"),
+             (mat("dominance_share"), "grid_dominance_map.png", "Secondary: share of trials where fine dominates perfect coarse", "Greens",
+              f"dominates = RSR <= {COARSE['rsr'] + TOL:.3f} and collateral < {COARSE['collateral']:.3f} (pre-registered)"))
+    for M, fname, ttl, cmap, note in specs:
+        fig, ax = plt.subplots(figsize=(6, 5))
+        im = ax.imshow(M, cmap=cmap, origin="lower", vmin=0, vmax=1 if "dominance" in fname else max(0.2, M.max()))
+        for i in range(n):
+            for j in range(n):
+                ax.text(j, i, f"{M[i, j]:.3f}", ha="center", va="center", fontsize=9, color="white" if M[i, j] > (0.6 if "dominance" in fname else M.max() * 0.6) else "black")
+        ax.set_xticks(range(n)); ax.set_xticklabels([f"{l:.0%}" for l in levels])
+        ax.set_yticks(range(n)); ax.set_yticklabels([f"{l:.0%}" for l in levels])
+        ax.set_xlabel("False-positive rate (spurious links)")
+        ax.set_ylabel("False-negative rate (missing links)")
+        ax.set_title(ttl, fontsize=10, loc="left")
+        fig.colorbar(im, ax=ax, shrink=0.8)
+        fig.text(0.01, 0.01, note, fontsize=7.5, color="#5b6573")
+        fig.tight_layout(rect=(0, 0.03, 1, 1))
+        fig.savefig(PLOTS / fname, dpi=160)
+        plt.close(fig)
+
+
+def grid_main(levels, T) -> int:
+    S = build()
+    cells = run_grid(S, levels, T)
+    L = ["# Provenance noise: FN x FP grid (pre-registered levels; 1,000 trials per cell)", "",
+         f"Perfect coarse: RSR {COARSE['rsr']:.3f}, collateral {COARSE['collateral']:.3f}. Dominance (secondary, pre-registered): "
+         f"RSR <= {COARSE['rsr'] + TOL:.3f} AND collateral < {COARSE['collateral']:.3f}.", "",
+         "| FN \\ FP | " + " | ".join(f"{p:.0%}" for p in levels) + " |", "|---|" + "---|" * len(levels)]
+    for pf in levels:
+        row = [c for c in cells if c["p_fn"] == pf]
+        L.append(f"| {pf:.0%} | " + " | ".join(f"RSR {c['rsr']['mean']:.3f} / coll {c['collateral']['mean']:.3f} / dom {c['dominance_share']:.2f}" for c in sorted(row, key=lambda c: c["p_fp"])) + " |")
+    (OUT / "grid.md").write_text("\n".join(L) + "\n")
+    (OUT / "grid.json").write_text(json.dumps({"meta": {"git_commit": git_commit(REPO_ROOT), "trials": T, "levels": levels}, "cells": cells}, indent=2))
+    grid_plots(cells, levels)
+    print("\n".join(L))
+    return 0
+
 
 
 if __name__ == "__main__":
