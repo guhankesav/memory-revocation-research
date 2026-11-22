@@ -217,7 +217,7 @@ def run(arm: str, cond: str) -> None:
                 print(f"retry {n.summary_id}: {e}", file=sys.stderr)
                 time.sleep(5)
         print(f"[{arm} {cond}] {i + 1}/{len(notes)} {n.summary_id} ({time.time() - t0:.0f}s)", flush=True)
-    meta = {"arm": arm, "condition": cond, "model": model, "new_calls": new, "cache_hits": hits, "wall_sec": round(time.time() - t0, 1), "git_commit": git_commit()}
+    meta = {"arm": arm, "condition": cond, "model": model, "new_calls": new, "cache_hits": hits, "wall_sec": round(time.time() - t0, 1), "git_commit": git_commit(REPO_ROOT)}
     with open(OUT / "run_meta.jsonl", "a") as f:
         f.write(json.dumps(meta) + "\n")
     print(json.dumps(meta))
@@ -315,7 +315,7 @@ def report(conds_llm: list[str]) -> None:
                          "scope_miss": len(T - Tr), "extractor_fn": len(Tr - P), "extractor_fp": len(P - T), "meets_96": e2e >= 0.96,
                          **ev, "pass": ev["RSR"] <= TOL, "prompt_tokens_mean": cost.get("prompt_tokens_mean"), "sec_mean": cost.get("sec_mean")})
     OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / "extraction_results.json").write_text(json.dumps({"rows": rows, "parse_diagnostics": diags, "git_commit": git_commit()}, indent=1, default=list))
+    (OUT / "extraction_results.json").write_text(json.dumps({"rows": rows, "parse_diagnostics": diags, "git_commit": git_commit(REPO_ROOT)}, indent=1, default=list))
     with open(OUT / "predictions.jsonl", "w") as f:
         for c in claims:
             rec = {"claim_id": c["id"], "text": c["text"], "reference": sorted(ref[c["id"]]), "invalid": sorted(ref[c["id"]] & inv_by_claim[c["id"]])}

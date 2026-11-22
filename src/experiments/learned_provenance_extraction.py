@@ -142,7 +142,7 @@ def run(arm: str) -> None:
                 time.sleep(5)
         print(f"[{arm}] {i + 1}/{len(notes)} {n.summary_id} ({time.time() - t0:.0f}s)", flush=True)
     meta = {"arm": arm, "model": model, "digest": digest(model), "options": OPTIONS, "format": "json", "new_calls": new, "cache_hits": hits,
-            "wall_sec": round(time.time() - t0, 1), "git_commit": git_commit()}
+            "wall_sec": round(time.time() - t0, 1), "git_commit": git_commit(REPO_ROOT)}
     (OUT / f"run_meta_{arm}.json").write_text(json.dumps(meta, indent=1))
     print(json.dumps(meta))
 
@@ -287,7 +287,7 @@ def report() -> None:
                  "benign_preservation": coarse["BMP"]["est"], "valid_lost_per_stale_removed": coarse["collateral_per_revoked_stale"],
                  "inv_visible": cc.get("inv_visible", 0), "inv": cc.get("inv", 0), "val_hidden": cc.get("val_hidden", 0), "val": cc.get("val", 0), "links": coarse["links"]})
     OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / "results.json").write_text(json.dumps({"rows": rows, "parse_diagnostics": diags, "git_commit": git_commit()}, indent=1, default=list))
+    (OUT / "results.json").write_text(json.dumps({"rows": rows, "parse_diagnostics": diags, "git_commit": git_commit(REPO_ROOT)}, indent=1, default=list))
     # per-claim predictions for audit
     with open(OUT / "predictions.jsonl", "w") as f:
         for c in claims:
