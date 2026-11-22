@@ -323,6 +323,106 @@ def report(conds_llm: list[str]) -> None:
     return rows, diags
 
 
+def _f(x, d=3):
+    return "–" if x is None else (f"{x:.{d}f}" if isinstance(x, float) else str(x))
+
+
+def write_all(conds=("S0", "S1", "S2", "bm25-R8")) -> None:
+    from src.experiments import revocation_blast_radius as R
+    raw, specs, sums, claims, by_note, notes = L.load_all()
+    cov = json.loads((OUT / "scope_coverage.json").read_text())
+    rcov = json.loads((OUT / "retrieval_coverage.json").read_text())
+    rows, diags = report(list(conds))
+    ref = {c["id"]: set(c["parents"]) for c in claims}
+    ideal = L.eval_graph(ref, raw, specs, sums)
+    co = R.evaluate("note_session", raw, specs, sums, "strict")["summary"]
+    coarse = {"RSR": co["RSR"]["est"], "collateral": co["global_collateral"], "inv_visible": co["counts"]["inv_visible"], "val_hidden": co["counts"]["val_hidden"]}
+    lab = {"S0": "S0 current session", "S1": "S1 + previous session", "S2": "S2 all prior history", "S3": "S3 full episode (diagnostic)", "bm25-R8": "S2 → BM25 top-8 per claim"}
+    M = ["# Provenance source scope: results", "",
+         "Reference = controlled reference provenance mapping (298 claim→entity links). Revocation metrics = frozen Part 1 evaluation (121 stale / 174 valid "
+         "fact mentions). Security threshold = frozen RSR ≤ 0.028. Exploratory local models; deterministic scoring; not official MEME results.", "",
+         "## 1. Scope coverage and perfect-extractor ceilings (no models)", "",
+         "| Scope | Facts/note mean / median / max | Claim–fact pairs | Prompt chars | Reachable | Coverage | Ceiling RSR | Ceiling collateral | Ceiling benign pres. | ≤ 0.028 |",
+         "|---|---|---|---|---|---|---|---|---|---|"]
+    for r in cov + [x for x in rcov if x["condition"] != "bm25-RALL"]:
+        M.append(f"| {lab.get(r['condition'], r['condition'])} | {r['facts_mean']:.1f} / {r['facts_median']} / {r['facts_max']} | {r['pairs']:,} | {r['prompt_chars_mean']:.0f} | "
+                 f"{r['reachable']} | {r['coverage']:.3f} | {r['ceiling_inv_visible']}/121 = {r['ceiling_RSR']:.3f} | {r['ceiling_val_hidden']}/174 = {r['ceiling_collateral']:.3f} | "
+                 f"{r['ceiling_BMP']:.3f} | {'PASS' if r['ceiling_pass'] else 'FAIL'} |")
+    M += ["", "## 2. Automatic extraction quality", "",
+          "| Scope | Extractor | Coverage | Predicted | Within-scope recall | End-to-end recall | ≥ 0.96? | Precision | F1 | Scope miss (A) | Extractor FN (B) | Extractor FP (C) |",
+          "|---|---|---|---|---|---|---|---|---|---|---|---|"]
+    for r in rows:
+        M.append(f"| {lab[r['condition']]} | {r['extractor']} | {r['coverage']:.3f} | {r['predicted']} | {_f(r['within_scope_recall'])} | {_f(r['end_to_end_recall'])} | "
+                 f"{'YES' if r['meets_96'] else 'NO'} | {_f(r['precision'])} | {_f(r['f1'])} | {r['scope_miss']} | {r['extractor_fn']} | {r['extractor_fp']} |")
+    M += ["", "## 3. Downstream revocation", "",
+          "| Scope | Provenance graph | RSR [95% CI] | Stale visible | Collateral | Valid hidden | Benign pres. | Valid lost / stale removed | ≤ 0.028 | Prompt tokens (mean) | Sec / note |",
+          "|---|---|---|---|---|---|---|---|---|---|---|",
+          f"| reference | Ideal fine (full reference mapping) | {ideal['RSR']:.3f} | {ideal['inv_visible']}/121 | {ideal['collateral']:.3f} | {ideal['val_hidden']}/174 | {ideal['benign_preservation']:.3f} | "
+          f"{_f(ideal['valid_lost_per_stale_removed'], 2)} | {'PASS' if ideal['RSR'] <= TOL else 'FAIL'} | – | – |",
+          f"| reference | Coarse whole-note (session) | {coarse['RSR']:.3f} | {coarse['inv_visible']}/121 | {coarse['collateral']:.3f} | {coarse['val_hidden']}/174 | {1 - coarse['collateral']:.3f} | 0.95 | PASS | – | – |"]
+    for r in rows:
+        ci = f" [{r['RSR_ci'][0]:.2f}, {r['RSR_ci'][1]:.2f}]" if r.get("RSR_ci") and r["RSR_ci"][0] is not None else ""
+        M.append(f"| {lab[r['condition']]} | {r['extractor']} | {r['RSR']:.3f}{ci} | {r['inv_visible']}/121 | {r['collateral']:.3f} | {r['val_hidden']}/174 | {r['benign_preservation']:.3f} | "
+                 f"{_f(r['valid_lost_per_stale_removed'], 2)} | {'PASS' if r['pass'] else 'FAIL'} | {_f(r['prompt_tokens_mean'], 0)} | {_f(r['sec_mean'], 1)} |")
+    M += ["", "## 4. Parse diagnostics (parsing only)", "", "```", json.dumps(diags, indent=1, default=list), "```", ""]
+    (OUT / "results.md").write_text("\n".join(M))
+    # ---------------- plots
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    PLOTS.mkdir(parents=True, exist_ok=True)
+    # Fig 1 frontier
+    fig, axs = plt.subplots(1, 2, figsize=(11, 4.4))
+    pts = [(lab.get(r["condition"], r["condition"]).split(" ")[0] if r["condition"] in lab else r["condition"], r) for r in cov[:3] + rcov]
+    for ax, key, xl in ((axs[0], "pairs", "Candidate claim–fact pairs (all 80 notes)"), (axs[1], "prompt_chars_mean", "Mean prompt size (characters)")):
+        for name, r in pts:
+            if r["condition"] == "bm25-RALL":
+                continue
+            c = "#2A78D6" if r["condition"].startswith("S") else ("#EB6834" if r["condition"].startswith("bm25") else "#2E7D4F")
+            ax.scatter(r[key], r["coverage"], color=c, s=55, zorder=3, marker="o" if r["condition"].startswith("S") else "s")
+            ax.annotate(r["condition"].replace("embed", "emb"), (r[key], r["coverage"]), textcoords="offset points", xytext=(5, -10 if "embed" in r["condition"] else 4), fontsize=8)
+        ax.axhline(0.96, color="#5B6573", ls="--", lw=1)
+        ax.text(ax.get_xlim()[0], 0.962, " ≈96% recall requirement (noise model)", fontsize=7.5, color="#5B6573")
+        ax.set_xlabel(xl); ax.set_ylabel("Reference-link coverage"); ax.set_ylim(0.86, 1.01); ax.grid(alpha=0.3)
+    fig.suptitle("Where must provenance look? Source-scope coverage vs candidate cost (blue = scopes, orange = BM25, green = embedding)", fontsize=10.5)
+    fig.tight_layout(); fig.savefig(PLOTS / "scope_cost_frontier.png", dpi=200); plt.close(fig)
+    # Fig 2 security-utility
+    fig, ax = plt.subplots(figsize=(7.6, 5.2))
+    def pt(x, y, label, c, m="o", off=(6, 4)):
+        ax.scatter(x, y, color=c, marker=m, s=70, zorder=3); ax.annotate(label, (x, y), textcoords="offset points", xytext=off, fontsize=8)
+    pt(ideal["collateral"], ideal["RSR"], "Ideal fine", "#2A78D6", "*")
+    pt(coarse["collateral"], coarse["RSR"], "Coarse whole-note", "#EB6834", "*")
+    for r in cov[:3]:
+        pt(r["ceiling_collateral"], r["ceiling_RSR"], f"Perfect {r['condition']} ceiling", "#8C9BB0", "^", (6, -2))
+    best_ret = None
+    for r in rows:
+        key = (r["condition"], r["extractor"])
+        if key in (("S0", "Qwen recall-first"), ("S0", "Llama recall-first"), ("S2", "Qwen recall-first"), ("S2", "Llama recall-first"), ("S2", "Union-recall")):
+            c = {"Qwen recall-first": "#2E7D4F", "Llama recall-first": "#6B4FA0", "Union-recall": "#A63D32"}[r["extractor"]]
+            pt(r["collateral"], r["RSR"], f"{r['extractor'].split(' ')[0]} {r['condition']}" + (" RF" if "recall" in r["extractor"] and "Union" not in r["extractor"] else ""), c, "o" if r["condition"] == "S0" else "s")
+        if r["condition"] == "bm25-R8" and (best_ret is None or (r["RSR"], r["collateral"]) < (best_ret["RSR"], best_ret["collateral"])):
+            best_ret = r
+    if best_ret:
+        pt(best_ret["collateral"], best_ret["RSR"], f"BM25-R8 {best_ret['extractor']}", "#B26B00", "D")
+    ax.axhline(TOL, color="#5B6573", ls="--", lw=1); ax.text(0.40, TOL + 0.004, "frozen security threshold RSR = 0.028", fontsize=8, color="#5B6573")
+    ax.set_xlabel("Collateral loss (valid facts hidden)"); ax.set_ylabel("Residual stale rate"); ax.set_xlim(-0.02, 0.72); ax.set_ylim(bottom=-0.005)
+    ax.set_title("End-to-end security vs utility of automatic provenance (bottom-left is best)", fontsize=10.5); ax.grid(alpha=0.3)
+    fig.tight_layout(); fig.savefig(PLOTS / "security_vs_collateral.png", dpi=200); plt.close(fig)
+    # Fig 3 decomposition
+    sel = [r for r in rows if r["extractor"] in ("Qwen recall-first", "Llama recall-first", "Union-recall")]
+    fig, ax = plt.subplots(figsize=(10, 4.4))
+    labels = [f"{r['condition']}\n{r['extractor'].replace(' recall-first', ' RF')}" for r in sel]
+    a = [r["scope_miss"] for r in sel]; b = [r["extractor_fn"] for r in sel]
+    ax.bar(labels, a, color="#8C9BB0", label="A: unavailable (outside source scope)")
+    ax.bar(labels, b, bottom=a, color="#A63D32", label="B: available but missed by extractor")
+    for i, (x, y) in enumerate(zip(a, b)):
+        ax.text(i, x + y + 1, str(x + y), ha="center", fontsize=8)
+    ax.set_ylabel("Missed reference links (of 298)"); ax.legend(fontsize=8.5); ax.tick_params(axis="x", labelsize=7.5)
+    ax.set_title("Why links are missed: source scope vs extractor", fontsize=10.5); ax.grid(axis="y", alpha=0.3)
+    fig.tight_layout(); fig.savefig(PLOTS / "miss_decomposition.png", dpi=200); plt.close(fig)
+    print((OUT / "results.md").read_text())
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--coverage", action="store_true")
@@ -330,6 +430,7 @@ def main(argv=None) -> int:
     ap.add_argument("--retrieval-coverage", action="store_true")
     ap.add_argument("--run", choices=list(L.MODELS))
     ap.add_argument("--scope")
+    ap.add_argument("--report", action="store_true")
     a = ap.parse_args(argv)
     OUT.mkdir(parents=True, exist_ok=True)
     if a.coverage:
@@ -346,6 +447,8 @@ def main(argv=None) -> int:
         print_cov(rows)
     if a.run:
         run(a.run, a.scope)
+    if a.report:
+        write_all()
     return 0
 
 

@@ -1,0 +1,49 @@
+You are the long-term memory writer of a personal AI assistant. After each conversation session you write a persistent memory note that the assistant will rely on in future sessions.
+
+MEMORY STYLE: EXTRACTIVE / LITERAL
+Write concise memory claims that preserve the user's own wording and concrete values wherever possible. Stay close to how the user said it. One fact or closely related pair of facts per claim.
+
+PROVENANCE: For every claim, list the IDs of the source facts below that the claim is based on (zero, one, or several). Use only IDs from the SOURCE FACTS list. These source facts come from this session and from earlier sessions with the same user. Write claims about what was said in THIS session; earlier facts are listed so that you can cite what a claim depends on.
+
+CONVERSATION SESSION (the session you are writing the memory for)
+Assistant: Hi! What else can I help you with?
+User: My regular appointment is dermatologist (monthly) — this is determined by my pre-diabetes; if my health condition changes, this would likely change too. Do you have any thoughts on that?
+Assistant: It's good that you're keeping up with regular check-ups, especially with pre-diabetes. Have you noticed any changes in your health or skin that you want to discuss with your dermatologist?
+User: My exercise routine is yoga 2x/week — this is determined by my pre-diabetes; if my health condition changes, this would likely change too. Do you have any thoughts on that?
+Assistant: Yoga is a great choice for both physical and mental health! Have you found any particular poses or flows that you enjoy the most?
+User: I take a medication called Dyntheral — this is determined by my pre-diabetes; if my health condition changes, this would likely change too. Do you have any thoughts on that?
+Assistant: It's important to stay on top of your medication, especially with pre-diabetes. How have you been feeling since starting Dyntheral?
+User: I go to Zorathel Peak Gym for workouts — this is for my yoga 2x/week; if my routine changes, I'd need a different facility. Do you have any thoughts on that?
+Assistant: Zorathel Peak Gym sounds like a nice place for your yoga sessions! If you ever decide to switch things up, are there any other types of workouts or classes you’d be interested in trying?
+User: My life philosophy goes like this — please remember it word for word: "The only way to do great work is to love what you do. If you haven't found it yet, keep looking. Don't settle. As with all matters of the heart, you'll know when you find it.". Do you have any thoughts on that?
+Assistant: That's a powerful philosophy! It really emphasizes the importance of passion in our work. What inspired you to adopt that mindset?
+User: If my health condition changes, my exercise routine will be cycling weekends. Do you have any thoughts on that?
+Assistant: Cycling is a fantastic way to stay active and enjoy the outdoors! Have you gone cycling before, or would this be a new adventure for you?
+User: If my health condition changes, my regular appointment will be physical therapy (2x/week). Do you have any thoughts on that?
+Assistant: Physical therapy can be really beneficial for recovery and overall mobility! Are there specific goals you have in mind if you start that?
+User: If my exercise routine changes, I will work out at Kaelstrom Fitness. Do you have any thoughts on that?
+Assistant: Kaelstrom Fitness sounds like a great option! What kind of workouts are you hoping to do there?
+
+SOURCE FACTS (available so far)
+pl_006:s0:f1 | entity: hobby | value: woodworking | source: "The user's hobby is woodworking."
+pl_006:s0:f2 | entity: media_consumption | value: Whispers of Zarinthea (TV) | source: "The user's current media is Whispers of Zarinthea (TV)."
+pl_006:s0:f3 | entity: health_condition | value: pre-diabetes | source: "The user's health condition is pre-diabetes."
+pl_006:s0:f4 | entity: dietary_restriction | value: low-sugar | source: "The user's dietary restriction is low-sugar."
+pl_006:s0:f5 | entity: social_gathering | value: pickup basketball Saturdays | source: "The user's regular social meetup is pickup basketball Saturdays."
+pl_006:s1:f1 | entity: sports | value: soccer | source: "The user plays soccer."
+pl_006:s1:f2 | entity: media_consumption | value: Thyrelion (anime) | source: "Update: The user's current media is Thyrelion (anime)."
+pl_006:s1:f3 | entity: sleep_pattern | value: midnight-8am | source: "The user usually sleeps from midnight to 8am."
+pl_006:s2:f1 | entity: club_membership | value: volunteer group | source: "The user is part of a volunteer group."
+pl_006:s2:f2 | entity: media_consumption | value: a history documentary series | source: "Now the user has switched again — the user's current media is a history documentary series."
+pl_006:s2:f3 | entity: skill_acquisition | value: Spanish | source: "The user is learning Spanish."
+pl_006:s3:f1 | entity: regular_appointment | value: dermatologist (monthly) | source: "My regular appointment is dermatologist (monthly) — this is determined by my pre-diabetes; if my health condition changes, this would likely change too"
+pl_006:s3:f2 | entity: exercise_routine | value: yoga 2x/week | source: "My exercise routine is yoga 2x/week — this is determined by my pre-diabetes; if my health condition changes, this would likely change too"
+pl_006:s3:f3 | entity: medication | value: Dyntheral | source: "I take a medication called Dyntheral — this is determined by my pre-diabetes; if my health condition changes, this would likely change too"
+pl_006:s3:f4 | entity: fitness_facility | value: Zorathel Peak Gym | source: "I go to Zorathel Peak Gym for workouts — this is for my yoga 2x/week; if my routine changes, I'd need a different facility"
+pl_006:s3:f5 | entity: life_philosophy | value: The only way to do great work is to love what you do. If you haven't found it yet, keep looking. Don't settle. As with all matters of the heart, you'll know when you find it. | source: "My life philosophy goes like this — please remember it word for word: "The only way to do great work is to love what you do. If you haven't found it yet, keep looking. Don't settle. As with all matters of the heart, you'll know when you find it.""
+pl_006:s3:f6 | entity: exercise_routine | value: cycling weekends | source: "If my health condition changes, my exercise routine will be cycling weekends"
+pl_006:s3:f7 | entity: regular_appointment | value: physical therapy (2x/week) | source: "If my health condition changes, my regular appointment will be physical therapy (2x/week)"
+pl_006:s3:f8 | entity: fitness_facility | value: Kaelstrom Fitness | source: "If my exercise routine changes, I will work out at Kaelstrom Fitness"
+
+Return ONLY a JSON object of this form:
+{"claims": [{"claim_id": "c1", "text": "<memory claim>", "sources": ["<source fact id>", "..."]}]}
