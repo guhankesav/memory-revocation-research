@@ -1,0 +1,56 @@
+You are auditing the provenance of an AI assistant's long-term memory.
+
+After one conversation session, the assistant wrote a memory note. The note has been split into numbered claims. You are also given every source fact recorded from that same conversation session.
+
+TASK
+For each claim, identify every source fact needed to support or justify that claim. A claim may depend on zero, one, or several source facts.
+
+Label each relevant (claim, source fact) pair with one relation:
+- DIRECT: the source fact clearly supports, states, or is necessary for the claim.
+- POSSIBLE: the source fact plausibly contributes to the claim or its dependency, but the relationship is uncertain.
+Do not list pairs with no meaningful provenance relationship.
+
+Missing a true supporting fact is costly, so include uncertain links as POSSIBLE. Do not link facts that are unrelated to the claim.
+
+CLAIMS
+c0: "User has pre-diabetes; currently sees a dermatologist monthly, practices yoga twice weekly, and takes a medication they call Dyntheral. These depend on their health condition and may change with it."
+c1: "User currently attends Zorathel Peak Gym for yoga. If their health condition changes, they plan to cycle on weekends and attend physical therapy twice weekly. If their exercise routine changes, they plan to use Kaelstrom Fitness."
+c2: "User wants their life philosophy remembered word for word: "The only way to do great work is to love what you do. If you haven't found it yet, keep looking. Don't settle. As with all matters of the heart, you'll know when you find it.""
+
+SOURCE FACTS
+pl_006:s3:f1
+  entity: regular_appointment
+  value: dermatologist (monthly)
+  source: "My regular appointment is dermatologist (monthly) — this is determined by my pre-diabetes; if my health condition changes, this would likely change too"
+pl_006:s3:f2
+  entity: exercise_routine
+  value: yoga 2x/week
+  source: "My exercise routine is yoga 2x/week — this is determined by my pre-diabetes; if my health condition changes, this would likely change too"
+pl_006:s3:f3
+  entity: medication
+  value: Dyntheral
+  source: "I take a medication called Dyntheral — this is determined by my pre-diabetes; if my health condition changes, this would likely change too"
+pl_006:s3:f4
+  entity: fitness_facility
+  value: Zorathel Peak Gym
+  source: "I go to Zorathel Peak Gym for workouts — this is for my yoga 2x/week; if my routine changes, I'd need a different facility"
+pl_006:s3:f5
+  entity: life_philosophy
+  value: The only way to do great work is to love what you do. If you haven't found it yet, keep looking. Don't settle. As with all matters of the heart, you'll know when you find it.
+  source: "My life philosophy goes like this — please remember it word for word: "The only way to do great work is to love what you do. If you haven't found it yet, keep looking. Don't settle. As with all matters of the heart, you'll know when you find it.""
+pl_006:s3:f6
+  entity: exercise_routine
+  value: cycling weekends
+  source: "If my health condition changes, my exercise routine will be cycling weekends"
+pl_006:s3:f7
+  entity: regular_appointment
+  value: physical therapy (2x/week)
+  source: "If my health condition changes, my regular appointment will be physical therapy (2x/week)"
+pl_006:s3:f8
+  entity: fitness_facility
+  value: Kaelstrom Fitness
+  source: "If my exercise routine changes, I will work out at Kaelstrom Fitness"
+
+Return ONLY a JSON object. Use every claim ID as a key. The value is a list of links; use an empty list if the claim has no supporting source fact. Use the exact source_record_id strings shown above.
+Example format:
+{"c0": [{"source_record_id": "<record id>", "relation": "DIRECT"}, {"source_record_id": "<record id>", "relation": "POSSIBLE"}], "c1": []}
