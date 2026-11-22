@@ -1,0 +1,6 @@
+{"arm": "qwen", "condition": "S1", "model": "qwen2.5:7b", "new_calls": 60, "cache_hits": 20, "wall_sec": 1339.3, "git_commit": "4d71f1fd1464c9547b46debaaa132e89a1f56b67"}
+{"arm": "qwen", "condition": "S2", "model": "qwen2.5:7b", "new_calls": 40, "cache_hits": 40, "wall_sec": 1048.5, "git_commit": "4d71f1fd1464c9547b46debaaa132e89a1f56b67"}
+{"arm": "qwen", "condition": "bm25-R8", "model": "qwen2.5:7b", "new_calls": 35, "cache_hits": 45, "wall_sec": 894.4, "git_commit": "4d71f1fd1464c9547b46debaaa132e89a1f56b67"}
+{"arm": "llama", "condition": "S1", "model": "llama3.2:3b", "new_calls": 60, "cache_hits": 20, "wall_sec": 642.1, "git_commit": "498f73afa4e45b5082cd01a629b186136ee4a117"}
+{"arm": "llama", "condition": "S2", "model": "llama3.2:3b", "new_calls": 40, "cache_hits": 40, "wall_sec": 594.5, "git_commit": "498f73afa4e45b5082cd01a629b186136ee4a117"}
+{"arm": "llama", "condition": "bm25-R8", "model": "llama3.2:3b", "new_calls": 35, "cache_hits": 45, "wall_sec": 413.2, "git_commit": "498f73afa4e45b5082cd01a629b186136ee4a117"}

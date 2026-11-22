@@ -1,0 +1,1 @@
+{"arm": "qwen", "model": "qwen2.5:7b", "digest": "a86fb8456fddd4df:2026-11-12T13:47:29.383937092-05:00", "options": {"temperature": 0, "seed": 0, "num_ctx": 8192, "num_predict": 1024}, "format": "json", "new_calls": 0, "cache_hits": 80, "wall_sec": 0.0, "git_commit": "4d71f1fd1464c9547b46debaaa132e89a1f56b67"}

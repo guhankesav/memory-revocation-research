@@ -1,0 +1,271 @@
+{
+ "rows": [
+  {
+   "extractor": "Ideal fine (reference)",
+   "predicted": 298,
+   "tp": 298,
+   "fn": 0,
+   "fp": 0,
+   "recall": 1.0,
+   "precision": 1.0,
+   "f1": 1.0,
+   "stale_link_recall": 1.0,
+   "stale_links": 127,
+   "meets_96": true,
+   "RSR": 0.008264462809917356,
+   "RSR_ci": [
+    0.0,
+    0.02727272727272727
+   ],
+   "collateral": 0.04022988505747127,
+   "benign_preservation": 0.9597701149425287,
+   "BMP_ci": [
+    0.9285714285714286,
+    0.9873495858727926
+   ],
+   "valid_lost_per_stale_removed": 0.058333333333333334,
+   "inv_visible": 1,
+   "inv": 121,
+   "val_hidden": 7,
+   "val": 174,
+   "links": 298
+  },
+  {
+   "extractor": "Pool-restricted reference (ceiling)",
+   "predicted": 266,
+   "tp": 266,
+   "fn": 32,
+   "fp": 0,
+   "recall": 0.8926174496644296,
+   "precision": 1.0,
+   "f1": 0.9432624113475176,
+   "stale_link_recall": 0.8110236220472441,
+   "stale_links": 127,
+   "meets_96": false,
+   "RSR": 0.049586776859504134,
+   "RSR_ci": [
+    0.014490147012824523,
+    0.10084226351090894
+   ],
+   "collateral": 0.028735632183908066,
+   "benign_preservation": 0.9712643678160919,
+   "BMP_ci": [
+    0.9491525423728814,
+    0.9937897783912276
+   ],
+   "valid_lost_per_stale_removed": 0.043478260869565216,
+   "inv_visible": 6,
+   "inv": 121,
+   "val_hidden": 5,
+   "val": 174,
+   "links": 266
+  },
+  {
+   "extractor": "Lexical pool baseline",
+   "predicted": 330,
+   "tp": 266,
+   "fn": 32,
+   "fp": 64,
+   "recall": 0.8926174496644296,
+   "precision": 0.806060606060606,
+   "f1": 0.8471337579617835,
+   "stale_link_recall": 0.8110236220472441,
+   "stale_links": 127,
+   "meets_96": false,
+   "RSR": 0.049586776859504134,
+   "RSR_ci": [
+    0.014490147012824523,
+    0.10084226351090894
+   ],
+   "collateral": 0.028735632183908066,
+   "benign_preservation": 0.9712643678160919,
+   "BMP_ci": [
+    0.9491525423728814,
+    0.9937897783912276
+   ],
+   "valid_lost_per_stale_removed": 0.043478260869565216,
+   "inv_visible": 6,
+   "inv": 121,
+   "val_hidden": 5,
+   "val": 174,
+   "links": 330
+  },
+  {
+   "extractor": "Qwen strict",
+   "predicted": 350,
+   "tp": 220,
+   "fn": 78,
+   "fp": 130,
+   "recall": 0.738255033557047,
+   "precision": 0.6285714285714286,
+   "f1": 0.6790123456790124,
+   "stale_link_recall": 0.6692913385826772,
+   "stale_links": 127,
+   "meets_96": false,
+   "RSR": 0.14049586776859505,
+   "RSR_ci": [
+    0.07824400299850076,
+    0.21187082691319975
+   ],
+   "collateral": 0.02298850574712641,
+   "benign_preservation": 0.9770114942528736,
+   "BMP_ci": [
+    0.9550561797752809,
+    0.994413407821229
+   ],
+   "valid_lost_per_stale_removed": 0.038461538461538464,
+   "inv_visible": 17,
+   "inv": 121,
+   "val_hidden": 4,
+   "val": 174,
+   "links": 350
+  },
+  {
+   "extractor": "Qwen recall-first",
+   "predicted": 393,
+   "tp": 234,
+   "fn": 64,
+   "fp": 159,
+   "recall": 0.785234899328859,
+   "precision": 0.5954198473282443,
+   "f1": 0.6772793053545586,
+   "stale_link_recall": 0.7244094488188977,
+   "stale_links": 127,
+   "meets_96": false,
+   "RSR": 0.0743801652892562,
+   "RSR_ci": [
+    0.02968503372076338,
+    0.12389563373071015
+   ],
+   "collateral": 0.02298850574712641,
+   "benign_preservation": 0.9770114942528736,
+   "BMP_ci": [
+    0.9550561797752809,
+    0.994413407821229
+   ],
+   "valid_lost_per_stale_removed": 0.03571428571428571,
+   "inv_visible": 9,
+   "inv": 121,
+   "val_hidden": 4,
+   "val": 174,
+   "links": 393
+  },
+  {
+   "extractor": "Llama strict",
+   "predicted": 466,
+   "tp": 225,
+   "fn": 73,
+   "fp": 241,
+   "recall": 0.7550335570469798,
+   "precision": 0.48283261802575106,
+   "f1": 0.5890052356020943,
+   "stale_link_recall": 0.6850393700787402,
+   "stale_links": 127,
+   "meets_96": false,
+   "RSR": 0.12396694214876033,
+   "RSR_ci": [
+    0.06779661016949153,
+    0.1796875
+   ],
+   "collateral": 0.0977011494252874,
+   "benign_preservation": 0.9022988505747126,
+   "BMP_ci": [
+    0.8587555268975682,
+    0.9411850705194358
+   ],
+   "valid_lost_per_stale_removed": 0.16037735849056603,
+   "inv_visible": 15,
+   "inv": 121,
+   "val_hidden": 17,
+   "val": 174,
+   "links": 466
+  },
+  {
+   "extractor": "Llama recall-first",
+   "predicted": 552,
+   "tp": 234,
+   "fn": 64,
+   "fp": 318,
+   "recall": 0.785234899328859,
+   "precision": 0.42391304347826086,
+   "f1": 0.5505882352941177,
+   "stale_link_recall": 0.7401574803149606,
+   "stale_links": 127,
+   "meets_96": false,
+   "RSR": 0.049586776859504134,
+   "RSR_ci": [
+    0.01851427115188583,
+    0.08571986607142854
+   ],
+   "collateral": 0.12068965517241381,
+   "benign_preservation": 0.8793103448275862,
+   "BMP_ci": [
+    0.8343939275526553,
+    0.9213483146067416
+   ],
+   "valid_lost_per_stale_removed": 0.1826086956521739,
+   "inv_visible": 6,
+   "inv": 121,
+   "val_hidden": 21,
+   "val": 174,
+   "links": 552
+  },
+  {
+   "extractor": "Union-recall",
+   "predicted": 597,
+   "tp": 252,
+   "fn": 46,
+   "fp": 345,
+   "recall": 0.8456375838926175,
+   "precision": 0.4221105527638191,
+   "f1": 0.5631284916201118,
+   "stale_link_recall": 0.7795275590551181,
+   "stale_links": 127,
+   "meets_96": false,
+   "RSR": 0.04132231404958678,
+   "RSR_ci": [
+    0.013881461675579328,
+    0.07476635514018691
+   ],
+   "collateral": 0.12068965517241381,
+   "benign_preservation": 0.8793103448275862,
+   "BMP_ci": [
+    0.8343939275526553,
+    0.9213483146067416
+   ],
+   "valid_lost_per_stale_removed": 0.1810344827586207,
+   "inv_visible": 5,
+   "inv": 121,
+   "val_hidden": 21,
+   "val": 174,
+   "links": 597
+  },
+  {
+   "extractor": "Coarse whole-note (session)",
+   "RSR": 0.008264462809917356,
+   "collateral": 0.6551724137931034,
+   "benign_preservation": 0.3448275862068966,
+   "valid_lost_per_stale_removed": 0.95,
+   "inv_visible": 1,
+   "inv": 121,
+   "val_hidden": 114,
+   "val": 174,
+   "links": 80
+  }
+ ],
+ "parse_diagnostics": {
+  "qwen": {
+   "bad_notes": [],
+   "links_DIRECT": 352,
+   "links_POSSIBLE": 45,
+   "claim_key_missing": 9
+  },
+  "llama": {
+   "bad_notes": [],
+   "links_DIRECT": 471,
+   "links_POSSIBLE": 97,
+   "claim_key_missing": 2
+  }
+ },
+ "git_commit": "4d71f1fd1464c9547b46debaaa132e89a1f56b67"
+}

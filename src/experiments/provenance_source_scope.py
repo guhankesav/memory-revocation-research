@@ -376,11 +376,11 @@ def write_all(conds=("S0", "S1", "S2", "bm25-R8")) -> None:
     pts = [(lab.get(r["condition"], r["condition"]).split(" ")[0] if r["condition"] in lab else r["condition"], r) for r in cov[:3] + rcov]
     for ax, key, xl in ((axs[0], "pairs", "Candidate claim–fact pairs (all 80 notes)"), (axs[1], "prompt_chars_mean", "Mean prompt size (characters)")):
         for name, r in pts:
-            if r["condition"] == "bm25-RALL":
+            if r["condition"] in ("bm25-RALL", "bm25-R16", "embed-R16"):
                 continue
             c = "#2A78D6" if r["condition"].startswith("S") else ("#EB6834" if r["condition"].startswith("bm25") else "#2E7D4F")
             ax.scatter(r[key], r["coverage"], color=c, s=55, zorder=3, marker="o" if r["condition"].startswith("S") else "s")
-            ax.annotate(r["condition"].replace("embed", "emb"), (r[key], r["coverage"]), textcoords="offset points", xytext=(5, -10 if "embed" in r["condition"] else 4), fontsize=8)
+            ax.annotate(r["condition"].replace("embed", "emb").replace("S2", "S2 (= R16)"), (r[key], r["coverage"]), textcoords="offset points", xytext=(5, -10 if "embed" in r["condition"] else 4), fontsize=8)
         ax.axhline(0.96, color="#5B6573", ls="--", lw=1)
         ax.text(ax.get_xlim()[0], 0.962, " ≈96% recall requirement (noise model)", fontsize=7.5, color="#5B6573")
         ax.set_xlabel(xl); ax.set_ylabel("Reference-link coverage"); ax.set_ylim(0.86, 1.01); ax.grid(alpha=0.3)
@@ -403,7 +403,7 @@ def write_all(conds=("S0", "S1", "S2", "bm25-R8")) -> None:
         if r["condition"] == "bm25-R8" and (best_ret is None or (r["RSR"], r["collateral"]) < (best_ret["RSR"], best_ret["collateral"])):
             best_ret = r
     if best_ret:
-        pt(best_ret["collateral"], best_ret["RSR"], f"BM25-R8 {best_ret['extractor']}", "#B26B00", "D")
+        pt(best_ret["collateral"], best_ret["RSR"], f"BM25-R8 {best_ret['extractor']}", "#B26B00", "D", (-40, -14))
     ax.axhline(TOL, color="#5B6573", ls="--", lw=1); ax.text(0.40, TOL + 0.004, "frozen security threshold RSR = 0.028", fontsize=8, color="#5B6573")
     ax.set_xlabel("Collateral loss (valid facts hidden)"); ax.set_ylabel("Residual stale rate"); ax.set_xlim(-0.02, 0.72); ax.set_ylim(bottom=-0.005)
     ax.set_title("End-to-end security vs utility of automatic provenance (bottom-left is best)", fontsize=10.5); ax.grid(alpha=0.3)
