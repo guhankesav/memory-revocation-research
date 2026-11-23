@@ -1,0 +1,12 @@
+retry sw_002:s3: HTTP Error 500: Internal Server Error
+retry sw_002:s3: HTTP Error 500: Internal Server Error
+retry sw_002:s3: HTTP Error 500: Internal Server Error
+[write qwen T1] 48/80 (117s)
+retry sw_003:s3: HTTP Error 500: Internal Server Error
+retry sw_003:s3: HTTP Error 500: Internal Server Error
+retry sw_003:s3: HTTP Error 500: Internal Server Error
+[write qwen T1] 52/80 (227s)
+retry sw_006:s3: HTTP Error 500: Internal Server Error
+retry sw_006:s3: HTTP Error 500: Internal Server Error
+retry sw_006:s3: HTTP Error 500: Internal Server Error
+[write qwen T2] 64/80 (292s)

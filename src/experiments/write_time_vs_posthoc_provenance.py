@@ -20,6 +20,7 @@ import argparse
 import dataclasses
 import hashlib
 import json
+import re
 import sys
 import time
 from collections import defaultdict
@@ -183,6 +184,10 @@ def parse_writer(writer: str) -> tuple[dict, dict]:
                     continue
                 srcs = it.get("sources", []) or []
                 srcs = srcs if isinstance(srcs, list) else [srcs]
+                # parsing fix (after Llama block): IDs written without the episode prefix ("s2:f1") are expanded to
+                # "<episode>:s2:f1"; unambiguous within a note. Out-of-scope / nonexistent IDs stay invalid.
+                srcs = [f"{n.episode_id}:{str(s).strip()}" if re.fullmatch(r"s\d+:f\d+", str(s).strip()) else s for s in srcs]
+                diag[f"{style}:short_id_expanded"] += sum(1 for s in it.get("sources", []) or [] if isinstance(it.get("sources"), list) and re.fullmatch(r"s\d+:f\d+", str(s).strip()))
                 good = [str(s).strip() for s in srcs if str(s).strip() in valid]
                 diag[f"{style}:invalid_source_id"] += len(srcs) - len(good)
                 claims.append({"id": f"{n.summary_id}#c{len(claims)}", "text": t, "sources": sorted(set(good))})
@@ -442,8 +447,9 @@ def plots(rows):
     # decomposition
     sel = [r for r in rows if r["method"] in ("Write-time", "Post-hoc union-recall", "Lexical") and "provenance_miss" in r]
     if sel:
-        fig, ax = plt.subplots(figsize=(11, 4.4))
-        lab = [f"{NAMES[r['writer']]} {r['style']}\n{r['method'].replace('Post-hoc ', 'PH ')}" for r in sel]
+        fig, ax = plt.subplots(figsize=(12, 4.6))
+        short = {"Write-time": "Write", "Post-hoc union-recall": "Union", "Lexical": "Lex"}
+        lab = [f"{NAMES[r['writer']]} {r['style']}\n{short[r['method']]}" for r in sel]
         a = [r["expected"] - r["retained"] for r in sel]; b = [r["source_unavailable"] for r in sel]; c = [r["provenance_miss"] for r in sel]; d = [r["false_positive"] for r in sel]
         x = range(len(sel)); w_ = 0.38
         ax.bar([i - w_ / 2 for i in x], a, w_, color="#C9D3E0", label="Memory omission (facts not written)")
