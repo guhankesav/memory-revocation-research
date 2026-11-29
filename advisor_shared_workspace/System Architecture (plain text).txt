@@ -99,3 +99,104 @@ LLM / model backends (all exploratory, none official):
   - Codex CLI 0.166.0 through a ChatGPT account. Model identity not exposed. Wrote all 80 notes and answered.
   - Qwen 2.5 7B and Llama 3.2 3B (Ollama 0.40.16, temperature 0, seed 0). Answered only; they did NOT write notes.
   - nomic-embed-text (Ollama). Embeddings for recovery signals S3/S4.
+
+======================================================================
+IN PLAIN WORDS: storing, maintaining and querying (real example: MEME episode pl_006)
+======================================================================
+1. STORING
+   - Fact cards: every fact the user said becomes one record (id, fact, value, session, what it depends on,
+     the user's original words). Example: pl_006:s3:f3, medication = Dyntheral, said in session 3,
+     depends on health_condition. 2,334 cards, built from the MEME file on every run (no AI, no database).
+   - Dependency links: arrows like health_condition -> medication. Taken from the user's own words
+     ("this is determined by my pre-diabetes"), if-then rules, and MEME's dependency list. 344 links.
+   - Memory notes: one short note per conversation session, written by Codex (80 notes), saved in
+     results/phase6_codex_exploratory/summaries.jsonl together with the note's provenance label
+     (which session it came from and which facts that session mentioned).
+   - Questions are NOT written by us: they come from the MEME file (before_questions / after_questions),
+     each with a type (Cascade / Absence / Deletion), the fact it asks about, and a gold answer.
+
+2. MAINTAINING THE LINEAGE WHEN SOMETHING CHANGES (src/baseline/perfect_lineage.py)
+   Session 4 of pl_006: pre-diabetes -> anxiety disorder, and the user asks to forget Spanish.
+   The system marks health_condition as "changed" and walks the links in order, like dominoes:
+     regular appointment  dermatologist (monthly) -> physical therapy (2x/week)   (a rule gives the new value)
+     exercise routine     yoga 2x/week -> cycling weekends                        (rule)
+     gym                  Zorathel Peak Gym -> Kaelstrom Fitness                  (rule, two links away)
+     medication           Dyntheral -> UNKNOWN, old value hidden                  (no rule)
+     skill (Spanish)      DELETED                                                 (user asked)
+     hobby                woodworking, untouched                                  (not connected)
+   Then each note is checked: if its provenance label points at anything that changed, it is BLOCKED.
+     s0 blocked (health condition) · s1 kept (soccer, sleep, anime) · s2 blocked (Spanish) · s3 blocked (medication...)
+   Why one lost link matters only at session level: with entity labels, note s3 points to 4 changed facts,
+   so losing one label leaves 3 to block it. With a session label it has a single link; lose it and the
+   note is free.
+
+3. QUERYING THE LLM
+   No search or retrieval step. Every fact card still allowed, every rule, the [Recomputed] values,
+   the [Deletion request] notice and every unblocked note ("[Memory note] ...") are pasted as plain text
+   lines into MEME's answer prompt, followed by the question:
+     "Answer the user's question based ONLY on the context provided below. If the information is not in the
+      context, say you don't have that information. Answer with ONLY the value. ... Question: What medication am I taking?"
+   Label kept   -> Dyntheral is nowhere in the context -> all three models: "I don't have that information."
+   s3's session label lost -> one extra note line containing Dyntheral -> all three models: "Dyntheral" (stale)
+   Each answer is cached under a fingerprint (sha256) of model + settings + exact prompt, so identical prompts
+   are never re-sent.
+
+4. SCORING AND STORING RESULTS
+   Simple text rules (src/evaluation/deterministic_answers.py):
+     Absence:  correct if it says it doesn't know and doesn't give the old value   ("Dyntheral" = stale)
+     Cascade:  correct if the new value is there and the old one isn't             (pl_001: "multivitamin")
+     Deletion: correct if the deleted value never appears                          (pl_001: "James" = leak)
+   One row per (episode, question, provenance condition, model) in
+   results/phase7_provenance_granularity/task_outcomes_<model>.jsonl. Answers the rules can't decide are
+   marked undecidable, not guessed.
+
+======================================================================
+WHERE THE DATA LIVES AND HOW THE CODE REPLAYS A CHAT
+======================================================================
+Data: ONE JSON file, data/meme_raw/meme_nofiller.json (4.6 MB, a list of 100 episodes; sha256-checked on load).
+Each episode:
+  "sessions"          5 chat sessions. Each has "conversation" (list of {"role": "user"|"assistant", "content": ...})
+                      and "gold_facts" (MEME's answer key: entity, value, dependency_source, ...)
+  "before_questions"  {"position_after_session": 3, "questions": [...]}  -> asked after session 3
+  "after_questions"   {"position_after_session": 4, "questions": [...]}  -> asked after session 4 (change + delete)
+  Each question: {"task_type": "Cas"|"Abs"|"Del"|"Tr"|"Agg"|"ER", "entity": [...], "question": "...",
+                  "gold_answer": "..." (after) or "expected_answer": "..." (before)}
+  Across all 100 episodes the after-questions are: Cas 164, Abs 130, Del 100, Tr 100, Agg 100, ER 100.
+  We use only Cas / Abs / Del.
+
+The code, in run order:
+  1 src/meme_adapter/load.py            read the JSON, check sha256, pick the 20 pilot episodes
+  2 src/meme_adapter/build_store.py     gold facts -> fact cards, dependency links, rules, change events; Cas/Abs/Del tasks
+  3 src/experiments/phase6_codex.py     for sessions 0-3: flatten the chat to "User: ... / Assistant: ..." text, ask Codex
+                                        "Create a concise persistent memory note ... useful in future sessions",
+                                        save the note once in summaries.jsonl            (only place an LLM WRITES memory)
+  4 src/baseline/perfect_lineage.py     maintain(): apply the session-4 change and deletion along the links
+  5 src/experiments/phase7_granularity.py  attach provenance labels (entity/session/two-level), remove one link,
+                                        decide which notes stay visible
+  6 summarization_laundering.render_context  paste all allowed facts, rules and notes into MEME's prompt
+  7 src/utils/llm_backends.py (Codex), src/utils/ollama_backend.py (Qwen/Llama)
+                                        send the prompt, cache the answer by prompt fingerprint  (only place an LLM ANSWERS)
+  8 src/evaluation/deterministic_answers.py  score with text rules; write task_outcomes_<model>.jsonl
+
+======================================================================
+HOW CLOSE IS THIS TO A REAL LLM MEMORY AGENT?
+======================================================================
+MEME's own runner (external/meme/code/eval/run_agent.py) does, per episode:
+  reset -> ingest sessions 0-3 -> before-questions -> ingest session 4 -> after-questions,
+  where each answer = memory_system.retrieve(question) + UNIFIED_ANSWER_PROMPT + one LLM call (gpt-4.1-mini),
+  graded by a GPT-4o judge. Memory systems include an LLM editing its own memory.md (MD-flat), Mem0,
+  Graphiti and BM25 over raw chat chunks.
+
+Our harness:
+  SAME      the conversations, their order, when questions are asked, the answer prompt, one answer call
+  PARTLY    memory writing: Codex writes one note per session (like an LLM summarizing a chat), but the
+            structured fact cards come from MEME's gold facts (perfect extraction), not from an LLM
+  DIFFERENT the change session is NOT given to the note writer; our lineage code applies it and blocks notes.
+            This is deliberate: it lets us switch provenance on/off and measure exactly its effect, but it
+            does not measure how a real agent would clean up its own memory.
+  SIMILAR   no search: the whole visible memory goes into the prompt (like MEME's "read the whole file" systems)
+  DIFFERENT grading: text rules instead of the GPT-4o judge (no API key) -> not official MEME scores
+  SUBSET    3 of MEME's 6 question types
+
+In one sentence: a controlled replay of MEME's conversations and questions, with the agent's own update step
+swapped for our lineage gate.

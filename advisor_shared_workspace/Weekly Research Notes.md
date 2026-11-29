@@ -1,143 +1,136 @@
-# Independent Study  
-LLM Agent Memory Security and Revocation  
-Weekly Meeting Notes
+# Independent Study
+## LLM Agent Memory Security and Revocation
+## Weekly Meeting Notes
 
-_How to use: copy the empty template at the bottom for each new meeting and put the newest entry at the top. Keep it short and honest. Write down numbers you will need later, and say where they came from._
+_How to use this document: copy the empty template at the end for each new meeting and put the newest meeting at the top. Keep it short and honest, and write down where every number came from._
 
----
-
-## Entry: Meeting 1
+# Meeting 1
 
 ### Date
 
-2026-11-__ (fill in on the day)
+Fill in on the day of the meeting.
+
 
 ### Meeting number
 
 1
 
+
 ### Research question this week
 
-How can an LLM agent safely revoke information when its LLM-generated memories have incomplete provenance?
-This week's narrower question: is ONE missing provenance link between a generated note and the session it came from enough to make stale information come back in answers? And if so, can we recover the missing link from the note text?
+When an AI assistant writes notes about a user, how can it safely update or forget those notes later, if it has lost track of where each note came from?
+
+This week I asked a smaller version of that question. If just one note loses the link to the conversation it came from, does old information sneak back into the answers? And if it does, can we find that missing link again just by reading the note?
+
+
+### How our setup works, in plain words
+
+1. We use MEME, a public test set with 100 practice episodes. Each episode is a series of five chats between a user and an assistant, plus questions with correct answers.
+2. After each of the first four chats, an AI model (Codex) writes a short memory note about that chat, the way an assistant might jot down what it learned about you.
+3. Each note gets a label saying where it came from. This label is called provenance or lineage.
+4. In the fifth chat, something changes. For example, the user's health condition changes, or the user asks the assistant to forget something.
+5. Our code follows the links like dominoes and blocks any note whose label points to something that changed. Then we ask the AI a question, using only the notes that were not blocked, and check whether it gives the old, outdated answer.
+6. To test our idea, we remove one label at a time and see what goes wrong.
 
 ### What I completed since the last meeting
 
-- Phase 7: provenance granularity experiment (entity-level vs session-level vs two-level provenance), same 20 MEME episodes and the same 80 Codex-written notes as Phase 6. Design written and committed before running.
-- Ran it with three answer models: Codex (reused cached Phase 6 answers, 0 new calls), Qwen 2.5 7B and Llama 3.2 3B (both local via Ollama, new runs).
-- Part 2: built a first ImplicitDependencyRecovery baseline (note mentions old value, dependency wording, re-matching the note to its source session, embedding similarity). Design committed before running.
-- Literature check on revocation / provenance / memory-security papers (abstract level). Wrote up a project overview with an architecture diagram.
-- Set up this shared workspace: notes doc, papers folder, weekly slide template.
+1. Finished Phase 7. I compared three ways of labeling where a note came from: by each fact it mentions, by the conversation it came from, and by both together. I used the same 20 episodes and the same 80 notes as Phase 6, and I wrote down and saved the plan before running anything.
+2. Tested three AI models as the question answerer: Codex, Qwen 2.5 7B, and Llama 3.2 3B. The Codex answers were reused from earlier, so no new Codex calls were needed. Qwen and Llama ran on my own laptop.
+3. Built a first version of a recovery method, called ImplicitDependencyRecovery. It reads each note and guesses which notes secretly depend on a fact that changed, even when the label is missing.
+4. Checked related papers (mostly their abstracts so far) to see what other researchers have already done.
+5. Set up this shared folder: these notes, the papers folder, and the weekly slides.
 
 ### Main results
 
-- Losing ONE note→session provenance link raised stale Absence answers by +15 pts (Codex), +28 pts (Qwen) and +26 pts (Llama). All 95% CIs exclude 0.
-- If the lost link belongs to the note that actually holds the stale value: stale Absence rate 0.46 (Codex), 0.85 (Qwen), 0.81 (Llama).
-- Losing one entity-level link did nothing (0 on all three). Notes usually have several changed parents, so the remaining links still block the note.
-- Recovery: found 57 of 60 hidden dependencies (recall 0.95). Wrongly blocked 1 of 20 unrelated notes. Stale Absence answers went to 0 for all three models.
-- Decision gate for Part 1 was GO (pre-registered criterion met by Codex and by both open models).
+1. When one note lost its link to its conversation, outdated answers on Absence questions went up by 15 points for Codex, 28 points for Qwen, and 26 points for Llama. All three increases are clearly above zero.
+2. When the missing link belonged to the exact note holding the old value, the outdated answer rate was 0.46 for Codex, 0.85 for Qwen, and 0.81 for Llama.
+3. When a note lost one smaller link (to a single fact), nothing changed. The note still had other links that kept it blocked.
+4. The recovery method found 57 of the 60 hidden links (95 percent) and wrongly blocked only 1 of 20 harmless notes. After recovery, outdated Absence answers dropped to zero for all three models.
+5. The planned decision check for Part 1 passed, so moving on to Part 2 was justified.
 
-### Problems or unexpected findings
+### Problems or surprises
 
-- The recovery method flagged exactly the same notes as a trivial check: does the note literally contain the old value? So the method does NOT beat the lexical baseline. MEME notes copy values almost word for word, which makes recovery too easy to test anything semantic.
-- Qwen and Llama leak deleted values far more than Codex (70% vs 5% of Deletion tasks with no provenance). So "Absence is the uniquely vulnerable task" only holds for Codex.
-- Codex ignores a stale note more often when lots of notes are visible (0.19 stale with no provenance vs 0.46 when only the stale note survives). I don't know why yet.
-- The Codex result is not blind: Phase 6 had already produced those answers. Qwen/Llama are the blind replication.
-- "Compaction Laundering" was on my paper list but I can't find a paper with that name. I need the citation.
-- Official MEME run (OpenAI API + GPT-4o judge) is still blocked: no OPENAI_API_KEY.
+1. The recovery method picked exactly the same notes as a very simple check: does the note contain the old value word for word? So it does not beat the simple check yet. The notes in this dataset copy values almost exactly, which makes the test too easy.
+2. Qwen and Llama repeat deleted information much more often than Codex. With no links at all, they leaked the deleted value in 70 percent of Deletion questions, compared with 5 percent for Codex. So Absence questions are not the only weak spot for the open models.
+3. Codex ignores an outdated note more often when many notes are shown at once. I do not know why yet.
+4. The Codex result was not a fresh test, because those answers already existed from Phase 6. Qwen and Llama were the fresh tests.
+5. I could not find a paper called Compaction Laundering. I need the exact citation.
+6. The official MEME setup (the OpenAI API plus their GPT 4o grader) still cannot run, because I do not have an API key.
 
 ### Decisions made during meeting
 
-- (fill in during the meeting)
+Fill in during the meeting.
 
-### Questions for Sara
-
-- Does this narrower gap make sense: recovering missing provenance from semantically transformed persistent memories, after the literal source evidence has disappeared?
-- For Phase 8, how should I make the transformed memories realistic (model-written in different styles vs hand-designed paraphrase / abstraction / merge)?
-- Is it worth getting API access for the official MEME setup now, or keep using exploratory backends until the method is clearer?
-- Which 3 papers should anchor the related-work slide? (I'll propose my picks; candidates are in docs/top3_literature_candidates.md.)
 
 ### Tasks for next week
 
-- Write and commit the Phase 8 design: semantic hidden-lineage evaluation (paraphrase, abstraction, inference, multi-source merge, multi-hop).
-- Baselines first: exact value match, lexical match, BM25, embeddings, source-session re-matching.
-- Pick my top 3 papers for Slide 3. Read AfterDeleteBench, MemoRepair and Execution-State Unlearning in full.
-- Get the AMU paper PDF manually (IEEE blocked automated download) and find the Compaction Laundering citation.
-- Optional: run the prepared arm where Qwen writes its own notes, to measure note capture for an open model.
+1. Write and save the plan for Phase 8: a harder test where notes reword, summarize, combine, or infer things, so the old value is no longer copied word for word.
+2. Try simple methods first: exact match, word match, BM25 search, embeddings, and matching a note back to the conversation it most likely came from.
+3. Choose my top three papers. Fully read AfterDeleteBench, MemoRepair, and Execution State Unlearning.
+4. Download the AMU paper by hand and find the Compaction Laundering citation.
+5. Optional: let Qwen write its own notes and check how often they keep values that later become outdated.
+6. Optional: a small test where the AI updates its own memory after the change, to compare with our lineage gate.
 
 ### Papers discussed
 
-- Lineage-Aware Memory Governance / AMU (IEEE Access 2026): what we reproduced in Phase 1.
-- MEME (arXiv 2605.12477): our dataset.
-- AfterDeleteBench, MemoRepair, Execution-State Unlearning: closest work. They assume recorded provenance.
-- Memory Provenance Laundering, MemLeak: transformation loses or leaks provenance.
-- AgentPoison, MINJA: background on memory as an attack surface.
-- Full list with PDFs: Papers/README.md
+1. Lineage Aware Memory Governance (AMU), IEEE Access 2026. This is the system we reproduced in Phase 1.
+2. MEME. This is our dataset.
+3. AfterDeleteBench, MemoRepair, and Execution State Unlearning. These are the closest work to ours, but they all assume the links are already recorded.
+4. Memory Provenance Laundering and MemLeak. These show that rewriting memory can lose or leak where it came from.
+5. AgentPoison and MINJA. These show that an AI agent's memory can be attacked.
+6. The full list with PDFs is in Papers/README.md.
 
 ### Changes to research direction
 
-- Moving from "is incomplete lineage a problem?" (yes: Phases 5–7) to "can missing provenance be recovered once the literal evidence is gone?"
-- MEME as-is is too lexically easy for the recovery question. Phase 8 needs derived memories without the lexical shortcut.
+1. Before, the question was: is missing lineage a problem? Phases 5, 6, and 7 say yes.
+2. Now the question is: can we find a missing link again after the original words are gone?
+3. The MEME notes are too easy for that, so Phase 8 needs notes that do not copy the old value word for word.
 
-### Important numbers / experiments to remember
+### Important numbers to remember
 
-- MEME nofiller: 100 episodes (50 personal life, 50 software project). Controlled store: 2,334 fact records, 344 dependency edges, 1,664 edge-removal masks.
-- Phase 5 (controlled, no LLM): about 79% lineage completeness gives recall 0.707. 339/344 single-edge removals break at least one clean task. Precision stays 1.0 (silent under-revocation).
-- Phase 6 (Codex notes, 20 episodes, 80 notes): notes contain the later-stale value 97% (Cascade), 96% (Absence), 85% (Deletion). No provenance: Absence correct 0.79, stale 0.19.
-- Phase 7: one lost note→session link gives +0.154 [0.08, 0.23] Codex, +0.279 [0.22, 0.32] Qwen, +0.263 [0.20, 0.31] Llama (clean Absence, n = 26).
-- Part 2: recall 0.95, precision 0.98, false blocking 1/20. Identical to the lexical baseline. Session re-matching alone (post hoc): recall 1.00, false blocking 2/20.
-- All model results are exploratory (EXPLORATORY_CODEX_BACKEND / local open models), with deterministic scoring. Not official MEME results.
-- Source of truth: repo commit 7debcfc; results/phase7_provenance_granularity/, results/implicit_dependency_recovery/.
+1. MEME dataset: 100 episodes (50 about personal life, 50 about software projects). Our controlled store: 2,334 facts, 344 links between facts, and 1,664 tested combinations of missing links.
+2. Phase 5 (no AI involved): with about 79 percent of links kept, only about 71 percent of updates still worked. 339 of 344 single missing links broke at least one question. The system never blocked the wrong thing; it just failed to block old information.
+3. Phase 6 (Codex notes, 20 episodes, 80 notes): the notes contained a value that later became outdated 97 percent of the time for Cascade, 96 percent for Absence, and 85 percent for Deletion. With no links at all, correct Absence answers dropped to 0.79 and outdated answers rose to 0.19.
+4. Phase 7: one missing note to conversation link raised outdated Absence answers by 0.154 for Codex (range 0.08 to 0.23), 0.279 for Qwen (range 0.22 to 0.32), and 0.263 for Llama (range 0.20 to 0.31), out of 26 Absence questions.
+5. Part 2: recall 0.95, precision 0.98, and 1 of 20 harmless notes wrongly blocked. This is exactly the same as the simple word for word check. Matching each note back to its conversation (tried after the fact) found all 60 links and wrongly blocked 2 of 20.
+6. All AI results are early exploratory results, scored with simple text rules. They are not official MEME results.
+7. Where the numbers come from: the results folders in the repository (phase7_provenance_granularity and implicit_dependency_recovery).
 
----
-
-## Template (copy for each new meeting)
+# Template for the next meeting
 
 ### Date
 
-- 
 
 ### Meeting number
 
-- 
 
 ### Research question this week
 
-- 
+
+### How our setup works, in plain words
+
 
 ### What I completed since the last meeting
 
-- 
 
 ### Main results
 
-- 
 
-### Problems or unexpected findings
+### Problems or surprises
 
-- 
 
 ### Decisions made during meeting
 
-- 
-
-### Questions for Sara
-
-- 
 
 ### Tasks for next week
 
-- 
 
 ### Papers discussed
 
-- 
 
 ### Changes to research direction
 
-- 
 
-### Important numbers / experiments to remember
+### Important numbers to remember
 
-- 
 

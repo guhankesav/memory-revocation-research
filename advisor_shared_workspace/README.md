@@ -10,9 +10,10 @@ I had no direct Google Drive access while building it, so it is a local folder y
 
 | File | What it is | In Google Drive it becomes |
 |---|---|---|
-| `Weekly Research Notes.docx` | Running meeting notebook. Entry 1 is filled in; an empty template is at the bottom. | A Google Doc |
+| `Weekly Research Notes.docx` | Running meeting notebook in plain language (no hyphens). Meeting 1 is filled in; an empty template is on the last page. | A Google Doc |
+| `Independent Study Report.docx` | Full write-up of the whole study, like a short paper: problem, related work, data, system, every experiment (Phase 1 to Part 2) with 7 charts and metric tables, what we learned, limits, next steps. Plain language, no hyphens. | A Google Doc |
 | `Weekly Research Notes.md` | The same content as Markdown, for the repo | (keep in the repo) |
-| `Weekly Research Meeting Template.pptx` | 6-slide weekly deck plus 6 optional backup slides, with speaker notes on every slide | Google Slides |
+| `Weekly Research Meeting Template.pptx` | 6-slide weekly deck, then 8 plain-language walkthrough slides (key words, the JSON data file and how a chat is replayed, storage, maintenance, asking the LLM, scoring, the code file by file, and how this compares to a real memory agent; all using the real Dyntheral example), then 6 optional backup slides. Speaker notes are removed for now. | Google Slides |
 | `Weekly Research Meeting Template (preview).pdf` | PDF export of the deck, made with PowerPoint | A PDF, for quick viewing |
 | `Papers/` | 19 arXiv PDFs and `Papers/README.md` (the manifest) | A "Papers" folder |
 | `System Architecture (plain text).txt` | Exact pipeline, with which parts are ours, MEME's, AMU-inspired, or LLM backends | optional |
@@ -31,7 +32,7 @@ Related file in the repo: `docs/top3_literature_candidates.md` (candidates for S
    Google Docs. Delete the .docx copy afterwards so there's only one version.
    - Tip: Settings (gear) → "Convert uploads to Google Docs editor format" makes this automatic for future uploads.
 4. **Convert the deck to Google Slides:** right-click the .pptx → Open with → Google Slides → File → Save as Google
-   Slides. Speaker notes come along.
+   Slides.
    - Check after converting: the charts on Slide 4 and Backups 1–2 usually come through as editable charts or
      images. Fonts are Calibri, which Google Slides supports.
    - If a chart turns into an image, edit its numbers in the .pptx (PowerPoint: right-click chart → Edit Data)
@@ -43,10 +44,11 @@ Related file in the repo: `docs/top3_literature_candidates.md` (candidates for S
 
 * **Slides 1–3** change only when the research question or the literature position changes.
 * **Slides 4–6** are the weekly part: replace the result (4), update the setup and history strip (5), and
-  rewrite the three columns plus the question for Sara (6). Update the "Week of …" line on Slide 6.
+  rewrite the three columns (6). Update the "Week of …" line on Slide 6.
 * **Slide 3 is unfinished on purpose.** Replace "Paper A/B/C — to be selected by Guhan" with your own picks
   (candidates: `docs/top3_literature_candidates.md`), and remove the candidates line and the note at the bottom.
-* Backup slides are optional and come after Slide 6. Delete or hide any you don't need that week.
+* Walkthrough slides (7–14) explain the system step by step for non-specialists; use them when needed.
+* Backup slides are optional and come after the walkthrough. Delete or hide any you don't need that week.
 * To regenerate the deck from code instead of editing by hand: the generator script was in the session scratchpad
   (`deck.js`, pptxgenjs 3.12). Ask Claude to recreate it in the repo if you want it version-controlled.
 

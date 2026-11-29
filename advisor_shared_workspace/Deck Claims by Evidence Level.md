@@ -25,6 +25,7 @@ source (repo commit 7debcfc). Labels:
 | The pl_006 source text, Codex note text, change text and MEME gold quoted on Slide 1 / B4 | 1, B4 | `data/meme_raw/meme_nofiller.json`, `results/phase6_codex_exploratory/summaries.jsonl` |
 | Complete entity, session and two-level provenance give identical blocking; C1 = B; C2 = A (asserted in code) | 5 notes, B3 notes | `src/experiments/phase7_granularity.py` (assertions passed) |
 | Part 2 recovery and the lexical baseline flag identical notes (recall 0.95, precision 0.983, false blocking 1/20) | 6, B6 | `results/implicit_dependency_recovery/results.md`. Deterministic: depends only on the fixed Codex notes and the open embedding model. |
+| Walkthrough slides 7–11: pl_006 fact card, dependency links, before/after states (pre-diabetes → anxiety disorder; appointment, exercise and gym recomputed; medication unknown; Spanish deleted), which notes get blocked, MEME prompt text, scoring rules | 7–11 | `src/meme_adapter/build_store.py`, `src/baseline/perfect_lineage.py` output for pl_006, `results/phase6_codex_exploratory/contexts/pl_006/`, MEME `UNIFIED_ANSWER_PROMPT` |
 | Session re-matching alone: recall 1.00, false blocking 2/20 (**post hoc**, not pre-registered) | 6 notes, B6 | same |
 
 ## Exploratory results (LLM backends, deterministic scoring)

@@ -1,0 +1,288 @@
+SPEAKER NOTES · Weekly Research Meeting (final results)
+Independent Study: LLM Agent Memory Security and Revocation
+Main slides 1-6 aim for 60-90 seconds each. Backups are for questions.
+
+==============================================================================
+Slide 1: What is the problem we are studying?
+==============================================================================
+
+WHAT TO SAY
+I want to anchor everything in one concrete example, because the whole project is really this example measured systematically.
+This is MEME episode pl_006. In one session the user says they take Dyntheral, and that it's determined by their pre-diabetes. After the session, Codex writes a persistent memory note, the kind of self-written memory long-term assistants keep, and the note literally contains Dyntheral and says it depends on the health condition.
+Two sessions later the user says the pre-diabetes is resolved and they now have an anxiety disorder. The structured fact is updated correctly. The open question is the derived note: nothing in the note's text tells the system it is now stale. The only thing that can is provenance, the record of which source the note was derived from.
+On the right is the actual model behaviour. Same memory, same question, same model. With complete provenance the note is blocked and the model says it doesn't have the information, which is MEME's gold answer. If the single link from that note back to its source session is missing, the note survives and the model answers 'Dyntheral'. We saw this on all three answer models.
+So the research problem is a representation problem: how should provenance be stored so that we can revoke the stale part without deleting memory that is still valid?
+
+WHAT THE FIGURE MEANS
+Top row: the memory lifecycle. Red boxes are the failure path. Left: the real pl_006 text (source, generated note, change, question). Right: the observed answers under complete vs one missing note→session link, copied from our result files.
+
+ONE-SENTENCE TAKEAWAY
+Derived LLM memory can outlive the facts it came from, and whether it does depends on how its provenance is recorded.
+
+WHAT NOT TO CLAIM
+Don't say every agent behaves like this, or that every missing link causes a stale answer.
+Don't imply this is a production system; it's a controlled replay of MEME conversations.
+
+LIKELY PROFESSOR QUESTIONS AND SHORT ANSWERS
+Q: Isn't this just cache invalidation? A: It's closely related, but the derived object was written by an LLM, so the dependency lives in free text rather than a schema. You only know what to invalidate if the write step recorded it.
+Q: Why not just delete every note when anything changes? A: That's safe but throws away a lot of good memory. Quantifying that cost is the core of this work (Slide 4).
+Q: Is this one cherry-picked case? A: No. It's the running example; the aggregate numbers are on Slides 4 and in the backups.
+
+==============================================================================
+Slide 2: Why does it matter?
+==============================================================================
+
+WHAT TO SAY
+The reason this matters beyond a benchmark is that long-term agents increasingly store derived state: summaries, inferred preferences, procedures. A single memory usually packs several source facts together.
+Take a coding agent that remembers 'tests use Jest, build uses pnpm, auth uses OAuth'. The repo migrates to Vitest. With one coarse provenance link on that memory the system has two bad options: keep it and keep recommending Jest, or drop it and lose pnpm and OAuth, which are still correct. The option you actually want, revoking just the Jest claim, is only possible if provenance was recorded at claim granularity.
+The enterprise version is the same shape: a summary built from documents A, B and C; document B is corrected or the user loses access to it. You want to drop B's contribution without wiping what came from A and C.
+So the failure has two sides. Under-revocation gives wrong answers, stale personalization, and privacy or deletion failures. Over-revocation silently deletes useful memory, which is easy to miss because an empty answer looks 'safe'. The takeaway at the bottom is the whole tension in one line.
+
+WHAT THE FIGURE MEANS
+Left: the coding-agent dilemma: one change, three outcomes; only the blue one is both safe and useful. Right: the enterprise case, where one memory aggregates three sources and one source changes. Bottom: the two failure directions; orange marks the over-deletion side that evaluations often ignore.
+
+ONE-SENTENCE TAKEAWAY
+Revocation has to be precise: under-deletion keeps stale facts, and over-deletion destroys valid ones.
+
+WHAT NOT TO CLAIM
+Don't claim GitHub Copilot, Microsoft Copilot, ChatGPT or any product has this problem. These are motivating scenarios.
+Don't say we evaluated a coding agent; we didn't. Our data is MEME.
+
+LIKELY PROFESSOR QUESTIONS AND SHORT ANSWERS
+Q: Isn't over-deletion just a utility nuisance? A: Not only. In our behavioural test the model sometimes filled the gap with a wrong fact from another memory, so over-deletion can create misinformation, not just abstention.
+Q: Do real systems record claim-level provenance? A: Mostly not, from what we can tell; that's exactly why we measure what coarse provenance costs.
+
+==============================================================================
+Slide 3: How have others studied the problem?
+==============================================================================
+
+WHAT TO SAY
+Professor Kingsley asked that these three be the most impactful papers as I judge them, not picked by an AI assistant, so the three slots are intentionally left for my own final choice. The grey lines are candidates from our literature notes.
+The literature splits roughly into three threads. First, lineage-aware control: systems like AMU gate what derived data may be used based on recorded derivation lineage. We reproduced AMU's published results in Phase 1. Its guarantees depend on lineage being recorded completely.
+Second, deletion and repair of derived state. AfterDeleteBench, MemoRepair and Execution-State Unlearning all make deletion cascade into summaries and dependents. From the abstracts, they generally assume the provenance graph exists; AfterDeleteBench explicitly calls closure over recorded provenance an idealized upper bound and lists incomplete provenance as open.
+Third, provenance loss through transformation: Memory Provenance Laundering shows consolidation keeps content but drops source signals, and MemLeak shows deleted facts leaking back through correlated content.
+Our question is narrower and systems-oriented: given that you use provenance for revocation, what should it point to, sessions or facts, and how does that choice behave when the provenance is incomplete or noisy?
+
+WHAT THE FIGURE MEANS
+Three threads of prior work, one row each. Paper slots are placeholders; the bottom band states our narrower question.
+
+ONE-SENTENCE TAKEAWAY
+Prior work shows derived state must be repaired and usually assumes provenance exists; we study how provenance should be represented and how robust that representation is.
+
+WHAT NOT TO CLAIM
+Don't say 'nobody has studied this' or claim novelty. The full-text audit is still pending, and several 2026 papers are close.
+Don't present the candidate list as my final three.
+
+LIKELY PROFESSOR QUESTIONS AND SHORT ANSWERS
+Q: Have you read these in full? A: AMU: code and results reproduced, paper PDF not yet read. The 2026 repair papers: abstracts so far; the full-text audit is my first next step.
+Q: Isn't fine vs coarse lineage old in databases? A: Yes, that's likely the closest classical analogue, and I need to position against it in Related Work.
+
+==============================================================================
+Slide 4: What are we doing that builds on this?
+==============================================================================
+
+WHAT TO SAY
+This is the central result, organized around the contribution rather than chronology.
+We take the same 80 Codex-written notes and the same change events, and only vary how provenance is recorded. 57 of the 80 notes mix at least one fact that becomes stale with at least one that stays valid. Across all notes there are 121 stale and 174 valid fact mentions.
+With conservative whole-note revocation, the note pointing to its source session, stale suppression is essentially perfect, 1 of 121 left, but 114 of 174 still-valid facts disappear: 65.5% collateral, roughly one valid fact lost per stale fact removed. With claim-level provenance pointing to the specific facts each claim states, stale suppression is identical and collateral drops to 4.0%, 7 facts. That's about a 16-fold reduction, for about 3.7 times the provenance links (298 vs 80).
+On the right is the Phase 7 behavioural result that motivated this. Losing a single note→session link raises stale Absence answers by 15, 28 and 26 points on Codex, Qwen and Llama, while losing one fine-grained entity link changes nothing, because the other invalidated links still block the note.
+And the key subtlety: just making memories smaller doesn't fix it. If you split notes into claims but each claim still points only to its session, you still lose about 60% of valid facts. Precision comes from what provenance points to, not from chunk size.
+
+WHAT THE FIGURE MEANS
+Left: collateral loss at equal security, 65.5% vs 4.0%. Middle callout: the ratio, and the fact that stale suppression is equal. Right: Phase 7 increase in stale answers when one transformation-boundary link is lost, per model (CIs: Codex [0.08,0.23], Qwen [0.22,0.32], Llama [0.2,0.31]).
+
+ONE-SENTENCE TAKEAWAY
+Coarse provenance removes stale facts but destroys about two thirds of the valid facts sharing the memory; fact-level provenance keeps them at the same security.
+
+WHAT NOT TO CLAIM
+Don't say claim-level provenance 'solves' revocation; these links are idealized here (Slide 6 limitations, backup 7 robustness).
+Don't say every missing link breaks revocation; entity-level losses were absorbed.
+
+LIKELY PROFESSOR QUESTIONS AND SHORT ANSWERS
+Q: Why is security identical? A: Both block anything whose provenance reaches a changed fact; the one leftover is a note that states a value its session never conveyed (whole-note) or a value split across two bullets (claim-level).
+Q: Is the 4% just because your links are perfect? A: Partly, yes. Backup 7 relaxes that: utility stays far better even with 50% spurious links, but security needs high recall of true links.
+Q: Is the Codex number blind? A: No, Codex answers were reused from Phase 6. Qwen and Llama were run after the design was committed, so those are the blind replications.
+
+==============================================================================
+Slide 5: How are we studying the problem?
+==============================================================================
+
+WHAT TO SAY
+There are two layers.
+Layer 1 is purely controlled, no LLM: I take MEME's ground-truth facts and dependency graph, build fact records, remove dependency edges in every combination (1,664 masks), apply the change, and score whether dependents were updated. That's where the 'silent stale state' result comes from.
+Layer 2 is the realistic part. For each MEME conversation session, Codex writes a persistent memory note, 80 notes over 20 episodes, generated once and reused. Each note gets provenance metadata. When the update or deletion happens, the revocation gate blocks notes whose provenance reaches a changed fact. Whatever survives becomes the visible memory, an answer model answers MEME's question with MEME's prompt, and I score deterministically.
+On what 'memory' physically is: there is no database. The dataset is one JSON file; facts and dependencies become ordinary Python records; generated notes are one JSON record per line in summaries.jsonl. That small record is real; I've only shortened the values. Contexts, answers and outcomes are saved as files too. It's a research harness.
+How this relates to a ChatGPT-style agent: I recreate the lifecycle, not the proprietary architecture. The one deliberate difference is maintenance. A real agent decides internally how to rewrite its memory. I replace that with a controlled provenance gate, so the conversation, the memory text, the question and the answer model are held fixed and only provenance changes. That's what lets me attribute an effect to provenance.
+
+WHAT THE FIGURE MEANS
+Top row: Layer 1. Middle snake: Layer 2, read left to right on top and right to left on the bottom; the red box is the change event entering the gate. Right panel: what is stored and how. Bottom: dataset facts and the relationship to a real agent.
+
+ONE-SENTENCE TAKEAWAY
+A controlled replay of the memory lifecycle where provenance is the only thing that varies.
+
+WHAT NOT TO CLAIM
+Don't call this a ChatGPT clone or a production system.
+Don't say Qwen or Llama wrote notes; only Codex wrote notes, and they only answered.
+
+LIKELY PROFESSOR QUESTIONS AND SHORT ANSWERS
+Q: Why not let the LLM update its own memory? A: Its choices would vary run to run and mix with the provenance effect. A self-updating agent is a natural next experiment once the controlled effect is clear.
+Q: Why no retrieval? A: Everything still allowed goes into the prompt, like 'read the whole memory file' agents. A retriever could hide or surface stale notes differently, which is a different variable.
+Q: Are the fact records from an LLM? A: No, from MEME's answer key, so that part is idealized; only the notes are real LLM output.
+
+==============================================================================
+Slide 6: This week, roadblocks, next steps
+==============================================================================
+
+WHAT TO SAY
+This week I closed out the experiments and wrote a full paper draft, about 5,600 words of main text.
+The four results the paper rests on: whole-note revocation hides 65.5% of valid co-located facts versus 4.0% with claim-level provenance; making memory units smaller doesn't help unless provenance targets get finer; when generated notes are the only copy, whole-note revocation drops utility on valid facts to 0.04, versus 0.92 and 0.79 with claim-level provenance, with security at 1.00 for both; and the noise experiment.
+The noise experiment addresses the obvious objection that claim-level provenance was idealized. Under synthetic annotation noise, staying within our pre-registered 0.02 stale-rate tolerance of perfect coarse provenance needs roughly 96% recall of true links, while even 50% plausible spurious links keep collateral at about 0.21 versus 0.655.
+Roadblocks: I haven't done the full-text literature audit, so I'm not making novelty claims yet. The LLM study is 20 episodes with one note writer; fine-grained links are built by controlled matching; the noise is synthetic and independent; and scoring is deterministic rather than MEME's GPT-4o judge.
+Next: the full-text audit, picking my three papers for Slide 3, revising related work, then LaTeX and packaging the code so everything reproduces.
+My question for you is about framing: does it make sense to present the contribution as a tradeoff among security, utility and robustness, rather than as 'finer provenance is better'?
+
+WHAT THE FIGURE MEANS
+Three columns: results, honest limitations, and concrete next steps. Bottom: the one framing question I want feedback on.
+
+ONE-SENTENCE TAKEAWAY
+The experiments are done and the paper is drafted; what's left is literature positioning and polish.
+
+WHAT NOT TO CLAIM
+Don't say 96% recall is universally required; it's specific to our noise model and tolerance.
+Don't say false positives are harmless.
+Don't claim novelty yet.
+
+LIKELY PROFESSOR QUESTIONS AND SHORT ANSWERS
+Q: What would change the story? A: If the full-text audit finds prior work separating memory-unit and provenance-target granularity for revocation, the contribution becomes the measurement in LLM memory rather than the framing.
+Q: Why not more episodes? A: The deterministic analyses could scale to 100 cheaply; the LLM-written notes were the bottleneck. I'd rather finalize the paper than expand scope this week.
+
+==============================================================================
+Backup 1: How close to a real agent?
+==============================================================================
+
+WHAT TO SAY
+Five of the seven lifecycle steps are the same concept as a real agent. Two differ: we have no retriever, and memory upkeep is replaced by the provenance gate. The second difference is deliberate; it's what makes provenance the only manipulated variable.
+
+ONE-SENTENCE TAKEAWAY
+Same lifecycle, controlled maintenance.
+
+WHAT NOT TO CLAIM
+Don't claim our numbers predict how a specific product behaves.
+
+LIKELY PROFESSOR QUESTIONS AND SHORT ANSWERS
+Q: What experiment would test a self-maintaining agent? A: Give the agent the change session and let it edit its own notes, then compare with the provenance gate. MEME already includes a memory-file agent that does this.
+
+==============================================================================
+Backup 2: What exactly is stored?
+==============================================================================
+
+WHAT TO SAY
+Everything is plain files. The note record shown is real: session link via session_id and session_index, session-to-entity link via all_source_entities. When we 'remove a link', we don't delete stored data; the visibility code treats the link as missing for that condition.
+
+ONE-SENTENCE TAKEAWAY
+A transparent file-based harness; every condition is reproducible from saved files.
+
+WHAT NOT TO CLAIM
+Don't describe this as a deployable memory store.
+
+==============================================================================
+Backup 3: Coding-agent application
+==============================================================================
+
+WHAT TO SAY
+This is the motivating scenario drawn out. Coarse provenance forces a binary choice; claim-level provenance revokes exactly the stale claim. Our measured version of this tradeoff is 65.5% vs 4.0% collateral on MEME notes.
+
+WHAT NOT TO CLAIM
+This is illustrative; we did not build or evaluate a coding agent.
+
+==============================================================================
+Backup 4: Revocation blast radius
+==============================================================================
+
+WHAT TO SAY
+Whole-note revocation loses about one valid fact (0.95) for every stale fact it removes; claim-level loses 0.06. Lenient matching gives the same picture (0.670 vs 0.062).
+
+ONE-SENTENCE TAKEAWAY
+About half of everything whole-note revocation throws away was still valid.
+
+WHAT NOT TO CLAIM
+Claim-level links are idealized here.
+
+==============================================================================
+Backup 5: Granularity
+==============================================================================
+
+WHAT TO SAY
+Same claims regrouped into units of 1, 2, 4 claims, the whole note, or the whole episode, with no new text. Under session targets, collateral is flat because every unit from a changed session is still blocked. Under fact targets it climbs steadily with consolidation. So the precision comes from the provenance target. There's also a fault-domain effect: under session links, the stale facts exposed by one lost link grow from 0.40 to 2.00 on average across G1–G4, with a max of 7.
+
+WHAT THE FIGURE MEANS
+Blue: fact-target scheme. Orange: session-target scheme. X-axis: consolidation from one claim per unit to one unit per episode.
+
+ONE-SENTENCE TAKEAWAY
+Memory-unit size and provenance-target granularity are different knobs.
+
+LIKELY PROFESSOR QUESTIONS AND SHORT ANSWERS
+Q: What about random link loss? A: Within the fact scheme, coarse units can be more robust because several links block them (5.7 vs 3.7 stale facts at 10% loss); across schemes, fact-level per-claim still exposes less than half of whole-note session links (5.7 vs 12.0).
+
+==============================================================================
+Backup 6: Behavioural validation
+==============================================================================
+
+WHAT TO SAY
+24 pre-registered cases where whole-note revocation hides both a stale fact and a valid fact. Each gets MEME's security question and a templated utility question.
+Security is 1.00 for both representations on both models, so the utility gap isn't bought with weaker revocation.
+When notes are the only memory, whole-note utility is 0.042 (1 of 24) versus 0.917 and 0.792 with claim-level provenance. When the structured store also holds the fact, the gap shrinks to 4–8 points. That's the memory-channel redundancy effect.
+One qualitative observation: sometimes the model fills the gap with a plausible wrong fact from another memory, e.g. 'Reading' instead of the hobby 'pottery'. That's observed cases only, not a general claim.
+
+ONE-SENTENCE TAKEAWAY
+Over-revocation becomes real utility loss when the revoked memory is the only copy.
+
+WHAT NOT TO CLAIM
+Don't generalize the substitution behaviour; it was observed in a few cases.
+
+==============================================================================
+Backup 7: Robustness to imperfect provenance
+==============================================================================
+
+WHAT TO SAY
+This addresses the objection that claim-level provenance was perfect. I corrupted the 298 true claim→fact links two ways, 1,000 trials per level, with no model calls.
+Missing links hurt security fast. Fine provenance crosses the pre-registered threshold, perfect coarse plus 0.02, between 1% and 5% missing links, so you need roughly 96% recall to stay within that tolerance. That's a tolerance statement, not equal security.
+Spurious links hurt utility slowly. Even at 50%, collateral is about 0.21 versus 0.655 for whole-note revocation. They're cheap here because only about 36% of the plausible same-episode candidates ever change, and a spurious link to a fact that never changes does nothing.
+And if both systems are equally imperfect, fine provenance degrades more gracefully: 52–63% of coarse's stale exposure from 5% to 50% (74% at 1%, where both share the same 0.008 baseline), with far less collateral.
+
+WHAT THE FIGURE MEANS
+Left: stale facts still visible as true links go missing. Blue is fine, orange is equally noisy coarse, grey is the tolerance line. Right: collateral as spurious links are added. Coarse sits near 0.65–0.82 throughout.
+
+ONE-SENTENCE TAKEAWAY
+In this noise model, missing dependencies hurt security faster than extra dependencies hurt utility, so extraction should favour recall.
+
+WHAT NOT TO CLAIM
+Don't say 96% recall is universally required.
+Don't say false positives are harmless; that's specific to our same-episode pool.
+
+LIKELY PROFESSOR QUESTIONS AND SHORT ANSWERS
+Q: Real extractors make correlated errors. A: Agreed; the noise is synthetic and independent, which I list as a limitation.
+
+==============================================================================
+Backup 8: Three kinds of redundancy
+==============================================================================
+
+WHAT TO SAY
+This ties the robustness and behavioural results together. Duplicated dependencies protect a claim against a missed link. Duplicated stale content across claims multiplies the chance one copy escapes. And duplicated valid memory across channels hides the cost of over-revocation in evaluation, which is why our primary behavioural arm nearly missed a 75–88 point effect.
+
+ONE-SENTENCE TAKEAWAY
+Redundancy helps, hurts or hides depending on what is duplicated.
+
+WHAT NOT TO CLAIM
+The representation-redundancy result rests on only 7 repeated facts; treat it as indicative.
+
+==============================================================================
+Backup 9: Limitations
+==============================================================================
+
+WHAT TO SAY
+If asked about weaknesses, the biggest is that claim-level provenance links come from controlled matching rather than a real extractor, and the noise model, while it relaxes that, is synthetic and independent. Scale is the second: 20 episodes and one note writer.
+
+ONE-SENTENCE TAKEAWAY
+The results are a controlled characterization, carefully scoped.
+

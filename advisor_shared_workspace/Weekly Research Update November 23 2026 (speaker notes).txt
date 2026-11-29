@@ -1,0 +1,89 @@
+Weekly Research Update · November 23, 2026
+============================================================
+WHAT TO SAY
+The earlier paper result assumed that I already knew the fine claim to fact provenance links. That was useful for measuring the benefit of fine provenance: only 4.0% of valid memory was lost, compared with 65.5% when the whole note is revoked. But it left an obvious practical question: how would a real system obtain those links?
+So this week I focused on that question, in three steps.
+First, I asked Qwen 2.5 7B and Llama 3.2 3B to infer the provenance links automatically, without ever seeing the reference mapping. They keep far more valid memory than coarse revocation, but none of them meets the security threshold of 0.028 residual stale exposure.
+Second, that exposed a new issue: sometimes the source fact is not even present in the session that was summarized. Only 89.3% of the reference links are reachable from the current session. So I varied how much history the extractor can inspect. With all history available at write time, 98.7% are reachable.
+Third, I tested whether provenance should be captured at the moment the memory is written, instead of being reconstructed afterwards. Both the Qwen and the Llama writer blocks are complete.
+
+ONE SENTENCE TAKEAWAY
+The project has moved from asking what provenance representation works to asking how that provenance can actually be constructed reliably.
+
+IF ASKED
+Everything this week used the same 20 MEME derived episodes, the same frozen evaluator and the same frozen 0.028 threshold as the main paper results. The experiment designs were committed before any model was run.
+
+Finding 1 · Provenance needs the right source scope
+============================================================
+WHAT TO SAY
+This result surprised me.
+Initially I gave the provenance extractor only the facts from the session that produced the note. But 32 of the 298 reference provenance links point to facts outside that session, mostly the root fact from session 0 that later notes restate. That means even a perfect model is capped at 89.3% recall before model accuracy enters the problem.
+And that ceiling matters downstream. Even a perfect session only extractor leaves 6 of 121 stale facts visible, which is 0.050, above my preregistered 0.028 security threshold.
+When I give the extractor all the facts available when the note was written, coverage rises to 98.7%. The 4 links still missing are artifacts of the value matching reference, for example a team name that also matches a branch name. A perfect extractor at that scope passes, at 0.025.
+But the actual models do not. Each note now has 11.4 candidate facts instead of 4.8, and attribution gets harder. Qwen on its own actually gets worse: stale exposure rises from 0.074 to 0.099. The union of Qwen and Llama is the only method that turns the extra history into recall, reaching 88.3%, but it still leaves 5 of 121 stale facts visible, which is 0.041, and it loses 0.184 of valid facts.
+So the failure splits into two separate things: first, whether the right source is available at all; second, whether the model can identify it.
+On retrieval: BM25 top 8 inside the full history keeps essentially full coverage while cutting candidates by only about 11%. Histories here are small, so retrieval is not the main bottleneck at this scale.
+
+WHAT NOT TO CLAIM
+Do not say that full history solves provenance. It removes the availability ceiling, but the automatic extractors still fail the downstream threshold.
+Do not present 89.3% as a universal ceiling. It is specific to these MEME notes, which restate the root fact; the general point is that scope can cap recall before the model matters.
+
+Finding 2 · Capture provenance while writing, or reconstruct it later?
+============================================================
+WHAT TO SAY
+The next question was when provenance should be captured.
+For each memory, Qwen writes the claims and cites the source facts at the same time. That is write time provenance. Then I take exactly the same claims, remove the citations, and ask Qwen to reconstruct the provenance afterwards. That is post hoc provenance. Because the text is identical, this is a fair comparison of the two moments of capture.
+I ran this in three memory styles: literal, paraphrased, and consolidated, where related facts are merged into fewer, broader claims.
+The pattern is consistent. In the Qwen writer block, write time provenance has higher recall and lower stale exposure than the same Qwen model reconstructing provenance afterwards, in all three styles.
+The biggest difference is in the paraphrased and consolidated styles. For paraphrased memories, stale exposure is 4.7% with write time provenance versus 9.3% post hoc. For consolidated memories it is 2.7% versus 8.0%.
+But the consolidated result has an important catch. 48.1% of the still valid information is lost even with write time provenance, close to the 64.7% lost by revoking whole notes. Consolidation creates large claims that each contain several facts, so the provenance can be accurate while the revocation unit itself has become coarse again.
+This reinforces the earlier result: fine provenance cannot compensate for overly consolidated memory units.
+The right panel shows the other cost of transformation: the writer kept 85.9% of the session facts in literal notes and 75.3% in consolidated ones. So transformation mainly removes content; it does not simply make provenance harder.
+
+LLAMA WRITER REPLICATION (complete)
+With Llama 3.2 3B as the writer, write time recall is again higher than Llama reconstructing provenance afterwards in all three styles (0.752 vs 0.603, 0.778 vs 0.640, 0.840 vs 0.733). Stale exposure is lower in two styles and tied in the consolidated one. Llama keeps far fewer session facts (40.8% in consolidated notes), and its notes contain few stale mentions, so its rates rest on small counts.
+
+IMPORTANT CAVEATS
+Neither write time nor post hoc provenance reaches the 96% link recall that the earlier noise study indicates is needed.
+Concrete values were kept verbatim in every style so that the frozen evaluator could score the notes; the experiment therefore tests rewording and merging, not removing values.
+Do not say write time provenance solves revocation. The supported statement is: write time performs better than same model post hoc reconstruction in the Qwen writer block.
+
+Current picture · November 23, 2026
+============================================================
+WHAT TO SAY
+The project has become more specific over the last week.
+I started with the question of whether lineage is necessary for revocation. The answer is clearly yes: revoking whole notes hides 65.5% of valid memory, while claim to fact provenance hides only 4.0% under the ideal mapping. But the experiments now show that simply storing provenance is not a complete design.
+There are at least four choices that interact. First, how much information is grouped into one memory unit. Second, what the provenance points to. Third, how much source history the provenance system can inspect. And fourth, whether provenance is captured while memory is written or reconstructed later.
+What still fails: no automatic method passes the 0.028 threshold in the general setting. The best automatic graph over full history leaves 0.041. Qwen write time provenance reaches 0.027 only in the consolidated style, where it also loses 48.1% of valid information, so that is not a clean success.
+The strongest result remains the tradeoff between security and utility. Fine provenance preserves much more useful memory, but the automatic experiments show that obtaining sufficiently complete provenance is still hard.
+So I think the final paper should characterize this design space rather than claim that fine provenance alone solves revocation.
+
+STATUS
+All experiments for this phase are complete and frozen, including the Llama writer replication. The next steps are writing: integrating these findings into the paper, updating the result figures, and finishing related work. I do not plan another large experiment unless a clear gap remains.
+
+Backup · Detailed Qwen write time vs post hoc results
+============================================================
+HOW TO READ THIS TABLE
+Each block is one memory style written by Qwen. Within a block, every row uses exactly the same generated claims; only the way provenance is obtained changes.
+Recall and precision are measured against the value anchored controlled reference mapping: each claim is linked to every fact whose value it states. Residual stale is the share of stale facts still visible after revocation, shown with counts. Valid lost is collateral: the share of still valid facts hidden by mistake.
+Strict means the extractor's DIRECT links only; recall first adds POSSIBLE links. The union combines Qwen and Llama recall first links, the only ensemble defined before the run.
+The reference row shows what a perfect extractor would achieve on these notes. Coarse whole note revokes the entire note when its session involves a changed fact.
+
+WHAT TO NOTICE
+Write time recall is higher than both post hoc Qwen operating points in every style. The union reaches higher recall than write time but loses far more valid facts. In the consolidated style even the reference row loses almost half of the valid facts, which is why the consolidated PASS rows are not a clean success.
+
+CAVEAT
+Lexical matching scores about 0.99 by construction, because values were kept verbatim; it is a sanity check, not a competing method.
+
+Backup · Automatic provenance failure decomposition
+============================================================
+HOW TO READ THIS
+Automatic provenance can fail at four stages, and each stage has its own number.
+Source scope: is the correct source fact even in the candidate list? With only the current session, 266 of 298 reference links are reachable. With all history at write time, 294 are, and the remaining 4 are reference artifacts.
+Attribution: given the candidates, does the model pick the right fact? The best automatic method, the union of Qwen and Llama, recovers 88.3% of the reference links at S2.
+Revocation: after revoking everything linked to a changed fact, does stale information survive? With the union at S2, 5 of 121 stale facts stay visible, 0.041, above the 0.028 limit.
+Utility: how much correct information disappears? The union at S2 loses 0.184 of valid facts, far below the 0.655 of whole note revocation.
+The chart splits missed reference links into grey, where the source was not available, and red, where it was available but the extractor missed it. Widening the scope shrinks grey from 32 to 4 but grows red, which is why the two failure modes have to be measured separately.
+
+IF ASKED
+Of the union's 5 leaked stale facts at S2: one value split across two bullets, which the ideal mapping also leaks; two links whose source is a reference artifact; and two genuine misses, where a root health condition was mentioned inside a claim about something else.

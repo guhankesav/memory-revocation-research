@@ -1,0 +1,31 @@
+Where should provenance look?
+============================================================
+WHAT TO SAY
+This answers the obvious objection that our claim-level provenance was idealized: can a real LLM build it? Qwen 2.5 7B and Llama 3.2 3B were given each note's claims and candidate source facts and asked which facts each claim depends on. The reference mapping was never shown to them.
+The first surprise came before any model ran. If the extractor only sees the session that was summarized, at most 89.3% of the reference links are even available, because notes restate the root fact from session 0. Even a perfect extractor then leaks 0.050, above our 0.028 threshold.
+With all history available at write time, 98.7% of links are available, and the 4 missing ones are reference-matching artifacts. A perfect extractor would pass.
+But the models get worse as the candidate list grows: single-model recall drops to about 74%. Only the union of the two models converts the extra availability into recall: 88.3%. Downstream, the best automatic graph leaks 5/121 = 0.041, which fails the threshold, while collateral stays at 0.184, far below 0.655.
+
+HOW TO READ THE FIGURES
+Top right: missed reference links split into grey (not available in the scope) and red (available but missed by the extractor). Grey shrinks from 32 to 4 as scope widens; red grows. Bottom right: residual stale vs collateral. Triangles are perfect-extractor ceilings; the dashed line is the 0.028 threshold.
+
+LIKELY QUESTIONS
+Q: Isn't 89.3% a general ceiling? A: No, it's specific to MEME notes that restate the root fact; the general point is that scope can cap recall before the model matters.
+Q: Why is precision low? A: Partly real over-linking (Llama), partly the value-matching reference missing correct links such as 'May 23, 2025' vs '2025 May 23'.
+Q: Did retrieval help? A: BM25 top-8 keeps full coverage with about 11% fewer candidates and slightly fewer distractors; histories here are too small to show real cost savings.
+
+When should provenance be captured?
+============================================================
+WHAT TO SAY
+Same generated text, two ways of getting provenance: the writer cites its sources while writing, or a model reconstructs them afterwards from the identical claims. Two writers, Qwen 7B and Llama 3B, each in three styles: literal, paraphrased, consolidated.
+Main result: write-time citation recovers more of the reference dependencies than the same model working afterwards, in all six cells (+1 to +15 points), and it leaves fewer stale facts visible in five of six. None reaches the 96% recall our noise analysis says is needed.
+Running both extractors and taking the union recovers even more links, but hides many more valid facts.
+What surprised us: rewording did not destroy provenance. Recall went up, not down, as notes became more consolidated. The bigger loss was content: the Llama writer kept only about 40% of the session's facts in paraphrased and consolidated notes. And consolidation brings fine provenance close to coarse: one merged claim depends on many facts, so revoking it hides a lot.
+Also: whole-note revocation leaked for the first time (Llama literal notes), because the writer copied older values into notes from unrelated sessions. Claim-level provenance over the full history does not have that blind spot.
+
+CAVEATS
+Values are kept verbatim in all styles so the evaluator can score the notes; so we test rewording and merging, not value removal, and lexical matching is near-perfect by construction. Llama notes have few stale mentions in T2/T3 (44 and 52), so its rates rest on small counts. 14 of 480 writer notes were lost to server errors or truncated output and count as omissions. One parsing fix: Llama wrote source IDs without the episode prefix; these were expanded.
+
+LIKELY QUESTIONS
+Q: So should agents cite sources when writing memory? A: In this setting it was the best single-model option, but it is not sufficient on its own; it still misses 10–25% of dependencies.
+Q: Why does recall rise with consolidation? A: Consolidated notes have fewer, broader claims, and the writer cites more sources per claim; that also raises collateral.
